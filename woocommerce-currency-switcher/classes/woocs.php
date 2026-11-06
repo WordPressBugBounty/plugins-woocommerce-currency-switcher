@@ -22,6 +22,7 @@ final class WOOCS {
 	public $currency_symbols         = array();
 	public $is_multiple_allowed      = false; // from options
 	public $is_fixed_enabled         = false; // from options, works if is_multiple_allowed enabled
+	private $fixed_price_type        = null; // set by get_fixed_only_sale() while it reads one of the two prices
 	public $is_fixed_coupon          = false;
 	public $is_fixed_shipping        = false;
 	public $is_fixed_shipping_free   = false;
@@ -358,6 +359,8 @@ final class WOOCS {
 		add_filter( 'woocommerce_price_format', array( $this, 'woocommerce_price_format' ), 9999 );
 		add_filter( 'woocommerce_thankyou_order_id', array( $this, 'woocommerce_thankyou_order_id' ), 9999 );
 		add_action( 'woocommerce_checkout_update_order_meta', array( $this, 'woocommerce_checkout_update_order_meta' ), 9999, 2 );
+		// the block checkout (Store API) runs neither of the two hooks above
+		add_action( 'woocommerce_store_api_checkout_update_order_meta', array( $this, 'woocommerce_store_api_checkout_update_order_meta' ), 9999 );
 		add_filter( 'woocommerce_before_resend_order_emails', array( $this, 'woocommerce_before_resend_order_emails' ), 1 );
 		add_filter( 'woocommerce_email_actions', array( $this, 'woocommerce_email_actions' ), 10 );
 		add_action( 'woocommerce_order_status_completed', array( $this, 'woocommerce_order_status_completed' ), 1 );
@@ -1108,8 +1111,18 @@ final class WOOCS {
 		if ( ! class_exists( 'WC_Geolocation' ) ) {
 			return false;
 		}
-		$pd = WC_Geolocation::geolocate_ip();
-		$this->storage->set_val( 'woocs_user_country', $pd['country'] );
+		if ( ! $this->is_geolocation_needed() ) {
+			return false;
+		}
+
+		// without a MaxMind database every detection is an external HTTP request: once per visitor is enough
+		$country = $this->storage->get_val( 'woocs_user_country' );
+		if ( empty( $country ) ) {
+			$geolocation = WC_Geolocation::geolocate_ip();
+			$country     = $geolocation['country'];
+			$this->storage->set_val( 'woocs_user_country', $country );
+		}
+		$pd = array( 'country' => $country );
 		// ***
 		if ( $this->is_use_geo_rules() ) {
 			$rules = $this->get_geo_rules();
@@ -1262,7 +1275,7 @@ final class WOOCS {
 						$currencies      = $this->get_currencies();
 						$currencies_keys = array_keys( $currencies );
 						$currency        = $this->escape( $_POST['woocs_order_currency'] );
-						if ( in_array( $currency, $currencies_keys ) ) {
+						if ( in_array( $currency, $currencies_keys ) && ! $this->is_order_rate_unknown( wc_get_order( $order_id ) ) ) {
 							// changing order currency
 							update_post_meta( $order_id, '_order_currency', $currency );
 
@@ -1797,6 +1810,32 @@ final class WOOCS {
 		return get_option( 'woocs_geo_rules', array() );
 	}
 
+	/**
+	 * Does anything read the visitor country on this site? Detecting it costs an external
+	 * HTTP request without a MaxMind database, so it runs only for a feature that uses it.
+	 *
+	 * @return bool
+	 */
+	public function is_geolocation_needed() {
+		static $is_needed = null;
+
+		if ( null === $is_needed ) {
+			$is_needed = $this->is_geoip_manipulation || $this->force_pay_bygeoip_rules || ( $this->statistic && $this->statistic->can_collect() );
+
+			$rules = $this->get_geo_rules();
+			if ( ! $is_needed && is_array( $rules ) ) {
+				foreach ( $rules as $countries ) {
+					if ( ! empty( $countries ) && is_array( $countries ) ) {
+						$is_needed = true;
+						break;
+					}
+				}
+			}
+		}
+
+		return apply_filters( 'woocs_is_geolocation_needed', $is_needed );
+	}
+
 	public function is_use_geo_rules() {
 		// $is = get_option('woocs_use_geo_rules', 0);
 		$is    = true; // from v.2.1.8 always enabled
@@ -2029,10 +2068,19 @@ final class WOOCS {
 			return $price;
 		}
 
-		if ( isset( $_REQUEST['woocs_block_price_hook'] ) ) {
+		// internal flag set only by woocs_webhook_base_currency_on(), never read from the request
+		if ( ! empty( $GLOBALS['woocs_block_price_hook'] ) ) {
 			return $price;
 		}
-		
+
+		// get_price_type() can not tell the regular getter from the price getter here
+		if ( $this->is_fixed_enabled && in_array( current_filter(), array( 'woocommerce_product_get_regular_price', 'woocommerce_product_variation_get_regular_price' ), true ) ) {
+			$fixed_sale = $this->get_fixed_only_sale( $product );
+			if ( $fixed_sale ) {
+				return $fixed_sale['regular'];
+			}
+		}
+
 		// In non-multiple mode the order amounts are stored as they are and the
 		// wp-admin order editor must show exactly those numbers: WooCommerce
 		// renders the view cell through wc_price() (which passes this filter)
@@ -2079,11 +2127,11 @@ final class WOOCS {
 				// if (isset($product->variation_id))
 				if ( $product->is_type( 'variation' ) ) {
 
-					$tmp_val = $this->_get_product_fixed_price( $product, 'variation', $price, $precision );
+					$tmp_val = $this->_get_product_fixed_price( $product, 'variation', $price, $precision, $this->fixed_price_type );
 				} elseif ( $product->is_type( 'variable' ) ) {
 					$tmp_val = -1;
 				} else {
-					$tmp_val = $this->_get_product_fixed_price( $product, 'single', $price, $precision );
+					$tmp_val = $this->_get_product_fixed_price( $product, 'single', $price, $precision, $this->fixed_price_type );
 				}
 
 				if ( (int) $tmp_val !== -1 ) {
@@ -2160,9 +2208,55 @@ final class WOOCS {
 				if ( $product->get_sale_price( 'edit' ) > 0 ) {
 					return $this->raw_woocommerce_price( $price, $product );
 				}
+
+				$fixed_sale = $this->get_fixed_only_sale( $product );
+				if ( $fixed_sale ) {
+					return $fixed_sale['sale'];
+				}
 			}
 		}
 		return '';
+	}
+
+	/**
+	 * A fixed sale price of the current currency on a product with no sale price in the
+	 * base currency. WooCommerce sees a discount only when both getters return their own
+	 * price, and the amount to pay keeps coming from the price getter.
+	 *
+	 * @param WC_Product $product
+	 * @return array|null 'regular' and 'sale' in the current currency, NULL if the product
+	 *                    is not such a case or the fixed sale price is not a discount
+	 */
+	private function get_fixed_only_sale( $product ) {
+		if ( ! $this->is_fixed_enabled || ! $this->is_multiple_allowed || null !== $this->fixed_price_type ) {
+			return null;
+		}
+
+		// subscription products: the compatibility class works the paid price out of the sale price
+		if ( ! is_object( $product ) || $product->is_type( array( 'variable', 'subscription', 'subscription_variation', 'variable-subscription' ) ) || $product->get_sale_price( 'edit' ) > 0 ) {
+			return null;
+		}
+
+		if ( floatval( $this->fixed->get_value( $product->get_id(), $this->current_currency, 'sale' ) ) <= 0 ) {
+			return null;
+		}
+
+		// through the main function: fixed, geo and user role prices stay as they are
+		$base_price             = $product->get_regular_price( 'edit' );
+		$this->fixed_price_type = 'regular';
+		$regular                = $this->raw_woocommerce_price( $base_price, $product );
+		$this->fixed_price_type = 'sale';
+		$sale                   = $this->raw_woocommerce_price( $base_price, $product );
+		$this->fixed_price_type = null;
+
+		if ( floatval( $sale ) <= 0 || floatval( $sale ) >= floatval( $regular ) ) {
+			return null;
+		}
+
+		return array(
+			'regular' => $regular,
+			'sale'    => $sale,
+		);
 	}
 
 	// +++++++++++++++++++++++++++++ START: USES ONLY FOR WOO > 2.7 AS FIX ON THE CHEKOUT FOR VARIABLE PRODUCTS ++++++++++++++++++++++++++++++++
@@ -3042,6 +3136,12 @@ final class WOOCS {
 		if ( ! $order ) {
 			return $order_id;
 		}
+
+		// the page can be reopened later, by anyone and in any currency: an order that has
+		// a rate keeps it, and a missing one can only come from the currency of the order
+		if ( $order->get_meta( '_woocs_order_rate', true ) || $order->get_currency() !== $this->current_currency ) {
+			return $order_id;
+		}
 		
 		$order->update_meta_data( '_woocs_order_rate', $this->get_order_rate( $currencies ) );
 		$order->update_meta_data( '_woocs_order_base_currency', $this->default_currency );
@@ -3073,6 +3173,23 @@ final class WOOCS {
 		$order->update_meta_data( '_woocs_order_base_currency', $this->default_currency );
 		$order->update_meta_data( '_woocs_order_currency_changed_mannualy', 0 );
 		$order->save();
+	}
+
+	/**
+	 * Block checkout counterpart of woocommerce_checkout_update_order_meta(). WooCommerce fires
+	 * this right after building the order from the cart, in the current currency, and saves
+	 * the order itself later in the same request.
+	 *
+	 * @param WC_Order $order
+	 */
+	public function woocommerce_store_api_checkout_update_order_meta( $order ) {
+		$currencies = $this->get_currencies();
+		// not multiple mode: the amounts stay in the base currency, as on the classic checkout
+		$rate = $this->is_multiple_allowed ? $this->get_order_rate( $currencies ) : 1;
+
+		$order->update_meta_data( '_woocs_order_rate', $rate );
+		$order->update_meta_data( '_woocs_order_base_currency', $this->default_currency );
+		$order->update_meta_data( '_woocs_order_currency_changed_mannualy', 0 );
 	}
 
 	public function woocommerce_cart_totals_order_total_html( $output ) {
@@ -4290,8 +4407,31 @@ final class WOOCS {
 		return number_format( ( 1 / floatval( $rate ) ) * floatval( $amount ), intval( $precision ), '.', '' );
 	}
 
+	/**
+	 * Orders placed through the block checkout before the rate was saved for them: without
+	 * the rate of that day the amounts can not be recalculated. In the base currency it is 1.
+	 *
+	 * @param WC_Order|false $order
+	 * @return bool
+	 */
+	public function is_order_rate_unknown( $order ) {
+		if ( ! $order ) {
+			return false;
+		}
+
+		return floatval( $order->get_meta( '_woocs_order_rate', true ) ) <= 0 && $order->get_currency() !== $this->default_currency;
+	}
+
+	public function get_order_rate_unknown_message() {
+		return __( 'Not possible to change the order currency - the exchange rate of this order was not saved, so its amounts can not be recalculated. If you know the rate, set it in the rate update field below.', 'woocommerce-currency-switcher' );
+	}
+
 	// recalculation of an order to any currency data
 	public function recalculate_order( $order_id, $selected_currency = '' ) {
+
+		if ( $this->is_order_rate_unknown( wc_get_order( $order_id ) ) ) {
+			return;
+		}
 
 		if ( $this->woocs_hpos->isEnabledHpos() ) {
 			$this->woocs_hpos->recalculateOrder( $order_id, $selected_currency );
@@ -4571,6 +4711,10 @@ final class WOOCS {
 
 		if ( ! current_user_can( apply_filters( 'woocs_capability_allows_change_order', 'manage_options' ) ) ) {
 			return;
+		}
+
+		if ( $this->is_order_rate_unknown( wc_get_order( intval( $_REQUEST['order_id'] ) ) ) ) {
+			wp_die( esc_html( $this->get_order_rate_unknown_message() ) );
 		}
 
 		$this->recalculate_order( intval( $_REQUEST['order_id'] ), sanitize_textarea_field( $_REQUEST['selected_currency'] ) );
@@ -5320,7 +5464,12 @@ final class WOOCS {
 	// Thank you @jonathanmoorebcsorg !!!
 	// https://wordpress.org/support/topic/variations-show-bogus-sale-price/
 	public function raw_sale_price_filter( $price, $product = null ) {
-		return ( $price == '' ) ? '' : $this->raw_woocommerce_price( $price, $product );
+		if ( $price == '' ) {
+			$fixed_sale = $this->get_fixed_only_sale( $product );
+			return $fixed_sale ? $fixed_sale['sale'] : '';
+		}
+
+		return $this->raw_woocommerce_price( $price, $product );
 	}
 
 	function woocs_woocommerce_cart_price_html( $price_html, $product = null ) {

@@ -135,10 +135,21 @@ final class WOOCS_STORAGE {
 				if (!is_array($data)) {
 					$data = array();
 				}
-				$data[$key] = $value;
 
 				// 1 day by default. Longer only in browser key mode, where the key is stable per browser.
 				$woocs_ttl = ( $this->type === 'transient' && get_option('woocs_shop_is_cached', 0) ) ? 30 * 24 * 3600 : 1 * 24 * 3600;
+
+				// this runs on every page view: an unchanged value only keeps an active visitor
+				// from expiring, and without an external object cache that is a database write,
+				// so it waits until less than half of the lifetime is left
+				if (isset($data[$key]) && $data[$key] === $value && !wp_using_ext_object_cache()) {
+					$woocs_timeout = (int) get_option('_transient_timeout_' . $this->transient_key);
+					if ($woocs_timeout - time() >= $woocs_ttl / 2) {
+						break;
+					}
+				}
+
+				$data[$key] = $value;
 				set_transient($this->transient_key, $data, $woocs_ttl);
 
 				break;

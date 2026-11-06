@@ -73,6 +73,10 @@ class WoocsHpos {
 
 		// HPOS
 		$order             = wc_get_order( $order_id );
+		if ( $this->woocs->is_order_rate_unknown( $order ) ) {
+			return;
+		}
+
 		$order_currency    = $order->get_currency();
 		$_woocs_order_rate = $order->get_meta( '_woocs_order_rate', true );
 

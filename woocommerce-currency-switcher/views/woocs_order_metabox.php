@@ -45,7 +45,9 @@ if ( empty( $base_currency ) ) {
 	<hr />
 	
 
-	<?php if ( $this->default_currency === $base_currency ) : ?>
+	<?php if ( $this->is_order_rate_unknown( $order ) ) : ?>
+		<?php echo esc_html( $this->get_order_rate_unknown_message() ); ?>
+	<?php elseif ( $this->default_currency === $base_currency ) : ?>
 		<a href="javascript:woocs_change_order_data();void(0);" class="button woocs_change_order_curr_button"><?php esc_html_e( 'Change order currency', 'woocommerce-currency-switcher' ); ?>&nbsp;<img class="help_tip" data-tip="<?php esc_html_e( 'Change the order currency to any other', 'woocommerce-currency-switcher' ); ?>" src="<?php echo esc_attr( WOOCS_LINK ); ?>/img/help.png" height="16" width="16" /></a>
 	<?php else : ?>
 		<?php

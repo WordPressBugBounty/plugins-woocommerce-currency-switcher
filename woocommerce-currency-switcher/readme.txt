@@ -1,11 +1,11 @@
 === FOX - Currency Switcher Professional for WooCommerce ===
 Contributors: RealMag777
 Donate link: https://currency-switcher.com/downloads
-Tags: woocommerce, currency, switcher, currency switcher, converter
+Tags: woocommerce, currency, multi currency, currency switcher, currency converter
 Requires at least: 4.9.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.5.6
+Stable tag: 1.5.7
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -197,6 +197,13 @@ R: You can report security bugs through the Patchstack Vulnerability Disclosure 
 
 
 == Changelog ==
+
+= 1.5.7 - 05 November, 2026 =
+* Security fix, thanks to nizar yart (D3dC0d) from patchstack.com
+* Fixed: changing the currency of an order placed through the block checkout no longer corrupts its amounts; the order exchange rate is now saved for block checkout orders too
+* Fixed: a fixed per-currency sale price now shows the regular price crossed out even when the product has no sale price in the base currency
+* Fixed: the visitor country is no longer detected on every page view when no FOX feature uses it (GeoIP rules, per-country prices, statistics), and an unchanged value is no longer written to the database on every page view; this removes needless external geolocation requests and database writes on busy sites
+* Compatibility: declared support for the WooCommerce Cart and Checkout blocks
 
 = 1.5.6 - 24 October, 2026 =
 * Fix: WooCommerce REST API responses (wc/v1, wc/v2, wc/v3) now always use the shop base currency, on nginx servers and with ?rest_route= links too. Before, on nginx the API could return prices converted to the currency of another visitor, which broke syncing with POS and ERP systems
@@ -593,7 +600,7 @@ Plugin release. Operate all the basic functions.
 
 == License ==
 
-This plugin is copyright pluginus.net &copy; 2012-2026 with [GNU General Public License][] by realmag777.
+This plugin is copyright pluginus.net &copy; 2012-2027 with [GNU General Public License][] by realmag777.
 
 This program is free software; you can redistribute it and/or modify it under the terms of the [GNU General Public License][] as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
 

@@ -2238,10 +2238,6 @@ if ( ! $WOOCS->notes_for_free && ! is_dir( WOOCS_PATH . 'freemius' ) ) :
 																	<li><a target="_blank" href="https://bulk-editor.com/downloads"><img class="woocs-rounded" width="250" src="<?php echo esc_attr( WOOCS_LINK ); ?>img/woobe_banner.png" /></a></li>
 																	<li><a target="_blank" href="https://products-tables.com/downloads"><img class="woocs-rounded" width="250" src="<?php echo esc_attr( WOOCS_LINK ); ?>img/woot_banner.png" /></a></li>
 
-																	<li><a href="https://wordpress.org/plugins/botoscope/" title="BOTOSCOPE - Bridge your WooCommerce store and Telegram" target="_blank">
-																			<img width="280" src="<?php echo esc_attr( WOOCS_LINK ); ?>img/botoscope.png" alt="BOTOSCOPE - Bridge your WooCommerce store and Telegram">
-																		</a>
-																	</li>
 																</ul>
 
 

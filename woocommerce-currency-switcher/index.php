@@ -4,7 +4,7 @@
 	Plugin URI: https://currency-switcher.com/
 	Description: Currency Switcher for WooCommerce that allows to the visitors and customers on your woocommerce store site switch currencies and optionally apply selected currency on checkout
 	Author: realmag777
-	Version: 1.5.6
+	Version: 1.5.7
 	Requires at least: 6.0
 	Tested up to: 7.1
 	Requires PHP: 7.4
@@ -22,7 +22,6 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Exit if accessed directly
 }
-
 
 if ( isset( $_GET['woocommerce_gpf'] ) ) {
 	return false;
@@ -127,7 +126,7 @@ if ( defined( 'REST_REQUEST' ) && REST_REQUEST ) {
 	}
 }
 
-define( 'WOOCS_VERSION', '1.5.6' );
+define( 'WOOCS_VERSION', '1.5.7' );
 // define('WOOCS_VERSION', uniqid('woocs-'));//for dev test purposes to reset browser cache
 define( 'WOOCS_MIN_WOOCOMMERCE', '6.0' );
 define( 'WOOCS_PATH', plugin_dir_path( __FILE__ ) );
@@ -150,7 +149,7 @@ require_once WOOCS_PATH . 'classes/compatibility/compatibility.php';
 require_once WOOCS_PATH . 'classes/woocs_hpos.php';
 require_once WOOCS_PATH . 'classes/world_currencies.php';
 
-// 24-10-2026 - dd-mm-YYYY
+// 05-11-2026 - dd-mm-YYYY
 class WOOCS_STARTER {
 
 	private $default_woo_version   = 6.0;
@@ -248,8 +247,10 @@ if ( isset( $_GET['P3_NOCACHE'] ) ) {
 
 // +++
 // fix: because of long id which prevent js script working
-function woocs_short_id( $smth ) {
-	return substr( md5( $smth ), 1, 7 );
+if ( ! function_exists( 'woocs_short_id' ) ) {
+	function woocs_short_id( $smth ) {
+		return substr( md5( $smth ), 1, 7 );
+	}
 }
 
 // +++
@@ -300,71 +301,73 @@ add_filter(
 	1
 );
 
-// for bots
-function woocs_is_bot( &$botname = '' ) {
-	$bots = array(
-		'rambler',
-		'googlebot',
-		'aport',
-		'yahoo',
-		'msnbot',
-		'turtle',
-		'mail.ru',
-		'omsktele',
-		'yetibot',
-		'picsearch',
-		'sape.bot',
-		'sape_context',
-		'gigabot',
-		'snapbot',
-		'alexa.com',
-		'megadownload.net',
-		'askpeter.info',
-		'igde.ru',
-		'ask.com',
-		'qwartabot',
-		'yanga.co.uk',
-		'scoutjet',
-		'similarpages',
-		'oozbot',
-		'shrinktheweb.com',
-		'aboutusbot',
-		'followsite.com',
-		'dataparksearch',
-		'google-sitemaps',
-		'appEngine-google',
-		'feedfetcher-google',
-		'liveinternet.ru',
-		'xml-sitemaps.com',
-		'agama',
-		'metadatalabs.com',
-		'h1.hrn.ru',
-		'googlealert.com',
-		'seo-rus.com',
-		'yaDirectBot',
-		'yandeG',
-		'yandex',
-		'yandexSomething',
-		'Copyscape.com',
-		'AdsBot-Google',
-		'domaintools.com',
-		'Nigma.ru',
-		'bing.com',
-		'dotnetdotcom',
-	);
+if ( ! function_exists( 'woocs_is_bot' ) ) {
+	// for bots
+	function woocs_is_bot( &$botname = '' ) {
+		$bots = array(
+			'rambler',
+			'googlebot',
+			'aport',
+			'yahoo',
+			'msnbot',
+			'turtle',
+			'mail.ru',
+			'omsktele',
+			'yetibot',
+			'picsearch',
+			'sape.bot',
+			'sape_context',
+			'gigabot',
+			'snapbot',
+			'alexa.com',
+			'megadownload.net',
+			'askpeter.info',
+			'igde.ru',
+			'ask.com',
+			'qwartabot',
+			'yanga.co.uk',
+			'scoutjet',
+			'similarpages',
+			'oozbot',
+			'shrinktheweb.com',
+			'aboutusbot',
+			'followsite.com',
+			'dataparksearch',
+			'google-sitemaps',
+			'appEngine-google',
+			'feedfetcher-google',
+			'liveinternet.ru',
+			'xml-sitemaps.com',
+			'agama',
+			'metadatalabs.com',
+			'h1.hrn.ru',
+			'googlealert.com',
+			'seo-rus.com',
+			'yaDirectBot',
+			'yandeG',
+			'yandex',
+			'yandexSomething',
+			'Copyscape.com',
+			'AdsBot-Google',
+			'domaintools.com',
+			'Nigma.ru',
+			'bing.com',
+			'dotnetdotcom',
+		);
 
-	$HTTP_USER_AGENT = '';
-	if ( isset( $_SERVER['HTTP_USER_AGENT'] ) ) {
-		$HTTP_USER_AGENT = $_SERVER['HTTP_USER_AGENT'];
-	}
-	foreach ( $bots as $bot ) {
-		if ( stripos( $HTTP_USER_AGENT, $bot ) !== false ) {
-			$botname = $bot;
-			return true;
+		$HTTP_USER_AGENT = '';
+		if ( isset( $_SERVER['HTTP_USER_AGENT'] ) ) {
+			$HTTP_USER_AGENT = $_SERVER['HTTP_USER_AGENT'];
 		}
-	}
+		foreach ( $bots as $bot ) {
+			if ( stripos( $HTTP_USER_AGENT, $bot ) !== false ) {
+				$botname = $bot;
+				return true;
+			}
+		}
 
-	return false;
+		return false;
+	}
 }
 
 add_action(
@@ -440,11 +443,12 @@ add_action(
 	function () {
 		if ( class_exists( \Automattic\WooCommerce\Utilities\FeaturesUtil::class ) ) {
 			\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'custom_order_tables', __FILE__, true );
+			\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'cart_checkout_blocks', __FILE__, true );
 		}
 	}
 );
-
-function woocs_validate_currency( $currency ) {
+if ( ! function_exists( 'woocs_validate_currency' ) ) {
+	function woocs_validate_currency( $currency ) {
 	global $WOOCS;
 	$currency      = strtoupper( sanitize_text_field( $currency ) );
 	if ( ! is_object( $WOOCS ) ) {
@@ -458,6 +462,7 @@ function woocs_validate_currency( $currency ) {
 		return $currency;
 	}
 	return strtoupper( $WOOCS->default_currency );
+}
 }
 
 // Detect the wp-admin ORDER editor (edit screen + its AJAX endpoints).
@@ -631,7 +636,7 @@ if ( ! function_exists( 'woocs_webhook_base_currency_on' ) ){
 	// selected currency. Conversion is switched off only while the payload is built.
 	function woocs_webhook_base_currency_on() {
 		global $WOOCS;
-		$_REQUEST['woocs_block_price_hook'] = 1;
+		$GLOBALS['woocs_block_price_hook'] = true;
 		if ( is_object( $WOOCS ) ) {
 			// fixed per-currency prices read current_currency directly
 			$GLOBALS['woocs_webhook_prev_currency'] = $WOOCS->current_currency;
@@ -641,7 +646,7 @@ if ( ! function_exists( 'woocs_webhook_base_currency_on' ) ){
 
 	function woocs_webhook_base_currency_off() {
 		global $WOOCS;
-		unset( $_REQUEST['woocs_block_price_hook'] );
+		unset( $GLOBALS['woocs_block_price_hook'] );
 		if ( is_object( $WOOCS ) && isset( $GLOBALS['woocs_webhook_prev_currency'] ) ) {
 			$WOOCS->current_currency = $GLOBALS['woocs_webhook_prev_currency'];
 			unset( $GLOBALS['woocs_webhook_prev_currency'] );
