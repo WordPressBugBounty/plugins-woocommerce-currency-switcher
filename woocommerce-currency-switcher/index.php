@@ -4,16 +4,16 @@
 	Plugin URI: https://currency-switcher.com/
 	Description: Currency Switcher for WooCommerce that allows to the visitors and customers on your woocommerce store site switch currencies and optionally apply selected currency on checkout
 	Author: realmag777
-	Version: 1.5.7
+	Version: 1.5.7.1
 	Requires at least: 6.0
-	Tested up to: 7.1
+	Tested up to: 7.2
 	Requires PHP: 7.4
 	Text Domain: woocommerce-currency-switcher
 	Domain Path: /languages
 	Forum URI: https://pluginus.net/support/forum/woocs-woocommerce-currency-switcher-multi-currency-and-multi-pay-for-woocommerce/
 	Author URI: https://pluginus.net/
 	WC requires at least: 6.0
-	WC tested up to: 11.2
+	WC tested up to: 11.3
 	Requires Plugins: woocommerce
 	License: GPL-2.0-or-later
 	License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -126,7 +126,7 @@ if ( defined( 'REST_REQUEST' ) && REST_REQUEST ) {
 	}
 }
 
-define( 'WOOCS_VERSION', '1.5.7' );
+define( 'WOOCS_VERSION', '1.5.7.1' );
 // define('WOOCS_VERSION', uniqid('woocs-'));//for dev test purposes to reset browser cache
 define( 'WOOCS_MIN_WOOCOMMERCE', '6.0' );
 define( 'WOOCS_PATH', plugin_dir_path( __FILE__ ) );

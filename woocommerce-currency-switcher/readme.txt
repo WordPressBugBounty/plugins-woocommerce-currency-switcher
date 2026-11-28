@@ -3,11 +3,13 @@ Contributors: RealMag777
 Donate link: https://currency-switcher.com/downloads
 Tags: woocommerce, currency, multi currency, currency switcher, currency converter
 Requires at least: 4.9.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.5.7
+Stable tag: 1.5.7.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
+WC requires at least: 6.0
+WC tested up to: 11.3
 
 FOX - Currency Switcher Professional for WooCommerce (former name is WOOCS) is currency plugin for woocommerce and multi currency shop, switch & pay
 
