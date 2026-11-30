@@ -15,6 +15,28 @@
 //10-07-2024
 'use strict';
 class Selectron23 {
+    //the values are text with HTML entities (&euro;, &#36;): they show as their signs, markup in them is not run
+    static to_text(value) {
+        let s = String(value);
+        if (s.indexOf('&') === -1 && s.indexOf('<') === -1) {
+            return s;
+        }
+        return new DOMParser().parseFromString(s, 'text/html').documentElement.textContent;
+    }
+
+    //a picture only from an http(s) address (also relative to the page) or data:image
+    static img_src(value) {
+        let src = Selectron23.to_text(value).trim();
+        try {
+            let protocol = new URL(src, document.baseURI).protocol;
+            if (protocol === 'http:' || protocol === 'https:' || /^data:image\//i.test(src)) {
+                return src;
+            }
+        } catch (e) {
+        }
+        return '';
+    }
+
     constructor(element, data = {}) {
         this.data = data;
 
@@ -149,7 +171,9 @@ class Selectron23 {
                 let option = document.createElement('div');
                 option.setAttribute('data-label', 1);
                 option.className = 'selectron23-option';
-                option.innerHTML = `<div>${this.data.label}</div>`;
+                let label = document.createElement('div');
+                label.textContent = Selectron23.to_text(this.data.label);
+                option.appendChild(label);
                 this.container.insertAdjacentElement('afterbegin', option);
             } else {
                 this.container.querySelector('div').setAttribute('data-selected', 1);
@@ -197,30 +221,51 @@ class Selectron23 {
             }
         }
 
-        let title = '';
+        let title = null;
         if (data.title) {
-            title = `<div class="selectron23-option-title">${data.title}</div>`;
+            title = document.createElement('div');
+            title.className = 'selectron23-option-title';
+            title.textContent = Selectron23.to_text(data.title);
         }
 
-        let text = '';
+        let text = null;
         if (data.text) {
-            text = `<div class="selectron23-option-text">${data.text}</div>`;
+            text = document.createElement('div');
+            text.className = 'selectron23-option-text';
+            text.textContent = Selectron23.to_text(data.text);
         }
 
-        let img = '';
-        if (data.img) {
+        let img = null;
+        let src = data.img ? Selectron23.img_src(data.img) : '';
+        if (src) {
             let margin_top = 0;
             if (!text) {
                 margin_top = 'margin-top: -6px;';
             }
-            img = `<img src='${data.img}' alt='' loading='lazy' class='selectron23-img' style="float: ${float}; ${margin_top}" />`;
+            img = document.createElement('img');
+            img.setAttribute('src', src);
+            img.setAttribute('alt', '');
+            img.setAttribute('loading', 'lazy');
+            img.className = 'selectron23-img';
+            img.setAttribute('style', `float: ${float}; ${margin_top}`);
+            option.appendChild(img);
         }
 
-        option.innerHTML = `${img}<div>${title}${text}</div>`;
+        let wrap = document.createElement('div');
+        if (title) {
+            wrap.appendChild(title);
+        }
+        if (text) {
+            wrap.appendChild(text);
+        }
+        option.appendChild(wrap);
 
         if (typeof data.title_attributes !== 'undefined' && Object.keys(data.title_attributes).length > 0) {
             for (const [kk, vv] of Object.entries(data.title_attributes)) {
-                option.querySelector('.selectron23-option-title').setAttribute(kk, vv);
+                //data-* only: the currency data, never an event handler or another attribute
+                if (/^data-[\w.-]+$/i.test(kk)) {
+                    option.querySelector('.selectron23-option-title').setAttribute(kk, vv);
+                }
             }
         }
 

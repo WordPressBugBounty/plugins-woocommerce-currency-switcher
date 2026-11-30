@@ -279,6 +279,11 @@ final class WOOCS {
 			$this->current_currency = $this->default_currency;
 		}
 		$this->storage->set_val( 'woocs_default_currency', $this->default_currency );
+		// Not multiple mode: the Store API (block cart and checkout, mini cart, order pay) works in the
+		// base currency, as the classic checkout does. The currency kept for the visitor stays for the shop pages.
+		if ( ! $this->is_multiple_allowed && $this->is_store_api_request() ) {
+			$this->current_currency = $this->default_currency;
+		}
 		// +++
 		// if we want to be paid in the basic currency - not multiple mode
 		if ( isset( $_REQUEST['action'] ) and ! get_option( 'woocs_is_multiple_allowed', 0 ) ) {
@@ -361,6 +366,12 @@ final class WOOCS {
 		add_action( 'woocommerce_checkout_update_order_meta', array( $this, 'woocommerce_checkout_update_order_meta' ), 9999, 2 );
 		// the block checkout (Store API) runs neither of the two hooks above
 		add_action( 'woocommerce_store_api_checkout_update_order_meta', array( $this, 'woocommerce_store_api_checkout_update_order_meta' ), 9999 );
+		// not multiple mode: the base currency also for Store API requests dispatched inside another request,
+		// and for the cart data a block page preloads (WooCommerce calls the Store API controller directly there)
+		add_filter( 'rest_request_before_callbacks', array( $this, 'store_api_base_currency_start' ), 10, 3 );
+		add_filter( 'rest_request_after_callbacks', array( $this, 'store_api_base_currency_end' ), 10, 3 );
+		add_filter( 'woocommerce_hydration_dispatch_request', array( $this, 'store_api_hydration_start' ), 10, 2 );
+		add_filter( 'woocommerce_hydration_request_after_callbacks', array( $this, 'store_api_base_currency_end' ), 10, 3 );
 		add_filter( 'woocommerce_before_resend_order_emails', array( $this, 'woocommerce_before_resend_order_emails' ), 1 );
 		add_filter( 'woocommerce_email_actions', array( $this, 'woocommerce_email_actions' ), 10 );
 		add_action( 'woocommerce_order_status_completed', array( $this, 'woocommerce_order_status_completed' ), 1 );
@@ -774,10 +785,17 @@ final class WOOCS {
 			if ( function_exists( 'determine_locale' ) ) {
 				$locale = apply_filters( 'plugin_locale', determine_locale(), 'woocommerce-currency-switcher' );
 				unload_textdomain( 'woocommerce-currency-switcher' );
-				if ( is_file( "{$lang_dir}woocommerce-currency-switcher-{$locale}.mo" ) ) {
-					load_textdomain( 'woocommerce-currency-switcher', "{$lang_dir}woocommerce-currency-switcher-{$locale}.mo" );
-				} elseif ( is_file( WOOCS_PATH . "languages/woocommerce-currency-switcher-{$locale}.mo" ) ) {
-					load_textdomain( 'woocommerce-currency-switcher', WOOCS_PATH . "languages/woocommerce-currency-switcher-{$locale}.mo" );
+				$woocs_pack_mo = "{$lang_dir}woocommerce-currency-switcher-{$locale}.mo";
+				$woocs_own_mo  = WOOCS_PATH . "languages/woocommerce-currency-switcher-{$locale}.mo";
+
+				// The language pack (wordpress.org or the owner's own file) goes first and keeps priority.
+				if ( is_file( $woocs_pack_mo ) ) {
+					load_textdomain( 'woocommerce-currency-switcher', $woocs_pack_mo );
+				}
+
+				// The bundled file goes second: it only fills the strings the pack does not have.
+				if ( is_file( $woocs_own_mo ) ) {
+					load_textdomain( 'woocommerce-currency-switcher', $woocs_own_mo );
 				}
 			}
 		} catch ( Exception $e ) {
@@ -2577,20 +2595,27 @@ final class WOOCS {
 		$args['shortcode_params'] = $args;
 
 		if ( isset( $args['sd'] ) and intval( $args['sd'] ) > 0 ) {
-			wp_enqueue_style( 'woocs-sd-selectron23', WOOCS_LINK . 'css/sd/selectron23.css', array(), WOOCS_VERSION );
-			// phpcs:ignore WordPress.WP.EnqueuedResourceParameters.NotInFooter
-			wp_enqueue_script( 'woocs-sd-selectron23', WOOCS_LINK . 'js/sd/selectron23.js', array(), WOOCS_VERSION );
-			// phpcs:ignore WordPress.WP.EnqueuedResourceParameters.NotInFooter
-			wp_enqueue_script( 'woocs-sd-front', WOOCS_LINK . 'js/sd/front.js', array( 'woocs-sd-selectron23' ), WOOCS_VERSION );
-
-			if ( $this->shop_is_cached ) {
-				// phpcs:ignore WordPress.WP.EnqueuedResourceParameters.NotInFooter
-				wp_enqueue_script( 'woocs-sd-front-cache', WOOCS_LINK . 'js/sd/front-cache.js', array( 'woocs-sd-front' ), WOOCS_VERSION );
-			}
-
 			global $WOOCS_SD;
 			$args['sd_id']       = intval( $args['sd'] );
 			$args['sd_settings'] = $WOOCS_SD->get( intval( $args['sd'] ) );
+
+			// the scripts only for a design that exists
+			if ( -1 !== $args['sd_settings'] ) {
+				wp_enqueue_style( 'woocs-sd-selectron23', WOOCS_LINK . 'css/sd/selectron23.css', array(), WOOCS_VERSION );
+				// phpcs:ignore WordPress.WP.EnqueuedResourceParameters.NotInFooter
+				wp_enqueue_script( 'woocs-sd-selectron23', WOOCS_LINK . 'js/sd/selectron23.js', array(), WOOCS_VERSION );
+				// phpcs:ignore WordPress.WP.EnqueuedResourceParameters.NotInFooter
+				wp_enqueue_script( 'woocs-sd-front', WOOCS_LINK . 'js/sd/front.js', array( 'woocs-sd-selectron23' ), WOOCS_VERSION );
+				// the registry comes with the script: front.js treats a page without it as one cached before 2.5.8
+				if ( ! wp_scripts()->get_data( 'woocs-sd-front', 'before' ) ) {
+					wp_add_inline_script( 'woocs-sd-front', 'window.woocs_sd_instances = window.woocs_sd_instances && 1 === window.woocs_sd_instances.woocs_sd ? window.woocs_sd_instances : { woocs_sd: 1 };', 'before' );
+				}
+
+				if ( $this->shop_is_cached ) {
+					// phpcs:ignore WordPress.WP.EnqueuedResourceParameters.NotInFooter
+					wp_enqueue_script( 'woocs-sd-front-cache', WOOCS_LINK . 'js/sd/front-cache.js', array( 'woocs-sd-front' ), WOOCS_VERSION );
+				}
+			}
 		}
 
 		return $this->render_html( WOOCS_PATH . 'views/shortcodes/woocs.php', $args );
@@ -3186,10 +3211,65 @@ final class WOOCS {
 		$currencies = $this->get_currencies();
 		// not multiple mode: the amounts stay in the base currency, as on the classic checkout
 		$rate = $this->is_multiple_allowed ? $this->get_order_rate( $currencies ) : 1;
+		// ... and so does the currency of the order, whatever currency the request carried
+		if ( ! $this->is_multiple_allowed ) {
+			$order->set_currency( $this->default_currency );
+		}
 
 		$order->update_meta_data( '_woocs_order_rate', $rate );
 		$order->update_meta_data( '_woocs_order_base_currency', $this->default_currency );
 		$order->update_meta_data( '_woocs_order_currency_changed_mannualy', 0 );
+	}
+
+	/**
+	 * Is this request one to the cart, checkout or order routes of the WooCommerce Store API? Read from the address,
+	 * because REST_REQUEST is not defined yet on the early hooks: /wp-json/wc/store/... and ?rest_route=/wc/store/...
+	 *
+	 * @return bool
+	 */
+	public function is_store_api_request() {
+		$route = '';
+		if ( isset( $_GET['rest_route'] ) && is_string( $_GET['rest_route'] ) ) {
+			$route = wp_unslash( $_GET['rest_route'] );
+		} elseif ( isset( $_SERVER['REQUEST_URI'] ) && function_exists( 'rest_get_url_prefix' ) ) {
+			// decoded and compared without case, as WordPress matches REST routes
+			$path   = rawurldecode( (string) wp_parse_url( wp_unslash( $_SERVER['REQUEST_URI'] ), PHP_URL_PATH ) );
+			$prefix = '/' . trim( rest_get_url_prefix(), '/' ) . '/';
+			$pos    = stripos( $path, $prefix );
+			if ( false !== $pos ) {
+				$route = substr( $path, $pos + strlen( $prefix ) - 1 );
+			}
+		}
+		return $this->is_store_api_cart_route( '/' . ltrim( $route, '/' ) );
+	}
+
+	// cart, checkout (also paying an existing order), order and batch routes; the product routes of the catalog are not among them.
+	// Without case, as WordPress matches the routes (WP_REST_Server::match_request_to_handler)
+	private function is_store_api_cart_route( $route ) {
+		return (bool) preg_match( '~^/wc/store(/v[0-9]+)?/(cart|checkout|order|batch)(/|$)~i', (string) $route );
+	}
+
+	// the current currency before a Store API request dispatched inside another request
+	private $store_api_saved_currency = array();
+
+	public function store_api_base_currency_start( $response, $handler, $request ) {
+		if ( ! $this->is_multiple_allowed && $request instanceof WP_REST_Request && $this->is_store_api_cart_route( $request->get_route() ) ) {
+			$this->store_api_saved_currency[] = $this->current_currency;
+			$this->current_currency           = $this->default_currency;
+		}
+		return $response;
+	}
+
+	public function store_api_hydration_start( $result, $request ) {
+		$this->store_api_base_currency_start( null, null, $request );
+		return $result;
+	}
+
+	public function store_api_base_currency_end( $response, $handler, $request ) {
+		if ( ! $this->is_multiple_allowed && $request instanceof WP_REST_Request && $this->is_store_api_cart_route( $request->get_route() ) && $this->store_api_saved_currency ) {
+			$this->current_currency = array_pop( $this->store_api_saved_currency );
+		}
+		return $response;
 	}
 
 	public function woocommerce_cart_totals_order_total_html( $output ) {
@@ -6305,6 +6385,15 @@ final class WOOCS {
 	}
 
 	public function woocommerce_new_order_item( $item_id, $item, $order_id ) {
+		// Run only inside WooCommerce's own admin order editor AJAX actions.
+		if ( ! doing_action( 'wp_ajax_woocommerce_add_order_item' ) && ! doing_action( 'wp_ajax_woocommerce_add_coupon_discount' ) ) {
+			return;
+		}
+
+		if ( ! current_user_can( 'edit_shop_orders' ) || ! check_ajax_referer( 'order-item', 'security', false ) ) {
+			return;
+		}
+
 		if ( wp_doing_ajax() && isset( $_POST['action'] ) ) {
 
 			switch ( $_POST['action'] ) {
@@ -6319,7 +6408,7 @@ final class WOOCS {
 					break;
 
 				case 'woocommerce_add_order_item':
-					if ( $this->is_fixed_enabled ) {
+					if ( $this->is_fixed_enabled && $item instanceof WC_Order_Item_Product ) {
 						$currencies      = $this->get_currencies();
 						$order           = wc_get_order( $order_id );
 						$_order_currency = $order->get_currency();
@@ -6330,12 +6419,14 @@ final class WOOCS {
 							$_order_currency = strtoupper( $_order_currency );
 
 							$fixed_regular_price = floatval( get_post_meta( $product_id, "_woocs_regular_price_{$_order_currency}", true ) ?? 0 );
-							if ( $fixed_regular_price ) {
+							if ( $fixed_regular_price > 0 ) {
 								$fixed_sale_price = floatval( get_post_meta( $product_id, "_woocs_sale_price_{$_order_currency}", true ) ?? 0 );
 								$final_price      = $fixed_sale_price > 0 ? $fixed_sale_price : $fixed_regular_price;
 
-								$item->set_subtotal( $fixed_regular_price );
-								$item->set_total( $final_price );
+								$qty = (float) $item->get_quantity();
+
+								$item->set_subtotal( $fixed_regular_price * $qty );
+								$item->set_total( $final_price * $qty );
 								$item->save();
 
 								$order = wc_get_order( $order_id );

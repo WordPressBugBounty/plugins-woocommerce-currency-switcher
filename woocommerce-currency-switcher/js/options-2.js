@@ -158,7 +158,7 @@ jQuery(function ($) {
     });
 
     $('.woocs-select-all-in-select').on('click', function () {
-        $(this).parents('td').find('select option').attr('selected', true);
+        $(this).parents('td').find('select option').attr('selected', 'selected');
         $(this).parents('td').find('select').trigger('change');
         return false;
     });
@@ -302,8 +302,8 @@ jQuery(function ($) {
         jQuery(this).prop('checked', 1);
         jQuery(this).parents('tr').find("input[name='woocs_rate[]']").val(1);
 
-        jQuery("input[name='woocs_rate[]']").removeAttr('readonly');
-        jQuery(this).parents('tr').find("input[name='woocs_rate[]']").attr('readonly', '');
+        jQuery("input[name='woocs_rate[]']").prop('readonly', false);
+        jQuery(this).parents('tr').find("input[name='woocs_rate[]']").attr('readonly', 'readonly');
         jQuery('#woocs_list').find('tr').attr('data-etalon', 0);
         jQuery(this).parents('tr').attr('data-etalon', 1);
 
@@ -435,7 +435,7 @@ function woocs_add_money_sign2() {
     el.classList.add('woocs-active');
     document.querySelector(el.getAttribute('href')).classList.add('woocs-active', 'woocs-show');
     document.querySelector('#woocs_customer_signs').focus();
-    jQuery('#woocs_customer_signs').scroll();
+    jQuery('#woocs_customer_signs').trigger('scroll');
 }
 
 function woocs_init_switcher(container = '') {
@@ -580,7 +580,7 @@ function woocs_delete_geoip_profile() {
     }
 }
 function woocs_cancel_geoip_profile() {
-    jQuery('#woocs_geo_rules_profile_countries option').removeAttr('selected');
+    jQuery('#woocs_geo_rules_profile_countries option').prop('selected', false).removeAttr('selected');
     jQuery('input[name="woocs_geo_rules_profile_title"]').val("");
     jQuery('input[name="woocs_geo_rules_profile_key"]').val("");
     jQuery('.woocs_update_geoip_profile').hide();

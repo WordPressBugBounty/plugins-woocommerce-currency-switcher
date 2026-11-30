@@ -1,0 +1,2114 @@
+# Japanese translation of FOX - Currency Switcher Professional for WooCommerce.
+# This file is distributed under the same license as the plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: FOX - Currency Switcher Professional for WooCommerce 2.5.8\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woocommerce-currency-switcher\n"
+"POT-Creation-Date: 2026-11-30T12:03:05+00:00\n"
+"PO-Revision-Date: 2026-11-30 12:41+0000\n"
+"Last-Translator: FOX team\n"
+"Language-Team: Japanese\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: FOX i18n build\n"
+"X-Domain: woocommerce-currency-switcher\n"
+
+#. Plugin Name of the plugin
+#: index.php
+msgid "FOX - Currency Switcher Professional for WooCommerce"
+msgstr "FOX - Currency Switcher Professional for WooCommerce"
+
+#. Plugin URI of the plugin
+#: index.php
+msgid "https://currency-switcher.com/"
+msgstr "https://currency-switcher.com/"
+
+#. Description of the plugin
+#: index.php
+msgid "Currency Switcher for WooCommerce that allows to the visitors and customers on your woocommerce store site switch currencies and optionally apply selected currency on checkout"
+msgstr "WooCommerce ストアの訪問者やお客様が通貨を切り替えられ、選択した通貨を購入手続きにも適用できる WooCommerce 用通貨スイッチャー"
+
+#. Author of the plugin
+#: index.php
+msgid "realmag777"
+msgstr "realmag777"
+
+#. Author URI of the plugin
+#: index.php
+msgid "https://pluginus.net/"
+msgstr "https://pluginus.net/"
+
+#. translators: %1$s refers to the price. This string is meant to prefix another string below, e.g."$5 now, and $5 on March 15th each year"
+#: classes/compatibility/woocommerce_subscriptions.php:228
+#, php-format
+msgid "%1$s now, and "
+msgstr "今すぐ %1$s、その後 "
+
+#. translators: 1$: recurring amount string, 2$: day of the week (e.g."$10 every Wednesday").
+#: classes/compatibility/woocommerce_subscriptions.php:239
+#, php-format
+msgid "%1$s every %2$s"
+msgstr "毎週 %2$s に %1$s"
+
+#. translators: 1$: recurring amount string, 2$: period, 3$: day of the week (e.g."$10 every 2nd week on Wednesday").
+#: classes/compatibility/woocommerce_subscriptions.php:244
+#, php-format
+msgid "%1$s every %2$s on %3$s"
+msgstr "%2$s ごとの %3$s に %1$s"
+
+#. translators: placeholder is recurring amount.
+#: classes/compatibility/woocommerce_subscriptions.php:257
+#, php-format
+msgid "%s on the last day of each month"
+msgstr "毎月末日に %s"
+
+#. translators: 1$: recurring amount, 2$: day of the month (e.g."23rd") (e.g."$5 every 23rd of each month").
+#: classes/compatibility/woocommerce_subscriptions.php:262
+#, php-format
+msgid "%1$s on the %2$s of each month"
+msgstr "毎月 %2$s に %1$s"
+
+#. translators: 1$: recurring amount, 2$: interval (e.g."3rd") (e.g."$10 on the last day of every 3rd month").
+#: classes/compatibility/woocommerce_subscriptions.php:272
+#, php-format
+msgid "%1$s on the last day of every %2$s month"
+msgstr "%2$s か月ごとの末日に %1$s"
+
+#. translators: 1$: <price> on the, 2$: <date> day of every, 3$: <interval> month (e.g."$10 on the 23rd day of every 2nd month").
+#: classes/compatibility/woocommerce_subscriptions.php:281
+#, php-format
+msgid "%1$s on the %2$s day of every %3$s month"
+msgstr "%3$s か月ごとの %2$s 日に %1$s"
+
+#. translators: 1$: <price> on, 2$: <date>, 3$: <month> each year (e.g."$15 on March 15th each year").
+#: classes/compatibility/woocommerce_subscriptions.php:295
+#, php-format
+msgid "%1$s on %2$s %3$s each year"
+msgstr "毎年 %2$s %3$s に %1$s"
+
+#. translators: 1$: recurring amount, 2$: month (e.g."March"), 3$: day of the month (e.g."23rd").
+#: classes/compatibility/woocommerce_subscriptions.php:305
+#, php-format
+msgid "%1$s on %2$s %3$s every %4$s year"
+msgstr "%4$s 年ごとの %2$s %3$s に %1$s"
+
+#. translators: 1$: recurring amount, 2$: subscription period (e.g."month" or"3 months") (e.g."$15 / month" or"$15 every 2nd month").
+#: classes/compatibility/woocommerce_subscriptions.php:320
+#, php-format
+msgid "%1$s / %2$s"
+msgid_plural "%1$s every %2$s"
+msgstr[0] "%1$s / %2$s"
+
+#. translators: billing period (e.g."every week").
+#: classes/compatibility/woocommerce_subscriptions.php:332
+#, php-format
+msgid "every %s"
+msgstr "%s ごと"
+
+#. translators: 1$: subscription string (e.g."$10 up front then $5 on March 23rd every 3rd year"), 2$: length (e.g."4 years").
+#: classes/compatibility/woocommerce_subscriptions.php:344
+#, php-format
+msgid "%1$s for %2$s"
+msgstr "%1$s (期間: %2$s)"
+
+#. translators: 1$: subscription string (e.g."$15 on March 15th every 3 years for 6 years"), 2$: trial length (e.g.:"with 4 months free trial").
+#: classes/compatibility/woocommerce_subscriptions.php:351
+#, php-format
+msgid "%1$s with %2$s free trial"
+msgstr "%1$s、%2$s の無料お試し付き"
+
+#. translators: 1$: subscription string (e.g."$15 on March 15th every 3 years for 6 years with 2 months free trial"), 2$: signup fee price (e.g."and a $30 sign-up fee").
+#: classes/compatibility/woocommerce_subscriptions.php:358
+#, php-format
+msgid "%1$s and a %2$s sign-up fee"
+msgstr "%1$s、登録料 %2$s"
+
+#. translators: %s is a currency or value.
+#: classes/fixed/fixed_shipping.php:30
+#, php-format
+msgid "Fixed cost %s"
+msgstr "固定送料 %s"
+
+#: classes/fixed/fixed_shipping.php:32 classes/fixed/fixed_shipping_free.php:31 views/fixed/product_coupon_data.php:13 views/fixed/product_coupon_restriction_data.php:13 views/fixed/product_coupon_restriction_data.php:17 views/fixed/product_price_data.php:14 views/fixed/product_price_data.php:20 views/fixed/product_price_data.php:44 views/fixed/product_price_data.php:50 views/fixed/product_user_role_data.php:30 views/fixed/product_user_role_data.php:36
+msgid "auto"
+msgstr "自動"
+
+#. translators: %s is a currency or value.
+#: classes/fixed/fixed_shipping_free.php:29
+#, php-format
+msgid "Minimum order amount in %s"
+msgstr "%s での最低注文金額"
+
+#: classes/Rates/Aggregators/Bank_polskiRateProvider.php:15
+msgid "Bank Polski"
+msgstr "Bank Polski"
+
+#. translators: %s is an error message or value.
+#. translators: %s is a currency code or value.
+#: classes/Rates/Aggregators/Bank_polskiRateProvider.php:39 classes/Rates/Aggregators/Bank_polskiRateProvider.php:51 classes/Rates/Aggregators/BnmRateProvider.php:56 classes/Rates/Aggregators/CryptocompareRateProvider.php:36 classes/Rates/Aggregators/CurrencylayerRateProvider.php:44 classes/Rates/Aggregators/EcbRateProvider.php:34 classes/Rates/Aggregators/EcbRateProvider.php:50 classes/Rates/Aggregators/EcbRateProvider.php:64 classes/Rates/Aggregators/FixerRateProvider.php:46 classes/Rates/Aggregators/MnbRateProvider.php:51 classes/Rates/Aggregators/NatbankRateProvider.php:38 classes/Rates/Aggregators/NatbankRateProvider.php:62 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:46 classes/Rates/Aggregators/PrivatbankRateProvider.php:64 classes/Rates/Aggregators/PrivatbankRateProvider.php:78 classes/Rates/Aggregators/PrivatbankRateProvider.php:83 classes/Rates/Aggregators/PulseverityRateProvider.php:119 classes/Rates/Aggregators/RfRateProvider.php:59 classes/Rates/Aggregators/RfRateProvider.php:73 classes/Rates/Aggregators/RonRateProvider.php:40 classes/Rates/Aggregators/RonRateProvider.php:55 classes/Rates/Aggregators/RonRateProvider.php:71
+#, php-format
+msgid "no data for %s"
+msgstr "%s のデータがありません"
+
+#: classes/Rates/Aggregators/Bank_polskiRateProvider.php:54 classes/Rates/Aggregators/BnmRateProvider.php:27 classes/Rates/Aggregators/BnmRateProvider.php:60 classes/Rates/Aggregators/CryptocompareRateProvider.php:39 classes/Rates/Aggregators/CurrencyapiRateProvider.php:46 classes/Rates/Aggregators/CurrencylayerRateProvider.php:48 classes/Rates/Aggregators/EcbRateProvider.php:23 classes/Rates/Aggregators/EcbRateProvider.php:67 classes/Rates/Aggregators/FixerRateProvider.php:50 classes/Rates/Aggregators/MnbRateProvider.php:54 classes/Rates/Aggregators/NatbankRateProvider.php:65 classes/Rates/Aggregators/NatbankRateProvider.php:68 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:50 classes/Rates/Aggregators/PrivatbankRateProvider.php:86 classes/Rates/Aggregators/RateProvider.php:52 classes/Rates/Aggregators/RfRateProvider.php:24 classes/Rates/Aggregators/RfRateProvider.php:76 classes/Rates/Aggregators/RonRateProvider.php:24 classes/Rates/Aggregators/RonRateProvider.php:74 classes/Rates/Aggregators/YahooRateProvider.php:62
+msgid "It looks like the aggregator server sent an incorrect response."
+msgstr "レート取得元のサーバーから不正な応答が返されたようです。"
+
+#: classes/Rates/Aggregators/BnmRateProvider.php:15
+msgid "Bnm"
+msgstr "Bnm"
+
+#: classes/Rates/Aggregators/CryptocompareRateProvider.php:15
+msgid "Crypto Compare"
+msgstr "Crypto Compare"
+
+#. translators: %s is an error message or value.
+#. translators: %s is a currency code or value.
+#: classes/Rates/Aggregators/CryptocompareRateProvider.php:29 classes/Rates/Aggregators/CurrencylayerRateProvider.php:41 classes/Rates/Aggregators/FixerRateProvider.php:38 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:39 classes/Rates/Aggregators/PulseverityRateProvider.php:102
+#, php-format
+msgid "Aggregator Error:%s"
+msgstr "レート取得元エラー:%s"
+
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:15 classes/Rates/Aggregators/FixerRateProvider.php:16
+msgid "Currency API"
+msgstr "Currency API"
+
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:21 classes/Rates/Aggregators/CurrencylayerRateProvider.php:21 classes/Rates/Aggregators/FixerRateProvider.php:22 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:21 classes/Rates/Aggregators/PulseverityRateProvider.php:35
+msgid "This aggregator requires a license code"
+msgstr "このレート取得元にはライセンスコードが必要です"
+
+#. translators: %s is an error message or value.
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:40
+#, php-format
+msgid "Aggregator Error: %s"
+msgstr "レート取得元エラー: %s"
+
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:42
+msgid "Invalid API key or no data for these currencies:"
+msgstr "API キーが無効か、次の通貨のデータがありません:"
+
+#: classes/Rates/Aggregators/CurrencylayerRateProvider.php:15
+msgid "Currency layer"
+msgstr "Currency layer"
+
+#: classes/Rates/Aggregators/EcbRateProvider.php:10
+msgid "ECB"
+msgstr "ECB"
+
+#: classes/Rates/Aggregators/MnbRateProvider.php:14
+msgid "MNB"
+msgstr "MNB"
+
+#: classes/Rates/Aggregators/NatbankRateProvider.php:16
+msgid "National Bank"
+msgstr "National Bank"
+
+#: classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:15
+msgid "Open Exchange Rates"
+msgstr "Open Exchange Rates"
+
+#: classes/Rates/Aggregators/PrivatbankRateProvider.php:16
+msgid "Private Bank"
+msgstr "Private Bank"
+
+#: classes/Rates/Aggregators/PulseverityRateProvider.php:22
+msgid "Pulse Verity"
+msgstr "Pulse Verity"
+
+#: classes/Rates/Aggregators/PulseverityRateProvider.php:30
+msgid "Pulse Verity works only with USD as the base currency"
+msgstr "Pulse Verity は基本通貨が USD の場合のみ動作します"
+
+#. translators: %s is a currency code.
+#: classes/Rates/Aggregators/PulseverityRateProvider.php:48
+#, php-format
+msgid "Pulse Verity provides crypto currencies only, %s is not a crypto currency"
+msgstr "Pulse Verity は暗号資産にのみ対応しています。%s は暗号資産ではありません"
+
+#: classes/Rates/Aggregators/RfRateProvider.php:15
+msgid "RF"
+msgstr "RF"
+
+#: classes/Rates/Aggregators/RonRateProvider.php:15
+msgid "Ron"
+msgstr "Ron"
+
+#: classes/Rates/Aggregators/YahooRateProvider.php:16
+msgid "Yahoo"
+msgstr "Yahoo"
+
+#: classes/Rates/Aggregators/YahooRateProvider.php:31 classes/Rates/Aggregators/YahooRateProvider.php:45 classes/Rates/Aggregators/YahooRateProvider.php:59
+msgid "There is no data for these currencies:"
+msgstr "次の通貨のデータがありません:"
+
+#: classes/smart-designer.php:75
+msgid "Loading ..."
+msgstr "読み込み中..."
+
+#: classes/smart-designer.php:76
+msgid "Loaded!"
+msgstr "読み込み完了"
+
+#: classes/smart-designer.php:77
+msgid "Something wrong!"
+msgstr "問題が発生しました"
+
+#: classes/smart-designer.php:78
+msgid "saving ..."
+msgstr "保存中..."
+
+#: classes/smart-designer.php:79
+msgid "Saved!"
+msgstr "保存しました"
+
+#: classes/smart-designer.php:80 classes/woocs.php:1353
+msgid "Are you sure?"
+msgstr "本当によろしいですか ?"
+
+#: classes/smart-designer.php:81
+msgid "Created!"
+msgstr "作成しました"
+
+#: classes/smart-designer.php:82
+msgid "Creating ..."
+msgstr "作成中..."
+
+#: classes/smart-designer.php:83
+msgid "Select currency"
+msgstr "通貨を選択"
+
+#: classes/smart-designer.php:84 views/widgets/selector_form.php:12
+msgid "Width"
+msgstr "表示幅"
+
+#: classes/smart-designer.php:85
+msgid "Width 100%"
+msgstr "表示幅 100%"
+
+#: classes/smart-designer.php:86
+msgid "Scale"
+msgstr "スケール"
+
+#: classes/smart-designer.php:87
+msgid "Description font size"
+msgstr "説明のフォントサイズ"
+
+#: classes/smart-designer.php:88
+msgid "Show title"
+msgstr "タイトルを表示"
+
+#: classes/smart-designer.php:89
+msgid "Title value"
+msgstr "タイトルのテキスト"
+
+#: classes/smart-designer.php:90
+msgid "Title font size"
+msgstr "タイトルのフォントサイズ"
+
+#: classes/smart-designer.php:91
+msgid "Title color"
+msgstr "タイトルの色"
+
+#: classes/smart-designer.php:92
+msgid "Title font"
+msgstr "タイトルのフォント"
+
+#: classes/smart-designer.php:93
+msgid "Border radius"
+msgstr "枠線の角丸"
+
+#: classes/smart-designer.php:94
+msgid "Border color"
+msgstr "枠線の色"
+
+#: classes/smart-designer.php:95
+msgid "Show flag"
+msgstr "国旗を表示"
+
+#: classes/smart-designer.php:96 views/widgets/selector_form.php:36
+msgid "Flag position"
+msgstr "国旗の位置"
+
+#: classes/smart-designer.php:97
+msgid "Flag height"
+msgstr "国旗の高さ"
+
+#: classes/smart-designer.php:98
+msgid "Flag vertical position"
+msgstr "国旗の垂直位置"
+
+#: classes/smart-designer.php:99
+msgid "Show description"
+msgstr "説明を表示"
+
+#: classes/smart-designer.php:100
+msgid "Description color"
+msgstr "説明の色"
+
+#: classes/smart-designer.php:101
+msgid "Description font"
+msgstr "説明のフォント"
+
+#: classes/smart-designer.php:102
+msgid "Background color"
+msgstr "背景色"
+
+#: classes/smart-designer.php:103
+msgid "Pointer color"
+msgstr "ポインターの色"
+
+#: classes/smart-designer.php:104
+msgid "Options divider color"
+msgstr "選択肢の区切り線の色"
+
+#: classes/smart-designer.php:105
+msgid "Options divider size"
+msgstr "選択肢の区切り線の太さ"
+
+#: classes/smart-designer.php:106
+msgid "Border width"
+msgstr "枠線の太さ"
+
+#: classes/smart-designer.php:107
+msgid "Max open height"
+msgstr "展開時の最大の高さ"
+
+#: classes/smart-designer.php:108
+msgid "Title Bold"
+msgstr "タイトルを太字で表示"
+
+#: classes/smart-designer.php:109
+msgid "Deleting ..."
+msgstr "削除中..."
+
+#: classes/smart-designer.php:110
+msgid "Deleted!"
+msgstr "削除しました"
+
+#: classes/smart-designer.php:111 views/plugin_options_2.php:2296
+msgid "delete"
+msgstr "削除"
+
+#: classes/smart-designer.php:112 views/plugin_options_2.php:2292
+msgid "edit"
+msgstr "編集"
+
+#: classes/smart-designer.php:113
+msgid "Use special keywords and their combination: __CODE__, __SIGN__, __DESCR__. Also you can use usual static text. Example: __CODE__ - __SIGN__"
+msgstr "特別なキーワードとその組み合わせを使用できます: __CODE__, __SIGN__, __DESCR__。通常の固定テキストも使用できます。例: __CODE__ - __SIGN__"
+
+#: classes/smart-designer.php:114
+msgid "Currencies do not exist or are not visible. Please make them visible under Currencies → Visible and then click the Save button."
+msgstr "通貨が存在しないか、表示されていません。「通貨」→「表示」で表示に設定してから、「保存」ボタンをクリックしてください。"
+
+#: classes/statistic.php:302
+msgid "Currencies popularity"
+msgstr "通貨の人気度"
+
+#: classes/statistic.php:305
+msgid "Countries popularity"
+msgstr "国の人気度"
+
+#: classes/widgets/widget-currency-converter.php:11 classes/widgets/widget-currency-converter.php:38
+msgid "WooCommerce Currency Converter"
+msgstr "WooCommerce 通貨コンバーター"
+
+#: classes/widgets/widget-currency-converter.php:14
+msgid "WooCommerce Currency Converter by realmag777"
+msgstr "WooCommerce 通貨コンバーター by realmag777"
+
+#: classes/widgets/widget-currency-rates.php:11 classes/widgets/widget-currency-rates.php:38
+msgid "WooCommerce Currency Rates"
+msgstr "WooCommerce 為替レート"
+
+#: classes/widgets/widget-currency-rates.php:14
+msgid "WooCommerce Currency Rates by realmag777"
+msgstr "WooCommerce 為替レート by realmag777"
+
+#: classes/widgets/widget-woocs-selector.php:9 classes/widgets/widget-woocs-selector.php:39
+msgid "FOX Currency Switcher"
+msgstr "FOX 通貨スイッチャー"
+
+#: classes/widgets/widget-woocs-selector.php:12
+msgid "Currency Switcher for WooCommerce by realmag777"
+msgstr "WooCommerce 用通貨スイッチャー by realmag777"
+
+#: classes/woocs.php:196
+msgid "EU countries"
+msgstr "EU 諸国"
+
+#: classes/woocs.php:918
+msgid "FOX Currency Options"
+msgstr "FOX 通貨オプション"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:945
+#, php-format
+msgid "The following options affect how prices are displayed on the frontend. FOX - Currency Switcher Professional is activated. Set default currency %s please."
+msgstr "以下のオプションは、フロントエンドでの価格の表示方法に影響します。FOX - Currency Switcher Professional が有効化されています。基本通貨は%sで設定してください。"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:945
+msgid "here"
+msgstr "こちら"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:1094
+#, php-format
+msgid "Base currency of the site is: %s"
+msgstr "サイトの基本通貨: %s"
+
+#: classes/woocs.php:1193
+msgid "Settings"
+msgstr "設定"
+
+#: classes/woocs.php:1194
+msgid "Documentation"
+msgstr "ドキュメント"
+
+#: classes/woocs.php:1199
+msgid "Go Pro!"
+msgstr "プロ版にアップグレード"
+
+#: classes/woocs.php:1268 classes/woocs.php:1270
+msgid "FOX Order Info"
+msgstr "FOX 注文情報"
+
+#: classes/woocs.php:1517
+msgid "loading"
+msgstr "読み込み中"
+
+#: classes/woocs.php:1556 classes/woocs.php:1787 views/plugin_options_2.php:366 views/plugin_options_2.php:1988 views/plugin_options_2.php:2469 views/shortcodes/woocs_rates.php:66 views/shortcodes/woocs_rates.php:74
+msgid "Currency"
+msgstr "通貨"
+
+#: classes/woocs.php:1565
+msgid "You do not have permission."
+msgstr "権限がありません。"
+
+#: classes/woocs.php:1781
+msgid "Native WooCommerce price filter does not see data generated by this feature."
+msgstr "WooCommerce 標準の価格フィルターは、この機能で生成されたデータを認識しません。"
+
+#: classes/woocs.php:1782
+msgid "Loading"
+msgstr "読み込み中"
+
+#: classes/woocs.php:1783
+msgid "Save changes please!"
+msgstr "変更を保存してください。"
+
+#: classes/woocs.php:1784
+msgid "Set title!"
+msgstr "タイトルを設定してください。"
+
+#: classes/woocs.php:1785
+msgid "Select flag for"
+msgstr "国旗を選択"
+
+#: classes/woocs.php:1786
+msgid "Enter by hands or use this helper"
+msgstr "手入力するか、このヘルパーを使用してください"
+
+#: classes/woocs.php:1788 views/plugin_options_2.php:308
+msgid "Currency Wizard"
+msgstr "通貨ウィザード"
+
+#: classes/woocs.php:1789
+msgid "Installing"
+msgstr "インストール中"
+
+#: classes/woocs.php:2678
+msgid "Current currency is:"
+msgstr "現在の通貨:"
+
+#: classes/woocs.php:2738
+msgid "Wrong currency code"
+msgstr "通貨コードが正しくありません"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:2762
+#, php-format
+msgid "Your country is: %s. (defined by woocommerce GeoIP functionality)"
+msgstr "検出された国: %s (WooCommerce の GeoIP 機能による判定)"
+
+#: classes/woocs.php:2764
+msgid "Your country is not defined! Troubles with GeoIp service."
+msgstr "国を判定できません。GeoIP サービスに問題があります。"
+
+#: classes/woocs.php:3277
+msgid "Total in basic currency: "
+msgstr "基本通貨での合計: "
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:3820
+#, php-format
+msgid "The maximum spend for this coupon is %s."
+msgstr "このクーポンの最大利用可能額は %s です。"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:3826
+#, php-format
+msgid "The minimum spend for this coupon is %s."
+msgstr "このクーポンを使用できる最小限度額は %s です。"
+
+#: classes/woocs.php:4495
+msgid "Not possible to change the order currency - the exchange rate of this order was not saved, so its amounts can not be recalculated. If you know the rate, set it in the rate update field below."
+msgstr "注文通貨を変更できません。この注文の為替レートが保存されていないため、金額を再計算できません。レートがわかっている場合は、下のレート更新欄で設定してください。"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:5362
+#, php-format
+msgid "(Approx. %s)"
+msgstr "(約 %s)"
+
+#: classes/woocs.php:5754
+msgid "change the rate and this description to the right values"
+msgstr "レートとこの説明を正しい値に変更してください"
+
+#: classes/woocs.php:5995
+msgid "Recalculate all orders"
+msgstr "すべての注文を再計算"
+
+#: classes/woocs.php:5995
+msgid "Recalculate all orders with basic currency. Recommended test this option on the clone of your site! Read the documentation of the plugin about it!"
+msgstr "すべての注文を基本通貨で再計算します。このオプションは、まずサイトの複製で試すことをおすすめします。この件についてはプラグインのドキュメントを必ずお読みください。"
+
+#: classes/woocs.php:6123 classes/woocs.php:6205
+msgid "Security problem"
+msgstr "セキュリティの問題"
+
+#: classes/woocs.php:6131
+msgid "No such profile"
+msgstr "該当するプロファイルがありません"
+
+#: classes/woocs.php:6134
+msgid "Profile is deleted"
+msgstr "プロファイルを削除しました"
+
+#: classes/woocs.php:6216
+msgid "New profile"
+msgstr "新しいプロファイル"
+
+#: classes/woocs.php:6228
+msgid "is updated!"
+msgstr "プロファイルを更新しました"
+
+#: classes/woocs.php:6232
+msgid "is added!"
+msgstr "プロファイルを追加しました"
+
+#: classes/woocs.php:6302
+msgid "Later"
+msgstr "後で"
+
+#: classes/woocs.php:6305
+msgid "Hi! Are you enjoying using "
+msgstr "こんにちは ! "
+
+#: classes/woocs.php:6307
+msgid "FOX - Currency Switcher Professional for WooCommerce?"
+msgstr "FOX - Currency Switcher Professional for WooCommerce を気に入っていただけていますか ?"
+
+#: classes/woocs.php:6310
+msgid "Yes, I love it"
+msgstr "はい、気に入っています"
+
+#: classes/woocs.php:6310
+msgid "Not really..."
+msgstr "あまり..."
+
+#: classes/woocs.php:6315
+msgid "That's awesome! Could you please do us a BIG favor and give it a 5-star rating on "
+msgstr "それはよかったです ! よろしければ "
+
+#: classes/woocs.php:6317
+msgid " to help us spread the word and boost our motivation?"
+msgstr " で5つ星の評価をお願いできませんか ? 多くの方にプラグインを知っていただくきっかけになり、私たちの励みにもなります。"
+
+#: classes/woocs.php:6322
+msgid "Okay, you deserve it"
+msgstr "はい、評価します"
+
+#: classes/woocs.php:6323
+msgid "Nope, maybe later"
+msgstr "いいえ、また後で"
+
+#: classes/woocs.php:6324
+msgid "I already did"
+msgstr "すでに評価しました"
+
+#: classes/woocs.php:6329
+msgid "We are sorry to hear you aren't enjoying FOX. We would love a chance to improve it. Could you take a minute and let us know what we can do better?"
+msgstr "FOX にご満足いただけていないとのこと、申し訳ありません。ぜひ改善させてください。どのような点を改善すればよいか、少しお時間をいただいてお聞かせいただけますか ?"
+
+#: classes/woocs.php:6331
+msgid "Give Feedback"
+msgstr "フィードバックを送る"
+
+#: classes/woocs.php:6332
+msgid "No thanks"
+msgstr "いいえ、結構です"
+
+#. translators: %1$s is the formatted order total, %2$s is the number of items.
+#: classes/woocs.php:6515
+#, php-format
+msgid "%1$s for %2$s item"
+msgid_plural "%1$s for %2$s items"
+msgstr[0] "%2$s点 %1$s"
+
+#: classes/woocs.php:6563
+msgid "Oh no! It looks like you are using two different currency switching plugins and this may lead to incorrect conversion and payment problems"
+msgstr "注意: 2つの異なる通貨切り替えプラグインを使用しているようです。換算が正しく行われなかったり、支払いに問題が発生したりする可能性があります"
+
+#: classes/woocs.php:6567
+msgid "Incompatible plugin:"
+msgstr "互換性のないプラグイン:"
+
+#: classes/woocs.php:6574
+msgid "We strongly recommend disabling one of these plugins for stable operation of your site."
+msgstr "サイトを安定して運用するため、いずれかのプラグインを無効化することを強くおすすめします。"
+
+#: classes/woocs.php:6593 classes/woocs.php:6645
+msgid "Product not found"
+msgstr "商品が見つかりません"
+
+#: views/fixed/product_coupon_data.php:12
+msgid "Coupon amount"
+msgstr "クーポン額"
+
+#: views/fixed/product_coupon_data.php:18 views/fixed/product_coupon_restriction_data.php:22 views/fixed/product_price_data.php:25 views/fixed/product_price_data.php:55 views/fixed/product_user_role_data.php:41 views/plugin_options_2.php:2656 views/plugin_options_2.php:2657
+msgid "Remove"
+msgstr "削除"
+
+#: views/fixed/product_coupon_data.php:32
+msgid "The coupon fixed amount rules"
+msgstr "クーポンの固定額ルール"
+
+#: views/fixed/product_coupon_data.php:43
+msgid "FOX - the coupon fixed amount"
+msgstr "FOX - クーポンの固定額"
+
+#: views/fixed/product_coupon_data.php:43
+msgid "Here you can set FIXED amount for the coupon for any currency you want. In the case of empty amount field recounting by rate will work!"
+msgstr "ここでは、任意の通貨ごとにクーポンの固定額を設定できます。金額欄が空の場合は、レートによる換算が適用されます。"
+
+#: views/fixed/product_coupon_data.php:54 views/fixed/product_coupon_restriction_data.php:59 views/fixed/product_price_data.php:140
+msgid "Add"
+msgstr "追加"
+
+#: views/fixed/product_coupon_data.php:55 views/fixed/product_coupon_restriction_data.php:60 views/fixed/product_price_data.php:141
+msgid "Add all"
+msgstr "すべて追加"
+
+#: views/fixed/product_coupon_restriction_data.php:12
+msgid "Minimum spend"
+msgstr "最小額"
+
+#: views/fixed/product_coupon_restriction_data.php:16
+msgid "Maximum spend"
+msgstr "利用上限額"
+
+#: views/fixed/product_coupon_restriction_data.php:36
+msgid "The coupon fixed Minimum and Maximum spend rules"
+msgstr "クーポンの最小額と利用上限額の固定ルール"
+
+#: views/fixed/product_coupon_restriction_data.php:48
+msgid "FOX - fixed Minimum and Maximum spend"
+msgstr "FOX - 最小額と利用上限額の固定値"
+
+#: views/fixed/product_coupon_restriction_data.php:48
+msgid "Here you can set FIXED amount for the coupon for any the currency you want. In the case of empty amount field - will work recounting by rate!"
+msgstr "ここでは、任意の通貨ごとにクーポンの固定額を設定できます。金額欄が空の場合は、レートによる換算が適用されます。"
+
+#: views/fixed/product_price_data.php:13 views/fixed/product_price_data.php:43 views/fixed/product_user_role_data.php:29
+msgid "Regular price"
+msgstr "標準価格"
+
+#: views/fixed/product_price_data.php:19 views/fixed/product_price_data.php:49 views/fixed/product_user_role_data.php:35
+msgid "Sale price"
+msgstr "セール価格"
+
+#: views/fixed/product_price_data.php:70
+msgid "select some countries"
+msgstr "国を選択"
+
+#: views/fixed/product_price_data.php:78 views/plugin_options_2.php:1854
+msgid "GeoIP profiles"
+msgstr "GeoIP プロファイル"
+
+#: views/fixed/product_price_data.php:93
+msgid "Load countries from profile"
+msgstr "プロファイルから国を読み込む"
+
+#: views/fixed/product_price_data.php:111
+msgid "The product fixed prices rules"
+msgstr "商品の固定価格ルール"
+
+#: views/fixed/product_price_data.php:115
+msgid "The product custom GeoIP rules"
+msgstr "商品のカスタム GeoIP ルール"
+
+#: views/fixed/product_price_data.php:129
+msgid "FOX - the product fixed prices"
+msgstr "FOX - 商品の固定価格"
+
+#: views/fixed/product_price_data.php:129
+msgid "Here you can set FIXED price for the product for any the currency you want. In the case of empty amount field - will work recounting by rate!"
+msgstr "ここでは、任意の通貨ごとに商品の固定価格を設定できます。金額欄が空の場合は、レートによる換算が適用されます。"
+
+#: views/fixed/product_price_data.php:165
+msgid "FOX - the product custom GeoIP rules"
+msgstr "FOX - 商品のカスタム GeoIP ルール"
+
+#: views/fixed/product_price_data.php:165
+msgid "Here you can set prices in the basic currency for different countries, and recount will be done relatively of this values. ATTENTION: fixed price has higher priority!"
+msgstr "ここでは、国ごとに基本通貨での価格を設定でき、その値を基準に換算が行われます。注意: 固定価格の方が優先されます。"
+
+#: views/fixed/product_price_data.php:167 views/fixed/product_user_role_data.php:72
+msgid "Add group"
+msgstr "グループを追加"
+
+#: views/fixed/product_user_role_data.php:14
+msgid "The price based on user role"
+msgstr "権限グループ別の価格"
+
+#: views/fixed/product_user_role_data.php:54
+msgid "select user role"
+msgstr "権限グループを選択"
+
+#: views/fixed/product_user_role_data.php:70
+msgid "FOX - the price based on user role"
+msgstr "FOX - 権限グループ別の価格"
+
+#: views/fixed/product_user_role_data.php:70
+msgid "Gives ability to set different prices for each user role. Native WooCommerce price filter is blind for this data!"
+msgstr "権限グループごとに異なる価格を設定できます。WooCommerce 標準の価格フィルターはこのデータを認識しません。"
+
+#. translators: %s is a variable value.
+#: views/plugin_options_2.php:27
+#, php-format
+msgid "FOX - Currency Switcher Professional for WooCommerce %s"
+msgstr "FOX - Currency Switcher Professional for WooCommerce %s"
+
+#. translators: %s is plugin version
+#: views/plugin_options_2.php:41
+#, php-format
+msgid "Maintained for WooCommerce v.%s.x"
+msgstr "WooCommerce v.%s.x 対応"
+
+#. translators: %s is a variable value.
+#: views/plugin_options_2.php:214
+#, php-format
+msgid "Your version of WooCommerce plugin is too obsolete. Update minimum to %s version to avoid malfunctionality!"
+msgstr "お使いの WooCommerce プラグインのバージョンが古すぎます。不具合を避けるため、バージョン %s 以上に更新してください。"
+
+#: views/plugin_options_2.php:226
+msgid "Currencies"
+msgstr "通貨"
+
+#: views/plugin_options_2.php:232
+msgid "Options"
+msgstr "オプション"
+
+#: views/plugin_options_2.php:238
+msgid "Advanced"
+msgstr "高度な設定"
+
+#: views/plugin_options_2.php:248
+msgid "Payments"
+msgstr "決済"
+
+#: views/plugin_options_2.php:259
+msgid "GeoIP"
+msgstr "GeoIP"
+
+#: views/plugin_options_2.php:268 views/plugin_options_2.php:1268 views/plugin_options_2.php:1279 views/plugin_options_2.php:1965
+msgid "Statistic"
+msgstr "統計"
+
+#: views/plugin_options_2.php:276
+msgid "Designer"
+msgstr "デザイナー"
+
+#: views/plugin_options_2.php:284 views/plugin_options_2.php:1464
+msgid "Side"
+msgstr "サイド"
+
+#: views/plugin_options_2.php:291
+msgid "Help"
+msgstr "ヘルプ"
+
+#: views/plugin_options_2.php:304
+msgid "Prepend Currency"
+msgstr "先頭に通貨を追加"
+
+#: views/plugin_options_2.php:305
+msgid "Update all rates"
+msgstr "すべてのレートを更新"
+
+#: views/plugin_options_2.php:306
+msgid "Add custom currency symbols"
+msgstr "カスタム通貨記号を追加"
+
+#: views/plugin_options_2.php:314
+msgid "Not styled drop-down"
+msgstr "スタイルなしのドロップダウン"
+
+#: views/plugin_options_2.php:315
+msgid "Style #1"
+msgstr "スタイル #1"
+
+#: views/plugin_options_2.php:316
+msgid "Style #2"
+msgstr "スタイル #2"
+
+#: views/plugin_options_2.php:317
+msgid "Style #3"
+msgstr "スタイル #3"
+
+#: views/plugin_options_2.php:318
+msgid "Flags (as images)"
+msgstr "国旗 (画像)"
+
+#: views/plugin_options_2.php:320
+msgid "ddslick drop-down"
+msgstr "ddslick ドロップダウン"
+
+#: views/plugin_options_2.php:321
+msgid "Chosen drop-down"
+msgstr "Chosen ドロップダウン"
+
+#: views/plugin_options_2.php:322
+msgid "Chosen dark drop-down"
+msgstr "Chosen ダークドロップダウン"
+
+#: views/plugin_options_2.php:323
+msgid "wSelect drop-down"
+msgstr "wSelect ドロップダウン"
+
+#: views/plugin_options_2.php:329
+msgid "How to display currency switcher (by default) on the site front. (NEW) Make your attention on skins with numbers - you can use them on the same page with different designs in shortcode [woocs] described in its attribute style and style number (see Codex page in Info Help tab)!"
+msgstr "サイトのフロントに通貨スイッチャーを (デフォルトで) どのように表示するかを設定します。(新機能) 番号付きのスキンにご注目ください。ショートコード [woocs] の属性 style でスタイル番号を指定すると、同じページで異なるデザインを使い分けられます (「ヘルプ」タブの Codex ページを参照)。"
+
+#: views/plugin_options_2.php:362 views/plugin_options_2.php:2442
+msgid "Basic"
+msgstr "基本"
+
+#: views/plugin_options_2.php:363
+msgid "Move"
+msgstr "移動"
+
+#: views/plugin_options_2.php:365 views/plugin_options_2.php:2323 views/plugin_options_2.php:2456 views/plugin_options_2.php:2465 views/shortcodes/woocs_rates.php:65 views/shortcodes/woocs_rates.php:73
+msgid "Flag"
+msgstr "国旗"
+
+#: views/plugin_options_2.php:368 views/plugin_options_2.php:2481
+msgid "Position"
+msgstr "位置"
+
+#: views/plugin_options_2.php:369 views/plugin_options_2.php:2510
+msgid "Rate+%"
+msgstr "レート+%"
+
+#: views/plugin_options_2.php:370 views/plugin_options_2.php:2536
+msgid "Rate floor/ceiling"
+msgstr "レートの下限/上限"
+
+#: views/plugin_options_2.php:371 views/plugin_options_2.php:2563
+msgid "Decimal"
+msgstr "小数点以下の桁数"
+
+#: views/plugin_options_2.php:373 views/plugin_options_2.php:2585 views/plugin_options_2.php:2587
+msgid "Separators"
+msgstr "区切り文字"
+
+#: views/plugin_options_2.php:375 views/plugin_options_2.php:2617
+msgid "Visible"
+msgstr "表示"
+
+#: views/plugin_options_2.php:376 views/plugin_options_2.php:2622
+msgid "Cents"
+msgstr "小数部"
+
+#: views/plugin_options_2.php:377 views/plugin_options_2.php:506 views/plugin_options_2.php:524 views/plugin_options_2.php:542 views/plugin_options_2.php:565 views/plugin_options_2.php:583 views/plugin_options_2.php:601 views/plugin_options_2.php:638 views/plugin_options_2.php:774 views/plugin_options_2.php:792 views/plugin_options_2.php:810 views/plugin_options_2.php:828 views/plugin_options_2.php:846 views/plugin_options_2.php:864 views/plugin_options_2.php:882 views/plugin_options_2.php:900 views/plugin_options_2.php:918 views/plugin_options_2.php:938 views/plugin_options_2.php:956 views/plugin_options_2.php:974 views/plugin_options_2.php:992 views/plugin_options_2.php:1010 views/plugin_options_2.php:1043 views/plugin_options_2.php:1065 views/plugin_options_2.php:1090 views/plugin_options_2.php:1127 views/plugin_options_2.php:1149 views/plugin_options_2.php:1180 views/plugin_options_2.php:1202 views/plugin_options_2.php:1257 views/plugin_options_2.php:1286 views/plugin_options_2.php:1304 views/plugin_options_2.php:1321 views/plugin_options_2.php:1338 views/plugin_options_2.php:1353 views/plugin_options_2.php:1406 views/plugin_options_2.php:1449 views/plugin_options_2.php:1482 views/plugin_options_2.php:1507 views/plugin_options_2.php:1531 views/plugin_options_2.php:1556 views/plugin_options_2.php:1581 views/plugin_options_2.php:1606 views/plugin_options_2.php:1641 views/plugin_options_2.php:1663 views/plugin_options_2.php:1685 views/plugin_options_2.php:1713 views/plugin_options_2.php:2322 views/plugin_options_2.php:2652
+msgid "Description"
+msgstr "説明"
+
+#: views/plugin_options_2.php:408
+msgid "Append Currency"
+msgstr "末尾に通貨を追加"
+
+#: views/plugin_options_2.php:410
+msgid "Read wiki about Currency Active codes  <-  Get right currencies codes here if you are not sure about it!"
+msgstr "現行の通貨コードについて Wiki を読む  <-  通貨コードがわからない場合は、ここで正しいコードを確認してください。"
+
+#: views/plugin_options_2.php:432
+msgid "Install your own set of selected currencies in one click! Also you can install from here only one selected currency. Remember: if you not found currency you need here - you can always add it by hands using Prepend/Append Currency button! If you do not like preselected currency symbols you can always add your own in tab Options."
+msgstr "選択した通貨のセットをワンクリックでインストールできます。ここから1つの通貨だけをインストールすることもできます。必要な通貨が見つからない場合は、「先頭に通貨を追加」/「末尾に通貨を追加」ボタンでいつでも手動で追加できます。あらかじめ用意された通貨記号が気に入らない場合は、「オプション」タブで独自の記号を追加できます。"
+
+#: views/plugin_options_2.php:453
+msgid "Install selected currencies"
+msgstr "選択した通貨をインストール"
+
+#: views/plugin_options_2.php:463
+msgid "Install your own set of selected currencies in one click. Disabled in free version as has no sense because of 2 currencies limitation."
+msgstr "選択した通貨のセットをワンクリックでインストールできます。無料版では通貨が2つに制限されているため、この機能は無効です。"
+
+#: views/plugin_options_2.php:498 views/plugin_options_2.php:516 views/plugin_options_2.php:534 views/plugin_options_2.php:557 views/plugin_options_2.php:575 views/plugin_options_2.php:593 views/plugin_options_2.php:611 views/plugin_options_2.php:766 views/plugin_options_2.php:784 views/plugin_options_2.php:802 views/plugin_options_2.php:820 views/plugin_options_2.php:838 views/plugin_options_2.php:856 views/plugin_options_2.php:874 views/plugin_options_2.php:892 views/plugin_options_2.php:910 views/plugin_options_2.php:930 views/plugin_options_2.php:948 views/plugin_options_2.php:966 views/plugin_options_2.php:984 views/plugin_options_2.php:1002 views/plugin_options_2.php:1020 views/plugin_options_2.php:1063 views/plugin_options_2.php:1071 views/plugin_options_2.php:1104 views/plugin_options_2.php:1141 views/plugin_options_2.php:1172 views/plugin_options_2.php:1194 views/plugin_options_2.php:1212 views/plugin_options_2.php:1232 views/plugin_options_2.php:1267 views/plugin_options_2.php:1296 views/plugin_options_2.php:1313 views/plugin_options_2.php:1330 views/plugin_options_2.php:1347 views/plugin_options_2.php:1387 views/plugin_options_2.php:1420 views/plugin_options_2.php:1463 views/plugin_options_2.php:1496 views/plugin_options_2.php:1520 views/plugin_options_2.php:1545 views/plugin_options_2.php:1570 views/plugin_options_2.php:1595 views/plugin_options_2.php:1620 views/plugin_options_2.php:1655 views/plugin_options_2.php:1677 views/plugin_options_2.php:1711
+msgid "Option"
+msgstr "オプション"
+
+#: views/plugin_options_2.php:499
+msgid "Welcome currency"
+msgstr "初回訪問時の通貨"
+
+#: views/plugin_options_2.php:501 views/plugin_options_2.php:519 views/plugin_options_2.php:537 views/plugin_options_2.php:560 views/plugin_options_2.php:578 views/plugin_options_2.php:596 views/plugin_options_2.php:614 views/plugin_options_2.php:769 views/plugin_options_2.php:787 views/plugin_options_2.php:805 views/plugin_options_2.php:823 views/plugin_options_2.php:841 views/plugin_options_2.php:859 views/plugin_options_2.php:877 views/plugin_options_2.php:895 views/plugin_options_2.php:913 views/plugin_options_2.php:933 views/plugin_options_2.php:951 views/plugin_options_2.php:969 views/plugin_options_2.php:987 views/plugin_options_2.php:1005 views/plugin_options_2.php:1023 views/plugin_options_2.php:1064 views/plugin_options_2.php:1074 views/plugin_options_2.php:1107 views/plugin_options_2.php:1144 views/plugin_options_2.php:1175 views/plugin_options_2.php:1197 views/plugin_options_2.php:1215 views/plugin_options_2.php:1235 views/plugin_options_2.php:1270 views/plugin_options_2.php:1299 views/plugin_options_2.php:1316 views/plugin_options_2.php:1333 views/plugin_options_2.php:1350 views/plugin_options_2.php:1390 views/plugin_options_2.php:1423 views/plugin_options_2.php:1466 views/plugin_options_2.php:1499 views/plugin_options_2.php:1523 views/plugin_options_2.php:1548 views/plugin_options_2.php:1573 views/plugin_options_2.php:1598 views/plugin_options_2.php:1623 views/plugin_options_2.php:1658 views/plugin_options_2.php:1680 views/plugin_options_2.php:1712
+msgid "Status"
+msgstr "ステータス"
+
+#: views/plugin_options_2.php:509
+msgid "In which currency to show prices for first visit of your customer on your site. Do not do it by private currency to avoid logic mess!"
+msgstr "お客様がサイトを初めて訪問したときに価格を表示する通貨です。動作の混乱を避けるため、非表示の通貨は選択しないでください。"
+
+#: views/plugin_options_2.php:517
+msgid "Currency aggregator"
+msgstr "レート取得元"
+
+#: views/plugin_options_2.php:527
+msgid "Currency aggregators. Note: If you know aggregator which not is represented in FOX write request on support please with suggestion to add it!"
+msgstr "為替レートの取得元です。注: FOX にない取得元をご存じの場合は、追加の提案をサポートまでお送りください。"
+
+#: views/plugin_options_2.php:535
+msgid "Aggregator API key"
+msgstr "レート取得元の API キー"
+
+#: views/plugin_options_2.php:545
+msgid "Some aggregators are required an API key."
+msgstr "一部のレート取得元では API キーが必要です。"
+
+#: views/plugin_options_2.php:545
+msgid "Get free API keys:"
+msgstr "無料の API キーを取得:"
+
+#: views/plugin_options_2.php:545
+msgid "The Free Currency Converter"
+msgstr "The Free Currency Converter"
+
+#: views/plugin_options_2.php:558
+msgid "Currency storage"
+msgstr "選択通貨の保存先"
+
+#: views/plugin_options_2.php:568
+msgid "In some servers there are troubles with sessions, and after currency selecting it reset to welcome currency or geo ip currency. In such cases use transient storage. If it is possible on your hosting use Memcached or Redis!"
+msgstr "サーバーによってはセッションに問題があり、通貨を選択しても初回訪問時の通貨または GeoIP の通貨にリセットされることがあります。その場合はトランジェントによる保存を使用してください。ホスティングで利用できる場合は、Memcached または Redis を使用してください。"
+
+#: views/plugin_options_2.php:576
+msgid "Storage server"
+msgstr "保存先サーバー"
+
+#: views/plugin_options_2.php:586
+msgid "Server or socket for: memcached or redis. Usually is localhost. Read your hosting documentation about what host to use for memcached or redis."
+msgstr "memcached または redis 用のサーバーまたはソケット。通常は localhost です。memcached や redis に使用するホストについては、ホスティングのドキュメントを確認してください。"
+
+#: views/plugin_options_2.php:594
+msgid "Storage port"
+msgstr "保存先ポート"
+
+#: views/plugin_options_2.php:604
+msgid "Port for: memcached or redis. Usually for memcached port is 11211, for redis port is 6379. Read your hosting documentation about what port to use for memcached or redis."
+msgstr "memcached または redis 用のポート。通常、memcached は 11211、redis は 6379 です。memcached や redis に使用するポートについては、ホスティングのドキュメントを確認してください。"
+
+#: views/plugin_options_2.php:612
+msgid "Rate auto update"
+msgstr "レートの自動更新"
+
+#: views/plugin_options_2.php:619
+msgid "no auto update"
+msgstr "自動更新しない"
+
+#: views/plugin_options_2.php:620
+msgid "hourly"
+msgstr "1時間ごと"
+
+#: views/plugin_options_2.php:621
+msgid "twicedaily"
+msgstr "1日2回"
+
+#: views/plugin_options_2.php:622
+msgid "daily"
+msgstr "毎日"
+
+#: views/plugin_options_2.php:623
+msgid "weekly"
+msgstr "毎週"
+
+#: views/plugin_options_2.php:624
+msgid "monthly"
+msgstr "毎月"
+
+#: views/plugin_options_2.php:625
+msgid "special: every 2 hours"
+msgstr "特別: 2時間ごと"
+
+#: views/plugin_options_2.php:626
+msgid "special: each 45 minutes"
+msgstr "特別: 45分ごと"
+
+#: views/plugin_options_2.php:627
+msgid "special: each 30 minutes"
+msgstr "特別: 30分ごと"
+
+#: views/plugin_options_2.php:628
+msgid "special: each 15 minutes"
+msgstr "特別: 15分ごと"
+
+#: views/plugin_options_2.php:629
+msgid "special: each 5 minutes"
+msgstr "特別: 5分ごと"
+
+#: views/plugin_options_2.php:630
+msgid "special: each minute"
+msgstr "特別: 1分ごと"
+
+#: views/plugin_options_2.php:641
+msgid "Currencies rate auto update by WordPress cron."
+msgstr "WordPress cron による為替レートの自動更新。"
+
+#: views/plugin_options_2.php:660
+msgid "less than a second"
+msgstr "1秒未満"
+
+#: views/plugin_options_2.php:700
+msgid "Scheduler:"
+msgstr "スケジューラー:"
+
+#: views/plugin_options_2.php:702
+msgid "no schedule stored yet. Select an interval above and press Save."
+msgstr "スケジュールはまだ保存されていません。上で間隔を選択して「保存」を押してください。"
+
+#: views/plugin_options_2.php:716
+msgid "Last run:"
+msgstr "前回の実行:"
+
+#: views/plugin_options_2.php:721
+#, php-format
+msgid "%s ago"
+msgstr "%s前"
+
+#: views/plugin_options_2.php:724
+msgid "never"
+msgstr "未実行"
+
+#: views/plugin_options_2.php:730
+msgid "Next run:"
+msgstr "次回の実行:"
+
+#: views/plugin_options_2.php:735
+#, php-format
+msgid "overdue by %s, waiting for the next request that loads WordPress"
+msgstr "%s 遅延しています。WordPress を読み込む次のリクエストを待機中"
+
+#: views/plugin_options_2.php:737
+#, php-format
+msgid "in %s"
+msgstr "%s後"
+
+#: views/plugin_options_2.php:743
+msgid "Interval:"
+msgstr "間隔:"
+
+#: views/plugin_options_2.php:751
+msgid "Times are shown in the timezone configured in WordPress settings."
+msgstr "時刻は WordPress の設定で指定したタイムゾーンで表示されます。"
+
+#: views/plugin_options_2.php:767
+msgid "Custom currency symbols"
+msgstr "カスタム通貨記号"
+
+#: views/plugin_options_2.php:777
+msgid "Add your custom currencies symbols in your shop. Example: $USD,AAA,AUD$,DDD,X - separated by commas"
+msgstr "ショップ用のカスタム通貨記号を追加します。例: $USD,AAA,AUD$,DDD,X (カンマ区切り)"
+
+#: views/plugin_options_2.php:785
+msgid "Custom price format"
+msgstr "カスタム価格表示形式"
+
+#: views/plugin_options_2.php:795
+msgid "Set your format how to display price on front. Use keys: __CODE__,__PRICE__. Leave it empty to use default format. Example: __PRICE__ (__CODE__)"
+msgstr "フロントでの価格の表示形式を設定します。使用できるキー: __CODE__,__PRICE__。デフォルトの形式を使う場合は空欄のままにしてください。例: __PRICE__ (__CODE__)"
+
+#: views/plugin_options_2.php:803
+msgid "Prices without cents"
+msgstr "小数部なしの価格"
+
+#: views/plugin_options_2.php:813
+msgid "Recounts prices without cents everywhere like in JPY and TWD which by its nature have not cents. Use comma. Example: UAH,RUB. Test it for checkout after setup!"
+msgstr "JPY や TWD のように本来小数部のない通貨と同様に、すべての箇所で価格を小数部なしで換算します。カンマ区切りで指定します。例: UAH,RUB。設定後、購入手続きで動作を確認してください。"
+
+#: views/plugin_options_2.php:821
+msgid "Show flags by default"
+msgstr "デフォルトで国旗を表示"
+
+#: views/plugin_options_2.php:831
+msgid "Show / Hide flags on the front drop-down"
+msgstr "フロントのドロップダウンで国旗を表示 / 非表示"
+
+#: views/plugin_options_2.php:839
+msgid "No GET data in link"
+msgstr "リンクに GET データを含めない"
+
+#: views/plugin_options_2.php:849
+msgid "Switches currency without GET parameters (?currency=USD) in the link"
+msgstr "リンクに GET パラメーター (?currency=USD) を付けずに通貨を切り替えます"
+
+#: views/plugin_options_2.php:857
+msgid "Show currency symbols"
+msgstr "通貨記号を表示"
+
+#: views/plugin_options_2.php:867
+msgid "Show or hide money symbols on the site front drop-down"
+msgstr "サイトのフロントのドロップダウンで通貨記号を表示または非表示にします"
+
+#: views/plugin_options_2.php:875
+msgid "Show price info icon"
+msgstr "価格情報アイコンを表示"
+
+#: views/plugin_options_2.php:885
+msgid "Show info icon near the price of the product which while its under hover shows prices of products in all currencies"
+msgstr "商品価格の横に情報アイコンを表示します。カーソルを合わせると、すべての通貨での商品価格が表示されます"
+
+#: views/plugin_options_2.php:893
+msgid "Email notice about \"Rate auto update\" results"
+msgstr "「レートの自動更新」結果のメール通知"
+
+#: views/plugin_options_2.php:903
+msgid "After cron done its job - new currency rates will be sent on the site admin email. ATTENTION: if you not got emails - it is mean that PHP function mail() doesnt work on your server or sending emails by this function is locked."
+msgstr "cron の処理が完了すると、新しい為替レートがサイト管理者のメールアドレスに送信されます。注意: メールが届かない場合は、サーバーで PHP 関数 mail() が動作していないか、この関数によるメール送信がブロックされています。"
+
+#: views/plugin_options_2.php:911
+msgid "Hide switcher on checkout page"
+msgstr "購入手続きページで通貨スイッチャーを非表示"
+
+#: views/plugin_options_2.php:921
+msgid "Hide switcher on the checkout page, if it is necessary."
+msgstr "必要に応じて、購入手続きページで通貨スイッチャーを非表示にします。"
+
+#: views/plugin_options_2.php:931
+msgid "Show approximate amount"
+msgstr "概算金額を表示"
+
+#: views/plugin_options_2.php:941
+msgid "Show approximate amount on the checkout page and the cart page with currency of user defined by IP in the GeoIp rules tab. Works only with the currencies rates data and NOT with: fixed prices rules, geo rules."
+msgstr "「GeoIP ルール」タブの設定に従って IP から判定したユーザーの通貨で、購入手続きページとお買い物カゴページに概算金額を表示します。為替レートのデータでのみ動作し、固定価格ルールや GeoIP ルールには対応しません。"
+
+#: views/plugin_options_2.php:949
+msgid "Show approx. price"
+msgstr "概算価格を表示"
+
+#: views/plugin_options_2.php:959
+msgid "Show approximate price on the shop page and the product single page with currency of user defined by IP in the GeoIp rules tab. Works only with currencies rates data and NOT with: fixed prices rules, geo rules."
+msgstr "「GeoIP ルール」タブの設定に従って IP から判定したユーザーの通貨で、ショップページと商品ページに概算価格を表示します。為替レートのデータでのみ動作し、固定価格ルールや GeoIP ルールには対応しません。"
+
+#: views/plugin_options_2.php:967
+msgid "I am using cache plugin on my site"
+msgstr "サイトでキャッシュプラグインを使用している"
+
+#: views/plugin_options_2.php:977
+msgid "Set Yes here ONLY if you are REALLY use cache plugin for your site, for example like Super cache or Hiper cache (doesn matter). + Set \"Custom price format\", for example: __PRICE__ (__CODE__). After enabling this feature - clean your cache to make it works. It will allow show prices in selected currency on all pages of site. Fee for this feature - additional AJAX queries for products prices redrawing."
+msgstr "サイトで実際にキャッシュプラグイン (Super cache、Hiper cache など。種類は問いません) を使用している場合にのみ「はい」に設定してください。さらに「カスタム価格表示形式」を設定してください (例: __PRICE__ (__CODE__))。この機能を有効にした後、キャッシュをクリアすると動作します。これにより、サイトのすべてのページで選択した通貨の価格を表示できます。その代わり、商品価格を再描画するための AJAX リクエストが追加で発生します。"
+
+#: views/plugin_options_2.php:985
+msgid "Prices preloader"
+msgstr "価格プリローダー"
+
+#: views/plugin_options_2.php:995
+msgid "For ajax  redraw."
+msgstr "AJAX による再描画用。"
+
+#: views/plugin_options_2.php:1003
+msgid "Show options button on top admin bar."
+msgstr "ツールバーにオプションボタンを表示"
+
+#: views/plugin_options_2.php:1013
+msgid "Show FOX options button on top admin bar for quick access. Very handy for active work. Visible for site administrators only!"
+msgstr "すばやくアクセスできるよう、ツールバーに FOX のオプションボタンを表示します。頻繁に設定を変更する場合に便利です。サイト管理者にのみ表示されます。"
+
+#: views/plugin_options_2.php:1021
+msgid "Disable on pages"
+msgstr "無効にするページ"
+
+#: views/plugin_options_2.php:1027
+msgid "Direct use"
+msgstr "通常の適用"
+
+#: views/plugin_options_2.php:1028
+msgid "Reverse use"
+msgstr "逆の適用"
+
+#: views/plugin_options_2.php:1035
+msgid "Reverse this option"
+msgstr "このオプションを反転"
+
+#: views/plugin_options_2.php:1046
+msgid "Disabling or Enabling FOX on the described pages only. Use comma and pages slugs. Example: blog,account"
+msgstr "指定したページでのみ FOX を無効化または有効化します。ページのスラッグをカンマ区切りで指定してください。例: blog,account"
+
+#: views/plugin_options_2.php:1072 views/plugin_options_2.php:1083
+msgid "Is multiple allowed"
+msgstr "選択通貨での支払いを許可"
+
+#: views/plugin_options_2.php:1078 views/plugin_options_2.php:1274
+msgid "No"
+msgstr "いいえ"
+
+#: views/plugin_options_2.php:1079 views/plugin_options_2.php:1275
+msgid "Yes"
+msgstr "はい"
+
+#: views/plugin_options_2.php:1093
+msgid "Customer will pay using selected currency (Yes) or using default currency (No)."
+msgstr "お客様が選択した通貨で支払う (はい) か、基本通貨で支払う (いいえ) かを設定します。"
+
+#: views/plugin_options_2.php:1105
+msgid "Individual fixed prices rules for each product"
+msgstr "商品ごとの個別の固定価格ルール"
+
+#: views/plugin_options_2.php:1118 views/plugin_options_2.php:1243
+msgid "Watch video instructions"
+msgstr "動画の説明を見る"
+
+#: views/plugin_options_2.php:1130
+msgid "You will be able to set FIXED prices for simple and variable products. ATTENTION: 'Is multiple allowed' should be enabled!"
+msgstr "基本的な商品とバリエーションのある商品に固定価格を設定できます。注意: 「選択通貨での支払いを許可」を有効にする必要があります。"
+
+#: views/plugin_options_2.php:1142
+msgid "Checkout by GeoIP rules"
+msgstr "GeoIP ルールによる購入手続き"
+
+#: views/plugin_options_2.php:1152
+msgid "Forces the customers to pay on checkout page by the rules defined in [GeoIP rules] tab. ATTENTION: this feature has logical sense if you enabled [Enable fixed pricing] and also set fixed prices rules to the products in different currencies!"
+msgstr "[GeoIP ルール] タブで定義したルールに従って、購入手続きページでお客様に支払いを行わせます。注意: この機能は、[商品ごとの個別の固定価格ルール] を有効にし、商品に通貨ごとの固定価格ルールも設定している場合にのみ意味があります。"
+
+#. translators: %s is a variable value.
+#: views/plugin_options_2.php:1156
+#, php-format
+msgid "Your country is: %s"
+msgstr "検出された国: %s"
+
+#: views/plugin_options_2.php:1158
+msgid "Your country is not defined! Troubles with internet connection or GeoIp service."
+msgstr "国を判定できません。インターネット接続または GeoIP サービスに問題があります。"
+
+#: views/plugin_options_2.php:1173
+msgid "Individual fixed amount for coupon"
+msgstr "クーポンの個別の固定額"
+
+#: views/plugin_options_2.php:1183
+msgid "You will be able to set FIXED amount for coupon for each currency. ATTENTION: 'Is multiple allowed' should be enabled!"
+msgstr "通貨ごとにクーポンの固定額を設定できます。注意: 「選択通貨での支払いを許可」を有効にする必要があります。"
+
+#: views/plugin_options_2.php:1195
+msgid "Individual fixed amount for shipping"
+msgstr "配送の個別の固定額"
+
+#: views/plugin_options_2.php:1205
+msgid "You will be able to set FIXED amount for each currency for free and all another shipping ways. ATTENTION: 'Is multiple allowed' should be enabled!"
+msgstr "送料無料およびその他すべての配送方法について、通貨ごとに固定額を設定できます。注意: 「選択通貨での支払いを許可」を有効にする必要があります。"
+
+#: views/plugin_options_2.php:1213
+msgid "Individual prices based on user role"
+msgstr "権限グループ別の個別価格"
+
+#: views/plugin_options_2.php:1223
+msgid "Gives ability to set different prices for each user role"
+msgstr "権限グループごとに異なる価格を設定できます"
+
+#: views/plugin_options_2.php:1233
+msgid "Individual GeoIP rules for each product"
+msgstr "商品ごとの個別の GeoIP ルール"
+
+#: views/plugin_options_2.php:1249
+msgid "a hint"
+msgstr "ヒント"
+
+#: views/plugin_options_2.php:1260
+msgid "You will be able to set different prices for each product (in BASIC currency) for different countries"
+msgstr "商品ごとに、国別に異なる価格 (基本通貨) を設定できます"
+
+#: views/plugin_options_2.php:1289
+msgid "Collect currencies switching statistic for business purposes. No any private data of customers collects, only currency, country and time of switching. Also statistic for order currencies is there."
+msgstr "ビジネス目的で通貨切り替えの統計を収集します。お客様の個人データは収集せず、通貨、国、切り替え日時のみを記録します。注文通貨の統計も含まれます。"
+
+#: views/plugin_options_2.php:1297 views/plugin_options_2.php:1705
+msgid "Payments rules"
+msgstr "決済ルール"
+
+#: views/plugin_options_2.php:1307
+msgid "Hide or show payments systems on checkout page depending of the current currency"
+msgstr "現在の通貨に応じて、購入手続きページで決済方法を表示または非表示にします"
+
+#: views/plugin_options_2.php:1314
+msgid "Disable [reset currency] for bots"
+msgstr "ボット向けの [通貨リセット] を無効化"
+
+#: views/plugin_options_2.php:1324
+msgid "By default, the plugin switches to the base currency for bots that crawl the site. This setting can disable this behavior. If you need let bots see prices in shop basic currency do NOT activate this option. If to enable this option, will work for bots such options as welcome currency and geo ip options, but this need in specific situations"
+msgstr "デフォルトでは、サイトをクロールするボットに対しては基本通貨に切り替えます。この設定でこの動作を無効にできます。ボットにショップの基本通貨で価格を見せたい場合は、このオプションを有効にしないでください。有効にすると、ボットにも初回訪問時の通貨や GeoIP のオプションが適用されますが、これは特定の状況でのみ必要です"
+
+#: views/plugin_options_2.php:1331
+msgid "Selected currency in Schema.org"
+msgstr "Schema.org で選択中の通貨を使用"
+
+#: views/plugin_options_2.php:1341
+msgid "By default, product price fields in schema.org are displayed in the base currency. Activate this option so that the prices are displayed in the selected currency (for example scanning using GET params in the link)"
+msgstr "デフォルトでは、schema.org の商品価格フィールドは基本通貨で出力されます。このオプションを有効にすると、選択された通貨で価格が出力されます (例: リンクの GET パラメーターを使ったスキャン時)"
+
+#: views/plugin_options_2.php:1348
+msgid "Notes*"
+msgstr "注*"
+
+#: views/plugin_options_2.php:1356
+msgid "Native WooCommerce price filter is blind for all data generated by marked features"
+msgstr "WooCommerce 標準の価格フィルターは、印の付いた機能で生成されたデータを一切認識しません"
+
+#: views/plugin_options_2.php:1374
+msgid "Side switcher"
+msgstr "サイドスイッチャー"
+
+#: views/plugin_options_2.php:1388
+msgid "Enable / Disable"
+msgstr "有効化 / 無効化"
+
+#: views/plugin_options_2.php:1409
+msgid "Enable / Disable the side currency switcher on your site"
+msgstr "サイトのサイド通貨スイッチャーを有効化 / 無効化します"
+
+#: views/plugin_options_2.php:1421
+msgid "Skin"
+msgstr "スキン"
+
+#: views/plugin_options_2.php:1427
+msgid "Classic blocks"
+msgstr "クラシックブロック"
+
+#: views/plugin_options_2.php:1428
+msgid "Roll blocks"
+msgstr "ロールブロック"
+
+#: views/plugin_options_2.php:1429
+msgid "Round select"
+msgstr "ラウンドセレクト"
+
+#: views/plugin_options_2.php:1434
+msgid "Choice skin"
+msgstr "スキンを選択"
+
+#: views/plugin_options_2.php:1444
+msgid "enter roll width"
+msgstr "ロール幅を入力"
+
+#: views/plugin_options_2.php:1452
+msgid "Style of the switcher on the site front (px)"
+msgstr "サイトのフロントでのスイッチャーのスタイル (px)"
+
+#: views/plugin_options_2.php:1470
+msgid "Left"
+msgstr "左"
+
+#: views/plugin_options_2.php:1471
+msgid "Right"
+msgstr "右"
+
+#: views/plugin_options_2.php:1475
+msgid "Choice side"
+msgstr "配置する側を選択"
+
+#: views/plugin_options_2.php:1485
+msgid "The side where the switcher is be placed"
+msgstr "スイッチャーを配置する側"
+
+#: views/plugin_options_2.php:1497
+msgid "Top margin"
+msgstr "上マージン"
+
+#: views/plugin_options_2.php:1510
+msgid "Distance from the top of the screen to the switcher html block. You can set in px or in %. Example 1: 100px. Example 2: 10%."
+msgstr "画面の上端からスイッチャーの HTML ブロックまでの距離。px または % で指定できます。例 1: 100px。例 2: 10%。"
+
+#: views/plugin_options_2.php:1521
+msgid "Basic field(s)"
+msgstr "基本フィールド"
+
+#: views/plugin_options_2.php:1534
+msgid "What content to show in the switcher after the site page loading. Variants:  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+msgstr "サイトのページ読み込み後にスイッチャーに表示する内容。指定可能な値:  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+
+#: views/plugin_options_2.php:1546
+msgid "Hover field(s)"
+msgstr "ホバー時のフィールド"
+
+#: views/plugin_options_2.php:1559
+msgid "What content to show in the switcher after mouse hover on any currency there. Variants:  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+msgstr "スイッチャー内の通貨にマウスを乗せたときに表示する内容。指定可能な値:  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+
+#: views/plugin_options_2.php:1571
+msgid "Show on the pages"
+msgstr "表示するページ"
+
+#: views/plugin_options_2.php:1584
+msgid "Where on the site the switcher should be visible. If any value is presented here switcher will be hidden on all another pages which not presented in this field. You can use pages IDs using comma, example: 28,34,232. Also you can use special words as: product, shop, checkout, front_page, woocommerce"
+msgstr "スイッチャーを表示するサイト内の場所。ここに値を入力すると、このフィールドに含まれていない他のすべてのページではスイッチャーが非表示になります。ページ ID をカンマ区切りで指定できます。例: 28,34,232。次の特別なキーワードも使用できます: product, shop, checkout, front_page, woocommerce"
+
+#: views/plugin_options_2.php:1596
+msgid "Hide on the pages"
+msgstr "非表示にするページ"
+
+#: views/plugin_options_2.php:1609
+msgid "Where on the site the switcher should be hidden. If any value is presented here switcher will be hidden on that pages and visible on all another ones. You can use pages IDs using comma, example: 28,34,232. Also you can use special words as: product, shop, checkout, front_page, woocommerce"
+msgstr "スイッチャーを非表示にするサイト内の場所。ここに値を入力すると、そのページではスイッチャーが非表示になり、他のすべてのページでは表示されます。ページ ID をカンマ区切りで指定できます。例: 28,34,232。次の特別なキーワードも使用できます: product, shop, checkout, front_page, woocommerce"
+
+#: views/plugin_options_2.php:1621
+msgid "Behavior for devices"
+msgstr "デバイスごとの動作"
+
+#: views/plugin_options_2.php:1627
+msgid "Show on all devices"
+msgstr "すべてのデバイスで表示"
+
+#: views/plugin_options_2.php:1628
+msgid "Show on mobile devices only"
+msgstr "モバイルデバイスでのみ表示"
+
+#: views/plugin_options_2.php:1629
+msgid "Hide on mobile devices"
+msgstr "モバイルデバイスでは非表示"
+
+#: views/plugin_options_2.php:1633
+msgid "Choice behaviour"
+msgstr "動作を選択"
+
+#: views/plugin_options_2.php:1644
+msgid "Show / Hide on mobile device (highest priority)"
+msgstr "モバイルデバイスで表示 / 非表示 (最優先)"
+
+#: views/plugin_options_2.php:1656
+msgid "Main color"
+msgstr "メインカラー"
+
+#: views/plugin_options_2.php:1666
+msgid "Main color which coloring the switcher elements"
+msgstr "スイッチャーの要素に使用するメインカラー"
+
+#: views/plugin_options_2.php:1678
+msgid "Hover color"
+msgstr "ホバー時の色"
+
+#: views/plugin_options_2.php:1688
+msgid "The switcher color when mouse hovering"
+msgstr "マウスを乗せたときのスイッチャーの色"
+
+#: views/plugin_options_2.php:1720
+msgid "Payments behavior"
+msgstr "決済の動作"
+
+#: views/plugin_options_2.php:1726
+msgid "Is hidden"
+msgstr "非表示"
+
+#: views/plugin_options_2.php:1727
+msgid "Is shown"
+msgstr "表示"
+
+#: views/plugin_options_2.php:1731
+msgid "Behavior"
+msgstr "動作"
+
+#: views/plugin_options_2.php:1741
+msgid "Should the payment systems be hidden for selected currencies or vice versa shown!"
+msgstr "選択した通貨で決済方法を非表示にするか、逆に表示するかを設定します。"
+
+#: views/plugin_options_2.php:1761
+msgid "Choice currencies"
+msgstr "通貨を選択"
+
+#: views/plugin_options_2.php:1777 views/plugin_options_2.php:1838
+msgid "Select all"
+msgstr "すべて選択"
+
+#: views/plugin_options_2.php:1778 views/plugin_options_2.php:1839
+msgid "Clear all"
+msgstr "すべてクリア"
+
+#: views/plugin_options_2.php:1802
+msgid "GeoIP rules"
+msgstr "GeoIP ルール"
+
+#: views/plugin_options_2.php:1805
+msgid "WooCommerce GeoIP functionality doesn't work on your site"
+msgstr "サイトで WooCommerce の GeoIP 機能が動作していません"
+
+#: views/plugin_options_2.php:1805
+msgid "read this please"
+msgstr "こちらをお読みください"
+
+#: views/plugin_options_2.php:1862
+msgid "Here you can create set of countries profiles to apply it then in the products by your business logic."
+msgstr "国のプロファイルのセットを作成し、ビジネスロジックに応じて商品に適用できます。"
+
+#: views/plugin_options_2.php:1864
+msgid "This make work on rules settings for each product more fast"
+msgstr "これにより、商品ごとのルール設定作業が速くなります"
+
+#: views/plugin_options_2.php:1875
+msgid "Set title"
+msgstr "タイトルを設定"
+
+#: views/plugin_options_2.php:1883
+msgid "Add new profile"
+msgstr "新しいプロファイルを追加"
+
+#: views/plugin_options_2.php:1884
+msgid "Update profile"
+msgstr "プロファイルを更新"
+
+#: views/plugin_options_2.php:1885
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: views/plugin_options_2.php:1893
+msgid "Profiles"
+msgstr "プロファイル"
+
+#: views/plugin_options_2.php:1911
+msgid "Empty profile."
+msgstr "空のプロファイル。"
+
+#: views/plugin_options_2.php:1922
+msgid "Edit profile"
+msgstr "プロファイルを編集"
+
+#: views/plugin_options_2.php:1923
+msgid "Delete profile"
+msgstr "プロファイルを削除"
+
+#: views/plugin_options_2.php:1926
+msgid "Add to:"
+msgstr "追加先:"
+
+#: views/plugin_options_2.php:1931
+msgid "Select currency..."
+msgstr "通貨を選択..."
+
+#: views/plugin_options_2.php:1975
+msgid "Chart type: pie"
+msgstr "グラフの種類: 円グラフ"
+
+#: views/plugin_options_2.php:1976
+msgid "Chart type: bar"
+msgstr "グラフの種類: 棒グラフ"
+
+#: views/plugin_options_2.php:1989
+msgid "Orders (completed)"
+msgstr "注文 (完了)"
+
+#: views/plugin_options_2.php:2005
+msgid "from"
+msgstr "開始日"
+
+#: views/plugin_options_2.php:2007 views/shortcodes/woocs_converter.php:46
+msgid "to"
+msgstr "→"
+
+#: views/plugin_options_2.php:2015
+msgid "For currencies - aggregated data about selected currencies on the site front. For orders - count of orders made in the selected currencies."
+msgstr "通貨: サイトのフロントで選択された通貨の集計データ。注文: 選択された通貨で行われた注文の数。"
+
+#: views/plugin_options_2.php:2022
+msgid "For currencies - aggregated data about count of countries which users selected currencies on the site front. For orders - count of orders made from countries, detected by selected country in the billing address."
+msgstr "通貨: サイトのフロントで通貨を選択したユーザーの国別の集計データ。注文: 請求先住所で選択された国から判定した、国別の注文の数。"
+
+#: views/plugin_options_2.php:2033
+msgid "If you have ideas about scenarios of the statistic please share and discuss them on "
+msgstr "統計のシナリオについてアイデアがありましたら、ぜひ共有してご意見をお聞かせください: "
+
+#: views/plugin_options_2.php:2035
+msgid "the plugin forum"
+msgstr "プラグインフォーラム"
+
+#: views/plugin_options_2.php:2042 views/plugin_options_2.php:2381
+msgid "Note"
+msgstr "注"
+
+#: views/plugin_options_2.php:2043
+msgid "If in tab Options activated option I am using cache plugin on my site - to avoid double data for statistical data registration in tab Options activate option No GET data in link!"
+msgstr "「オプション」タブで「サイトでキャッシュプラグインを使用している」を有効にしている場合は、統計データの二重登録を避けるため、「オプション」タブで「リンクに GET データを含めない」を有効にしてください。"
+
+#: views/plugin_options_2.php:2064
+msgid "Support"
+msgstr "サポート"
+
+#: views/plugin_options_2.php:2065
+msgid "If you have questions about plugin functionality or found bug write us please"
+msgstr "プラグインの機能について質問がある場合や、バグを見つけた場合はご連絡ください"
+
+#: views/plugin_options_2.php:2076
+msgid "FAQ"
+msgstr "FAQ"
+
+#: views/plugin_options_2.php:2077
+msgid "Check please already prepared answers"
+msgstr "用意された回答をご確認ください"
+
+#: views/plugin_options_2.php:2088
+msgid "Codex"
+msgstr "Codex"
+
+#: views/plugin_options_2.php:2089
+msgid "FOX has power bunch of functionality"
+msgstr "FOX には豊富な機能があります"
+
+#: views/plugin_options_2.php:2100
+msgid "Labs"
+msgstr "ラボ"
+
+#: views/plugin_options_2.php:2101
+msgid "Found incompatibility? We can help!"
+msgstr "互換性の問題が見つかりましたか ? お手伝いします。"
+
+#: views/plugin_options_2.php:2113
+msgid "Chat GPT"
+msgstr "Chat GPT"
+
+#: views/plugin_options_2.php:2114
+msgid "You can try to ask chat GPT about how to use this plugin. Use former name of the plugin WOOCS."
+msgstr "このプラグインの使い方を Chat GPT に質問することもできます。プラグインの旧名 WOOCS を使用してください。"
+
+#: views/plugin_options_2.php:2133
+msgid "Quick Introduction"
+msgstr "簡単な紹介"
+
+#: views/plugin_options_2.php:2148
+msgid "FOX - Currency Switcher Professional Support"
+msgstr "FOX - Currency Switcher Professional サポート"
+
+#: views/plugin_options_2.php:2161
+msgid "Translations"
+msgstr "翻訳"
+
+#: views/plugin_options_2.php:2174
+msgid "Read wiki about Currency Active codes"
+msgstr "現行の通貨コードについて Wiki を読む"
+
+#: views/plugin_options_2.php:2187
+msgid "Free flags images"
+msgstr "無料の国旗画像"
+
+#: views/plugin_options_2.php:2189
+msgid "Find and use free flags to your taste according to your business preferences"
+msgstr "好みに合わせて、無料の国旗画像を探して使用できます"
+
+#: views/plugin_options_2.php:2201
+msgid "Video tutorials"
+msgstr "動画チュートリアル"
+
+#: views/plugin_options_2.php:2203
+msgid "Watch video tutorials about FOX features to use its functionality in full force"
+msgstr "FOX の機能に関する動画チュートリアルを見て、機能を最大限に活用しましょう"
+
+#: views/plugin_options_2.php:2219
+msgid "Some questions"
+msgstr "よくある質問"
+
+#: views/plugin_options_2.php:2222
+msgid "I cant add flags! What to do?"
+msgstr "国旗を追加できません。どうすればよいですか ?"
+
+#: views/plugin_options_2.php:2223
+msgid "Using Geolocation causes problems, doesn’t seem to work for me"
+msgstr "位置情報を使用すると問題が発生し、正しく動作しないようです"
+
+#: views/plugin_options_2.php:2224
+msgid "How to insert currency switcher into site menu?"
+msgstr "通貨スイッチャーをサイトのメニューに挿入するには ?"
+
+#: views/plugin_options_2.php:2225
+msgid "How to Fix WooCommerce Analytics Reports for Multi-Currency Stores?"
+msgstr "複数通貨ストアで WooCommerce アナリティクスのレポートを修正するには ?"
+
+#: views/plugin_options_2.php:2226
+msgid "Custom Currency Code"
+msgstr "カスタム通貨コード"
+
+#: views/plugin_options_2.php:2227
+msgid "How to round prices to 0 cents"
+msgstr "価格を整数に丸める方法"
+
+#: views/plugin_options_2.php:2233
+msgid "More power for your shop"
+msgstr "ショップをさらに強力に"
+
+#: views/plugin_options_2.php:2257
+msgid "Smart Designer"
+msgstr "スマートデザイナー"
+
+#: views/plugin_options_2.php:2263
+msgid "In this section you can create your own view of currency drop-down switcher"
+msgstr "このセクションでは、通貨ドロップダウンスイッチャーの独自デザインを作成できます"
+
+#: views/plugin_options_2.php:2266
+msgid "Create"
+msgstr "作成"
+
+#: views/plugin_options_2.php:2320
+msgid "General"
+msgstr "一般"
+
+#: views/plugin_options_2.php:2321 views/widgets/converter_form.php:6 views/widgets/rates_form.php:6 views/widgets/selector_form.php:6
+msgid "Title"
+msgstr "タイトル"
+
+#: views/plugin_options_2.php:2337
+msgid "Missing options? Describe your proposal please on the support forum."
+msgstr "オプションが足りない場合は、サポートフォーラムでご提案ください。"
+
+#: views/plugin_options_2.php:2356
+msgid "Save changes"
+msgstr "変更を保存"
+
+#: views/plugin_options_2.php:2357
+msgid "Save and exit"
+msgstr "保存して終了"
+
+#: views/plugin_options_2.php:2358
+msgid "Exit without save"
+msgstr "保存せずに終了"
+
+#: views/plugin_options_2.php:2359
+msgid "Reset to default"
+msgstr "デフォルトにリセット"
+
+#: views/plugin_options_2.php:2380
+msgid "Hint"
+msgstr "ヒント"
+
+#: views/plugin_options_2.php:2380
+msgid "If you want let your customers pay in their selected currency in tab Advanced set the option Is multiple allowed to Yes."
+msgstr "お客様が選択した通貨で支払えるようにするには、「高度な設定」タブで「選択通貨での支払いを許可」を「はい」に設定してください。"
+
+#: views/plugin_options_2.php:2381
+msgid "If FOX settings panel looks incorrect or you have JavaScript errors (after update) - firstly"
+msgstr "FOX の設定パネルの表示がおかしい場合や、(更新後に) JavaScript エラーが発生する場合は、まず"
+
+#: views/plugin_options_2.php:2381
+msgid "reset the browser cache"
+msgstr "ブラウザーのキャッシュをリセットしてください"
+
+#: views/plugin_options_2.php:2388
+msgid "In the free version of the plugin "
+msgstr "プラグインの無料版では "
+
+#: views/plugin_options_2.php:2390
+msgid "you can operate with 2 ANY currencies only!"
+msgstr "任意の2通貨しか使用できません。"
+
+#: views/plugin_options_2.php:2392
+msgid " If you want to use more currencies"
+msgstr " より多くの通貨を使用するには、"
+
+#: views/plugin_options_2.php:2394
+msgid " you can make upgrade to the premium version"
+msgstr " プラグインのプレミアム版"
+
+#: views/plugin_options_2.php:2396
+msgid " of the plugin"
+msgstr " にアップグレードしてください"
+
+#: views/plugin_options_2.php:2403
+msgid "UPGRADE to Full version"
+msgstr "完全版にアップグレード"
+
+#: views/plugin_options_2.php:2404
+msgid "full version of the plugin"
+msgstr "プラグインの完全版"
+
+#: views/plugin_options_2.php:2408
+msgid "HUSKY - Products Filter"
+msgstr "HUSKY - Products Filter"
+
+#: views/plugin_options_2.php:2409
+msgid "WOOF - WooCommerce Products Filter"
+msgstr "WOOF - WooCommerce Products Filter"
+
+#: views/plugin_options_2.php:2413
+msgid "BEAR - Bulk Editor"
+msgstr "BEAR - Bulk Editor"
+
+#: views/plugin_options_2.php:2414
+msgid "WOOBE - WooCommerce Bulk Editor Professional"
+msgstr "WOOBE - WooCommerce Bulk Editor Professional"
+
+#: views/plugin_options_2.php:2418
+msgid "WOOT Products Tables"
+msgstr "WOOT Products Tables"
+
+#: views/plugin_options_2.php:2419
+msgid "WOOT - WooCommerce Active Products Tables"
+msgstr "WOOT - WooCommerce Active Products Tables"
+
+#: views/plugin_options_2.php:2444
+msgid "Set etalon main currency. This should be the currency in which the price of goods exhibited!"
+msgstr "基本通貨を設定します。商品価格を入力する通貨を指定してください。"
+
+#: views/plugin_options_2.php:2450 views/plugin_options_2.php:2451
+msgid "Drag and Drop"
+msgstr "ドラッグ & ドロップ"
+
+#: views/plugin_options_2.php:2464
+msgid "Click to select the flag"
+msgstr "クリックして国旗を選択"
+
+#: views/plugin_options_2.php:2470
+msgid "Code"
+msgstr "コード"
+
+#: views/plugin_options_2.php:2473
+msgid "Symbol"
+msgstr "記号"
+
+#: views/plugin_options_2.php:2474
+msgid "Currency symbols"
+msgstr "通貨記号"
+
+#: views/plugin_options_2.php:2482
+msgid "Select symbol position"
+msgstr "通貨記号の位置を選択"
+
+#: views/plugin_options_2.php:2488
+msgid "P$ - right"
+msgstr "P$ - 右"
+
+#: views/plugin_options_2.php:2492
+msgid "P $ - right space"
+msgstr "P $ - 右 (スペースあり)"
+
+#: views/plugin_options_2.php:2496
+msgid "$ P - left space"
+msgstr "$ P - 左 (スペースあり)"
+
+#: views/plugin_options_2.php:2500
+msgid "$P - left"
+msgstr "$P - 左"
+
+#: views/plugin_options_2.php:2521
+msgid "Exchange rate"
+msgstr "為替レート"
+
+#: views/plugin_options_2.php:2527
+msgid "interest"
+msgstr "上乗せ"
+
+#: views/plugin_options_2.php:2528
+msgid "+ to your interest in the rate, example values: 0.15, 20%"
+msgstr "+ レートへの上乗せ。値の例: 0.15, 20%"
+
+#: views/plugin_options_2.php:2530
+msgid "Press the button if you want to update currency rate!"
+msgstr "為替レートを更新するにはボタンを押してください"
+
+#: views/plugin_options_2.php:2552
+msgid "Floor"
+msgstr "下限"
+
+#: views/plugin_options_2.php:2553
+msgid "Minimum possible rate"
+msgstr "レートの最小値"
+
+#: views/plugin_options_2.php:2557
+msgid "Ceiling"
+msgstr "上限"
+
+#: views/plugin_options_2.php:2558
+msgid "Maximum possible rate"
+msgstr "レートの最大値"
+
+#: views/plugin_options_2.php:2565
+msgid "Decimals"
+msgstr "小数点以下の桁数"
+
+#: views/plugin_options_2.php:2630
+msgid "Show cents"
+msgstr "小数部を表示"
+
+#: views/plugin_options_2.php:2631
+msgid "Hide cents"
+msgstr "小数部を非表示"
+
+#: views/plugin_options_2.php:2653 views/widgets/selector_form.php:58
+msgid "description"
+msgstr "説明"
+
+#: views/plugin_options_data.php:54
+msgid "PHP Session"
+msgstr "PHP セッション"
+
+#: views/plugin_options_data.php:55
+msgid "FOX Session"
+msgstr "FOX セッション"
+
+#: views/plugin_options_data.php:56
+msgid "Transient"
+msgstr "トランジェント"
+
+#: views/shortcodes/styles/style-3/index.php:84
+msgid "Select Currency"
+msgstr "通貨を選択"
+
+#: views/shortcodes/woocs.php:7 views/shortcodes/woocs_converter.php:7 views/shortcodes/woocs_rates.php:5
+msgid "Warning: Woocommerce is not activated"
+msgstr "警告: WooCommerce が有効化されていません"
+
+#: views/shortcodes/woocs.php:110
+msgid "Currency switcher"
+msgstr "通貨スイッチャー"
+
+#: views/shortcodes/woocs_converter.php:26
+msgid "enter amount"
+msgstr "金額を入力"
+
+#: views/shortcodes/woocs_converter.php:65
+msgid "results"
+msgstr "結果"
+
+#: views/shortcodes/woocs_converter.php:67
+msgid "Convert"
+msgstr "変換"
+
+#. translators: %s is a currency code or value.
+#: views/shortcodes/woocs_rates.php:49
+#, php-format
+msgid "1 %s is"
+msgstr "1 %s ="
+
+#: views/shortcodes/woocs_rates.php:67 views/shortcodes/woocs_rates.php:75
+msgid "Rate"
+msgstr "レート"
+
+#: views/widgets/converter_form.php:12 views/widgets/rates_form.php:12
+msgid "Currencies excluding from view"
+msgstr "表示から除外する通貨"
+
+#: views/widgets/converter_form.php:14 views/widgets/rates_form.php:14
+msgid "Examples: EUR,GBP,UAH"
+msgstr "例: EUR,GBP,UAH"
+
+#: views/widgets/converter_form.php:19 views/widgets/rates_form.php:19
+msgid "Precision"
+msgstr "精度"
+
+#: views/widgets/converter_form.php:21 views/widgets/rates_form.php:21
+msgid "Count of digits after point"
+msgstr "小数点以下の桁数"
+
+#: views/widgets/selector_form.php:14
+msgid "Examples: 300px,100%,auto"
+msgstr "例: 300px,100%,auto"
+
+#: views/widgets/selector_form.php:30
+msgid "Show flags"
+msgstr "国旗を表示"
+
+#: views/widgets/selector_form.php:39
+msgid "right"
+msgstr "右"
+
+#: views/widgets/selector_form.php:40
+msgid "left"
+msgstr "左"
+
+#: views/widgets/selector_form.php:48
+msgid "For ddslick script only!"
+msgstr "ddslick スクリプト専用。"
+
+#: views/widgets/selector_form.php:54
+msgid "Drop-down options text type"
+msgstr "ドロップダウンの選択肢のテキストの種類"
+
+#: views/widgets/selector_form.php:57
+msgid "code"
+msgstr "コード"
+
+#: views/widgets/selector_form.php:66
+msgid "Which text display in the drop-down options - currency code OR description text. Looks good for all dropdowns except ddslick."
+msgstr "ドロップダウンの選択肢に表示するテキスト (通貨コードまたは説明文)。ddslick 以外のすべてのドロップダウンで適切に表示されます。"
+
+#: views/woocs_order_metabox.php:23
+msgid "Order currency"
+msgstr "注文通貨"
+
+#: views/woocs_order_metabox.php:31
+msgid "Currency in which the customer paid."
+msgstr "お客様が支払いに使用した通貨。"
+
+#. translators: %s is a currency code.
+#: views/woocs_order_metabox.php:34
+#, php-format
+msgid "THIS order currency is changed manually %s!"
+msgstr "この注文の通貨は手動で変更されました (%s)。"
+
+#: views/woocs_order_metabox.php:37
+msgid "Base currency"
+msgstr "基本通貨"
+
+#: views/woocs_order_metabox.php:38
+msgid "Order currency rate"
+msgstr "注文時の為替レート"
+
+#: views/woocs_order_metabox.php:38
+msgid "Currency rate when the customer paid"
+msgstr "お客様が支払った時点の為替レート"
+
+#: views/woocs_order_metabox.php:39
+msgid "Total amount"
+msgstr "合計金額"
+
+#: views/woocs_order_metabox.php:51
+msgid "Change order currency"
+msgstr "注文通貨を変更"
+
+#: views/woocs_order_metabox.php:51
+msgid "Change the order currency to any other"
+msgstr "注文通貨を他の通貨に変更"
+
+#. translators: %1$s is current base currency, %2$s is order base currency.
+#: views/woocs_order_metabox.php:55
+#, php-format
+msgid "Not possible to recalculate the order - because current base currency is %1$s, and order base currency is %2$s!"
+msgstr "注文を再計算できません。現在の基本通貨は %1$s ですが、注文の基本通貨は %2$s です。"
+
+#: views/woocs_order_metabox.php:59
+msgid "cancel"
+msgstr "キャンセル"
+
+#: views/woocs_order_metabox.php:60
+msgid "Recalculate order"
+msgstr "注文を再計算"
+
+#: views/woocs_order_metabox.php:60
+msgid "Recalculate current order with the selected currency."
+msgstr "選択した通貨で現在の注文を再計算します。"
+
+#: views/woocs_order_metabox.php:63
+msgid "Rate update field. Be careful with this setting"
+msgstr "レート更新欄。この設定は慎重に行ってください"
+
+#: views/woocs_order_metabox.php:64
+msgid "Open/Close"
+msgstr "開く / 閉じる"
+
+#: views/woocs_order_metabox.php:74
+msgid "Update rate"
+msgstr "レートを更新"

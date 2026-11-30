@@ -12,7 +12,7 @@ jQuery(function ($) {
         $('.woocs-style-3-du-dialog').removeClass('woocs-style-3-dlg--open');
     });
 
-    $(document).keyup(function (e) {
+    $(document).on('keyup', function (e) {
         if (e.keyCode == 27) {
             $('.woocs-style-3-close').trigger('click');
         }

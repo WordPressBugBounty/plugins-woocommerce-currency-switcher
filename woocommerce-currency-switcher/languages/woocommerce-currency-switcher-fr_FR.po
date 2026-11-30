@@ -1,0 +1,2116 @@
+# French (France) translation of FOX - Currency Switcher Professional for WooCommerce.
+# This file is distributed under the same license as the plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: FOX - Currency Switcher Professional for WooCommerce 2.5.8\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woocommerce-currency-switcher\n"
+"POT-Creation-Date: 2026-11-30T12:03:05+00:00\n"
+"PO-Revision-Date: 2026-11-30 12:41+0000\n"
+"Last-Translator: FOX team\n"
+"Language-Team: French (France)\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: FOX i18n build\n"
+"X-Domain: woocommerce-currency-switcher\n"
+
+#. Plugin Name of the plugin
+#: index.php
+msgid "FOX - Currency Switcher Professional for WooCommerce"
+msgstr "FOX - Currency Switcher Professional for WooCommerce"
+
+#. Plugin URI of the plugin
+#: index.php
+msgid "https://currency-switcher.com/"
+msgstr "https://currency-switcher.com/"
+
+#. Description of the plugin
+#: index.php
+msgid "Currency Switcher for WooCommerce that allows to the visitors and customers on your woocommerce store site switch currencies and optionally apply selected currency on checkout"
+msgstr "Sélecteur de devise pour WooCommerce qui permet aux visiteurs et aux clients de votre boutique WooCommerce de changer de devise et, en option, de payer dans la devise sélectionnée lors de la validation de commande"
+
+#. Author of the plugin
+#: index.php
+msgid "realmag777"
+msgstr "realmag777"
+
+#. Author URI of the plugin
+#: index.php
+msgid "https://pluginus.net/"
+msgstr "https://pluginus.net/"
+
+#. translators: %1$s refers to the price. This string is meant to prefix another string below, e.g."$5 now, and $5 on March 15th each year"
+#: classes/compatibility/woocommerce_subscriptions.php:228
+#, php-format
+msgid "%1$s now, and "
+msgstr "%1$s maintenant, puis "
+
+#. translators: 1$: recurring amount string, 2$: day of the week (e.g."$10 every Wednesday").
+#: classes/compatibility/woocommerce_subscriptions.php:239
+#, php-format
+msgid "%1$s every %2$s"
+msgstr "%1$s chaque %2$s"
+
+#. translators: 1$: recurring amount string, 2$: period, 3$: day of the week (e.g."$10 every 2nd week on Wednesday").
+#: classes/compatibility/woocommerce_subscriptions.php:244
+#, php-format
+msgid "%1$s every %2$s on %3$s"
+msgstr "%1$s toutes les %2$s, le %3$s"
+
+#. translators: placeholder is recurring amount.
+#: classes/compatibility/woocommerce_subscriptions.php:257
+#, php-format
+msgid "%s on the last day of each month"
+msgstr "%s le dernier jour de chaque mois"
+
+#. translators: 1$: recurring amount, 2$: day of the month (e.g."23rd") (e.g."$5 every 23rd of each month").
+#: classes/compatibility/woocommerce_subscriptions.php:262
+#, php-format
+msgid "%1$s on the %2$s of each month"
+msgstr "%1$s le %2$s de chaque mois"
+
+#. translators: 1$: recurring amount, 2$: interval (e.g."3rd") (e.g."$10 on the last day of every 3rd month").
+#: classes/compatibility/woocommerce_subscriptions.php:272
+#, php-format
+msgid "%1$s on the last day of every %2$s month"
+msgstr "%1$s le dernier jour de chaque %2$s mois"
+
+#. translators: 1$: <price> on the, 2$: <date> day of every, 3$: <interval> month (e.g."$10 on the 23rd day of every 2nd month").
+#: classes/compatibility/woocommerce_subscriptions.php:281
+#, php-format
+msgid "%1$s on the %2$s day of every %3$s month"
+msgstr "%1$s le %2$s jour de chaque %3$s mois"
+
+#. translators: 1$: <price> on, 2$: <date>, 3$: <month> each year (e.g."$15 on March 15th each year").
+#: classes/compatibility/woocommerce_subscriptions.php:295
+#, php-format
+msgid "%1$s on %2$s %3$s each year"
+msgstr "%1$s le %3$s %2$s de chaque année"
+
+#. translators: 1$: recurring amount, 2$: month (e.g."March"), 3$: day of the month (e.g."23rd").
+#: classes/compatibility/woocommerce_subscriptions.php:305
+#, php-format
+msgid "%1$s on %2$s %3$s every %4$s year"
+msgstr "%1$s le %3$s %2$s chaque %4$s année"
+
+#. translators: 1$: recurring amount, 2$: subscription period (e.g."month" or"3 months") (e.g."$15 / month" or"$15 every 2nd month").
+#: classes/compatibility/woocommerce_subscriptions.php:320
+#, php-format
+msgid "%1$s / %2$s"
+msgid_plural "%1$s every %2$s"
+msgstr[0] "%1$s / %2$s"
+msgstr[1] "%1$s / %2$s"
+
+#. translators: billing period (e.g."every week").
+#: classes/compatibility/woocommerce_subscriptions.php:332
+#, php-format
+msgid "every %s"
+msgstr "chaque %s"
+
+#. translators: 1$: subscription string (e.g."$10 up front then $5 on March 23rd every 3rd year"), 2$: length (e.g."4 years").
+#: classes/compatibility/woocommerce_subscriptions.php:344
+#, php-format
+msgid "%1$s for %2$s"
+msgstr "%1$s pendant %2$s"
+
+#. translators: 1$: subscription string (e.g."$15 on March 15th every 3 years for 6 years"), 2$: trial length (e.g.:"with 4 months free trial").
+#: classes/compatibility/woocommerce_subscriptions.php:351
+#, php-format
+msgid "%1$s with %2$s free trial"
+msgstr "%1$s avec %2$s d’essai gratuit"
+
+#. translators: 1$: subscription string (e.g."$15 on March 15th every 3 years for 6 years with 2 months free trial"), 2$: signup fee price (e.g."and a $30 sign-up fee").
+#: classes/compatibility/woocommerce_subscriptions.php:358
+#, php-format
+msgid "%1$s and a %2$s sign-up fee"
+msgstr "%1$s et %2$s de frais d’inscription"
+
+#. translators: %s is a currency or value.
+#: classes/fixed/fixed_shipping.php:30
+#, php-format
+msgid "Fixed cost %s"
+msgstr "Coût fixe %s"
+
+#: classes/fixed/fixed_shipping.php:32 classes/fixed/fixed_shipping_free.php:31 views/fixed/product_coupon_data.php:13 views/fixed/product_coupon_restriction_data.php:13 views/fixed/product_coupon_restriction_data.php:17 views/fixed/product_price_data.php:14 views/fixed/product_price_data.php:20 views/fixed/product_price_data.php:44 views/fixed/product_price_data.php:50 views/fixed/product_user_role_data.php:30 views/fixed/product_user_role_data.php:36
+msgid "auto"
+msgstr "auto"
+
+#. translators: %s is a currency or value.
+#: classes/fixed/fixed_shipping_free.php:29
+#, php-format
+msgid "Minimum order amount in %s"
+msgstr "Montant minimum de commande en %s"
+
+#: classes/Rates/Aggregators/Bank_polskiRateProvider.php:15
+msgid "Bank Polski"
+msgstr "Bank Polski"
+
+#. translators: %s is an error message or value.
+#. translators: %s is a currency code or value.
+#: classes/Rates/Aggregators/Bank_polskiRateProvider.php:39 classes/Rates/Aggregators/Bank_polskiRateProvider.php:51 classes/Rates/Aggregators/BnmRateProvider.php:56 classes/Rates/Aggregators/CryptocompareRateProvider.php:36 classes/Rates/Aggregators/CurrencylayerRateProvider.php:44 classes/Rates/Aggregators/EcbRateProvider.php:34 classes/Rates/Aggregators/EcbRateProvider.php:50 classes/Rates/Aggregators/EcbRateProvider.php:64 classes/Rates/Aggregators/FixerRateProvider.php:46 classes/Rates/Aggregators/MnbRateProvider.php:51 classes/Rates/Aggregators/NatbankRateProvider.php:38 classes/Rates/Aggregators/NatbankRateProvider.php:62 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:46 classes/Rates/Aggregators/PrivatbankRateProvider.php:64 classes/Rates/Aggregators/PrivatbankRateProvider.php:78 classes/Rates/Aggregators/PrivatbankRateProvider.php:83 classes/Rates/Aggregators/PulseverityRateProvider.php:119 classes/Rates/Aggregators/RfRateProvider.php:59 classes/Rates/Aggregators/RfRateProvider.php:73 classes/Rates/Aggregators/RonRateProvider.php:40 classes/Rates/Aggregators/RonRateProvider.php:55 classes/Rates/Aggregators/RonRateProvider.php:71
+#, php-format
+msgid "no data for %s"
+msgstr "aucune donnée pour %s"
+
+#: classes/Rates/Aggregators/Bank_polskiRateProvider.php:54 classes/Rates/Aggregators/BnmRateProvider.php:27 classes/Rates/Aggregators/BnmRateProvider.php:60 classes/Rates/Aggregators/CryptocompareRateProvider.php:39 classes/Rates/Aggregators/CurrencyapiRateProvider.php:46 classes/Rates/Aggregators/CurrencylayerRateProvider.php:48 classes/Rates/Aggregators/EcbRateProvider.php:23 classes/Rates/Aggregators/EcbRateProvider.php:67 classes/Rates/Aggregators/FixerRateProvider.php:50 classes/Rates/Aggregators/MnbRateProvider.php:54 classes/Rates/Aggregators/NatbankRateProvider.php:65 classes/Rates/Aggregators/NatbankRateProvider.php:68 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:50 classes/Rates/Aggregators/PrivatbankRateProvider.php:86 classes/Rates/Aggregators/RateProvider.php:52 classes/Rates/Aggregators/RfRateProvider.php:24 classes/Rates/Aggregators/RfRateProvider.php:76 classes/Rates/Aggregators/RonRateProvider.php:24 classes/Rates/Aggregators/RonRateProvider.php:74 classes/Rates/Aggregators/YahooRateProvider.php:62
+msgid "It looks like the aggregator server sent an incorrect response."
+msgstr "Le serveur de l’agrégateur semble avoir renvoyé une réponse incorrecte."
+
+#: classes/Rates/Aggregators/BnmRateProvider.php:15
+msgid "Bnm"
+msgstr "Bnm"
+
+#: classes/Rates/Aggregators/CryptocompareRateProvider.php:15
+msgid "Crypto Compare"
+msgstr "Crypto Compare"
+
+#. translators: %s is an error message or value.
+#. translators: %s is a currency code or value.
+#: classes/Rates/Aggregators/CryptocompareRateProvider.php:29 classes/Rates/Aggregators/CurrencylayerRateProvider.php:41 classes/Rates/Aggregators/FixerRateProvider.php:38 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:39 classes/Rates/Aggregators/PulseverityRateProvider.php:102
+#, php-format
+msgid "Aggregator Error:%s"
+msgstr "Erreur de l’agrégateur : %s"
+
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:15 classes/Rates/Aggregators/FixerRateProvider.php:16
+msgid "Currency API"
+msgstr "Currency API"
+
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:21 classes/Rates/Aggregators/CurrencylayerRateProvider.php:21 classes/Rates/Aggregators/FixerRateProvider.php:22 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:21 classes/Rates/Aggregators/PulseverityRateProvider.php:35
+msgid "This aggregator requires a license code"
+msgstr "Cet agrégateur nécessite un code de licence"
+
+#. translators: %s is an error message or value.
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:40
+#, php-format
+msgid "Aggregator Error: %s"
+msgstr "Erreur de l’agrégateur : %s"
+
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:42
+msgid "Invalid API key or no data for these currencies:"
+msgstr "Clé de l’API non valide ou aucune donnée pour ces devises :"
+
+#: classes/Rates/Aggregators/CurrencylayerRateProvider.php:15
+msgid "Currency layer"
+msgstr "Currency layer"
+
+#: classes/Rates/Aggregators/EcbRateProvider.php:10
+msgid "ECB"
+msgstr "ECB"
+
+#: classes/Rates/Aggregators/MnbRateProvider.php:14
+msgid "MNB"
+msgstr "MNB"
+
+#: classes/Rates/Aggregators/NatbankRateProvider.php:16
+msgid "National Bank"
+msgstr "National Bank"
+
+#: classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:15
+msgid "Open Exchange Rates"
+msgstr "Open Exchange Rates"
+
+#: classes/Rates/Aggregators/PrivatbankRateProvider.php:16
+msgid "Private Bank"
+msgstr "Private Bank"
+
+#: classes/Rates/Aggregators/PulseverityRateProvider.php:22
+msgid "Pulse Verity"
+msgstr "Pulse Verity"
+
+#: classes/Rates/Aggregators/PulseverityRateProvider.php:30
+msgid "Pulse Verity works only with USD as the base currency"
+msgstr "Pulse Verity ne fonctionne qu’avec USD comme devise de base"
+
+#. translators: %s is a currency code.
+#: classes/Rates/Aggregators/PulseverityRateProvider.php:48
+#, php-format
+msgid "Pulse Verity provides crypto currencies only, %s is not a crypto currency"
+msgstr "Pulse Verity ne fournit que des cryptomonnaies, %s n’est pas une cryptomonnaie"
+
+#: classes/Rates/Aggregators/RfRateProvider.php:15
+msgid "RF"
+msgstr "RF"
+
+#: classes/Rates/Aggregators/RonRateProvider.php:15
+msgid "Ron"
+msgstr "Ron"
+
+#: classes/Rates/Aggregators/YahooRateProvider.php:16
+msgid "Yahoo"
+msgstr "Yahoo"
+
+#: classes/Rates/Aggregators/YahooRateProvider.php:31 classes/Rates/Aggregators/YahooRateProvider.php:45 classes/Rates/Aggregators/YahooRateProvider.php:59
+msgid "There is no data for these currencies:"
+msgstr "Aucune donnée pour ces devises :"
+
+#: classes/smart-designer.php:75
+msgid "Loading ..."
+msgstr "Chargement…"
+
+#: classes/smart-designer.php:76
+msgid "Loaded!"
+msgstr "Chargé !"
+
+#: classes/smart-designer.php:77
+msgid "Something wrong!"
+msgstr "Une erreur s’est produite !"
+
+#: classes/smart-designer.php:78
+msgid "saving ..."
+msgstr "enregistrement…"
+
+#: classes/smart-designer.php:79
+msgid "Saved!"
+msgstr "Enregistré !"
+
+#: classes/smart-designer.php:80 classes/woocs.php:1353
+msgid "Are you sure?"
+msgstr "Confirmez-vous cette action ?"
+
+#: classes/smart-designer.php:81
+msgid "Created!"
+msgstr "Créé !"
+
+#: classes/smart-designer.php:82
+msgid "Creating ..."
+msgstr "Création…"
+
+#: classes/smart-designer.php:83
+msgid "Select currency"
+msgstr "Sélectionner une devise"
+
+#: classes/smart-designer.php:84 views/widgets/selector_form.php:12
+msgid "Width"
+msgstr "Largeur"
+
+#: classes/smart-designer.php:85
+msgid "Width 100%"
+msgstr "Largeur 100%"
+
+#: classes/smart-designer.php:86
+msgid "Scale"
+msgstr "Échelle"
+
+#: classes/smart-designer.php:87
+msgid "Description font size"
+msgstr "Taille de police de la description"
+
+#: classes/smart-designer.php:88
+msgid "Show title"
+msgstr "Afficher le titre"
+
+#: classes/smart-designer.php:89
+msgid "Title value"
+msgstr "Texte du titre"
+
+#: classes/smart-designer.php:90
+msgid "Title font size"
+msgstr "Taille de police du titre"
+
+#: classes/smart-designer.php:91
+msgid "Title color"
+msgstr "Couleur du titre"
+
+#: classes/smart-designer.php:92
+msgid "Title font"
+msgstr "Police du titre"
+
+#: classes/smart-designer.php:93
+msgid "Border radius"
+msgstr "Rayon de bordure"
+
+#: classes/smart-designer.php:94
+msgid "Border color"
+msgstr "Couleur de bordure"
+
+#: classes/smart-designer.php:95
+msgid "Show flag"
+msgstr "Afficher le drapeau"
+
+#: classes/smart-designer.php:96 views/widgets/selector_form.php:36
+msgid "Flag position"
+msgstr "Position du drapeau"
+
+#: classes/smart-designer.php:97
+msgid "Flag height"
+msgstr "Hauteur du drapeau"
+
+#: classes/smart-designer.php:98
+msgid "Flag vertical position"
+msgstr "Position verticale du drapeau"
+
+#: classes/smart-designer.php:99
+msgid "Show description"
+msgstr "Afficher la description"
+
+#: classes/smart-designer.php:100
+msgid "Description color"
+msgstr "Couleur de la description"
+
+#: classes/smart-designer.php:101
+msgid "Description font"
+msgstr "Police de la description"
+
+#: classes/smart-designer.php:102
+msgid "Background color"
+msgstr "Couleur d’arrière-plan"
+
+#: classes/smart-designer.php:103
+msgid "Pointer color"
+msgstr "Couleur du pointeur"
+
+#: classes/smart-designer.php:104
+msgid "Options divider color"
+msgstr "Couleur du séparateur des options"
+
+#: classes/smart-designer.php:105
+msgid "Options divider size"
+msgstr "Taille du séparateur des options"
+
+#: classes/smart-designer.php:106
+msgid "Border width"
+msgstr "Épaisseur de bordure"
+
+#: classes/smart-designer.php:107
+msgid "Max open height"
+msgstr "Hauteur max. à l’ouverture"
+
+#: classes/smart-designer.php:108
+msgid "Title Bold"
+msgstr "Titre en gras"
+
+#: classes/smart-designer.php:109
+msgid "Deleting ..."
+msgstr "Suppression…"
+
+#: classes/smart-designer.php:110
+msgid "Deleted!"
+msgstr "Supprimé !"
+
+#: classes/smart-designer.php:111 views/plugin_options_2.php:2296
+msgid "delete"
+msgstr "supprimer"
+
+#: classes/smart-designer.php:112 views/plugin_options_2.php:2292
+msgid "edit"
+msgstr "modifier"
+
+#: classes/smart-designer.php:113
+msgid "Use special keywords and their combination: __CODE__, __SIGN__, __DESCR__. Also you can use usual static text. Example: __CODE__ - __SIGN__"
+msgstr "Utilisez les mots-clés spéciaux et leurs combinaisons : __CODE__, __SIGN__, __DESCR__. Vous pouvez aussi utiliser du texte statique. Exemple : __CODE__ - __SIGN__"
+
+#: classes/smart-designer.php:114
+msgid "Currencies do not exist or are not visible. Please make them visible under Currencies → Visible and then click the Save button."
+msgstr "Aucune devise n’existe ou n’est visible. Rendez les devises visibles dans Devises → Visible, puis cliquez sur le bouton Enregistrer."
+
+#: classes/statistic.php:302
+msgid "Currencies popularity"
+msgstr "Popularité des devises"
+
+#: classes/statistic.php:305
+msgid "Countries popularity"
+msgstr "Popularité des pays"
+
+#: classes/widgets/widget-currency-converter.php:11 classes/widgets/widget-currency-converter.php:38
+msgid "WooCommerce Currency Converter"
+msgstr "Convertisseur de devises WooCommerce"
+
+#: classes/widgets/widget-currency-converter.php:14
+msgid "WooCommerce Currency Converter by realmag777"
+msgstr "Convertisseur de devises WooCommerce par realmag777"
+
+#: classes/widgets/widget-currency-rates.php:11 classes/widgets/widget-currency-rates.php:38
+msgid "WooCommerce Currency Rates"
+msgstr "Taux de change WooCommerce"
+
+#: classes/widgets/widget-currency-rates.php:14
+msgid "WooCommerce Currency Rates by realmag777"
+msgstr "Taux de change WooCommerce par realmag777"
+
+#: classes/widgets/widget-woocs-selector.php:9 classes/widgets/widget-woocs-selector.php:39
+msgid "FOX Currency Switcher"
+msgstr "Sélecteur de devise FOX"
+
+#: classes/widgets/widget-woocs-selector.php:12
+msgid "Currency Switcher for WooCommerce by realmag777"
+msgstr "Sélecteur de devise pour WooCommerce par realmag777"
+
+#: classes/woocs.php:196
+msgid "EU countries"
+msgstr "Pays de l’UE"
+
+#: classes/woocs.php:918
+msgid "FOX Currency Options"
+msgstr "Options de devise FOX"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:945
+#, php-format
+msgid "The following options affect how prices are displayed on the frontend. FOX - Currency Switcher Professional is activated. Set default currency %s please."
+msgstr "Les options suivantes déterminent l’affichage des prix sur le site. FOX - Currency Switcher Professional est activé. Définissez la devise de base %s."
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:945
+msgid "here"
+msgstr "ici"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:1094
+#, php-format
+msgid "Base currency of the site is: %s"
+msgstr "La devise de base du site est : %s"
+
+#: classes/woocs.php:1193
+msgid "Settings"
+msgstr "Réglages"
+
+#: classes/woocs.php:1194
+msgid "Documentation"
+msgstr "Documentation"
+
+#: classes/woocs.php:1199
+msgid "Go Pro!"
+msgstr "Passer à la version Pro !"
+
+#: classes/woocs.php:1268 classes/woocs.php:1270
+msgid "FOX Order Info"
+msgstr "Infos de commande FOX"
+
+#: classes/woocs.php:1517
+msgid "loading"
+msgstr "chargement"
+
+#: classes/woocs.php:1556 classes/woocs.php:1787 views/plugin_options_2.php:366 views/plugin_options_2.php:1988 views/plugin_options_2.php:2469 views/shortcodes/woocs_rates.php:66 views/shortcodes/woocs_rates.php:74
+msgid "Currency"
+msgstr "Devise"
+
+#: classes/woocs.php:1565
+msgid "You do not have permission."
+msgstr "Vous n’avez pas l’autorisation."
+
+#: classes/woocs.php:1781
+msgid "Native WooCommerce price filter does not see data generated by this feature."
+msgstr "Le filtre de prix natif de WooCommerce ne prend pas en compte les données générées par cette fonctionnalité."
+
+#: classes/woocs.php:1782
+msgid "Loading"
+msgstr "Chargement"
+
+#: classes/woocs.php:1783
+msgid "Save changes please!"
+msgstr "Enregistrez les modifications !"
+
+#: classes/woocs.php:1784
+msgid "Set title!"
+msgstr "Saisissez un titre !"
+
+#: classes/woocs.php:1785
+msgid "Select flag for"
+msgstr "Sélectionner le drapeau pour"
+
+#: classes/woocs.php:1786
+msgid "Enter by hands or use this helper"
+msgstr "Saisissez-le manuellement ou utilisez cet assistant"
+
+#: classes/woocs.php:1788 views/plugin_options_2.php:308
+msgid "Currency Wizard"
+msgstr "Assistant devises"
+
+#: classes/woocs.php:1789
+msgid "Installing"
+msgstr "Installation"
+
+#: classes/woocs.php:2678
+msgid "Current currency is:"
+msgstr "La devise actuelle est :"
+
+#: classes/woocs.php:2738
+msgid "Wrong currency code"
+msgstr "Code de devise incorrect"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:2762
+#, php-format
+msgid "Your country is: %s. (defined by woocommerce GeoIP functionality)"
+msgstr "Votre pays est : %s. (déterminé par la fonctionnalité GeoIP de WooCommerce)"
+
+#: classes/woocs.php:2764
+msgid "Your country is not defined! Troubles with GeoIp service."
+msgstr "Votre pays n’est pas déterminé ! Problème avec le service GeoIp."
+
+#: classes/woocs.php:3277
+msgid "Total in basic currency: "
+msgstr "Total en devise de base : "
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:3820
+#, php-format
+msgid "The maximum spend for this coupon is %s."
+msgstr "Le maximum de dépense pour ce code promo est de %s."
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:3826
+#, php-format
+msgid "The minimum spend for this coupon is %s."
+msgstr "Le minimum de dépense pour ce code promo est de %s."
+
+#: classes/woocs.php:4495
+msgid "Not possible to change the order currency - the exchange rate of this order was not saved, so its amounts can not be recalculated. If you know the rate, set it in the rate update field below."
+msgstr "Impossible de modifier la devise de la commande : le taux de change de cette commande n’a pas été enregistré, ses montants ne peuvent donc pas être recalculés. Si vous connaissez le taux, saisissez-le dans le champ de mise à jour du taux ci-dessous."
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:5362
+#, php-format
+msgid "(Approx. %s)"
+msgstr "(env. %s)"
+
+#: classes/woocs.php:5754
+msgid "change the rate and this description to the right values"
+msgstr "remplacez le taux et cette description par les bonnes valeurs"
+
+#: classes/woocs.php:5995
+msgid "Recalculate all orders"
+msgstr "Recalculer toutes les commandes"
+
+#: classes/woocs.php:5995
+msgid "Recalculate all orders with basic currency. Recommended test this option on the clone of your site! Read the documentation of the plugin about it!"
+msgstr "Recalculer toutes les commandes dans la devise de base. Testez d’abord cette option sur une copie de votre site ! Lisez la documentation de l’extension à ce sujet !"
+
+#: classes/woocs.php:6123 classes/woocs.php:6205
+msgid "Security problem"
+msgstr "Problème de sécurité"
+
+#: classes/woocs.php:6131
+msgid "No such profile"
+msgstr "Profil introuvable"
+
+#: classes/woocs.php:6134
+msgid "Profile is deleted"
+msgstr "Le profil a été supprimé"
+
+#: classes/woocs.php:6216
+msgid "New profile"
+msgstr "Nouveau profil"
+
+#: classes/woocs.php:6228
+msgid "is updated!"
+msgstr "a été mis à jour !"
+
+#: classes/woocs.php:6232
+msgid "is added!"
+msgstr "a été ajouté !"
+
+#: classes/woocs.php:6302
+msgid "Later"
+msgstr "Plus tard"
+
+#: classes/woocs.php:6305
+msgid "Hi! Are you enjoying using "
+msgstr "Bonjour ! Appréciez-vous d’utiliser "
+
+#: classes/woocs.php:6307
+msgid "FOX - Currency Switcher Professional for WooCommerce?"
+msgstr "FOX - Currency Switcher Professional for WooCommerce ?"
+
+#: classes/woocs.php:6310
+msgid "Yes, I love it"
+msgstr "Oui, j’adore"
+
+#: classes/woocs.php:6310
+msgid "Not really..."
+msgstr "Pas vraiment…"
+
+#: classes/woocs.php:6315
+msgid "That's awesome! Could you please do us a BIG favor and give it a 5-star rating on "
+msgstr "Super ! Pourriez-vous nous rendre un GRAND service et lui donner une note de 5 étoiles sur "
+
+#: classes/woocs.php:6317
+msgid " to help us spread the word and boost our motivation?"
+msgstr " pour nous aider à le faire connaître et nous motiver ?"
+
+#: classes/woocs.php:6322
+msgid "Okay, you deserve it"
+msgstr "D’accord, vous le méritez"
+
+#: classes/woocs.php:6323
+msgid "Nope, maybe later"
+msgstr "Non, peut-être plus tard"
+
+#: classes/woocs.php:6324
+msgid "I already did"
+msgstr "C’est déjà fait"
+
+#: classes/woocs.php:6329
+msgid "We are sorry to hear you aren't enjoying FOX. We would love a chance to improve it. Could you take a minute and let us know what we can do better?"
+msgstr "Nous sommes désolés que FOX ne vous plaise pas. Nous aimerions avoir l’occasion de l’améliorer. Pourriez-vous prendre une minute pour nous dire ce que nous pouvons faire de mieux ?"
+
+#: classes/woocs.php:6331
+msgid "Give Feedback"
+msgstr "Donner votre avis"
+
+#: classes/woocs.php:6332
+msgid "No thanks"
+msgstr "Non merci"
+
+#. translators: %1$s is the formatted order total, %2$s is the number of items.
+#: classes/woocs.php:6515
+#, php-format
+msgid "%1$s for %2$s item"
+msgid_plural "%1$s for %2$s items"
+msgstr[0] "%1$s pour %2$s article"
+msgstr[1] "%1$s pour %2$s articles"
+
+#: classes/woocs.php:6563
+msgid "Oh no! It looks like you are using two different currency switching plugins and this may lead to incorrect conversion and payment problems"
+msgstr "Oh non ! Vous semblez utiliser deux extensions de changement de devise différentes, ce qui peut entraîner des conversions incorrectes et des problèmes de paiement"
+
+#: classes/woocs.php:6567
+msgid "Incompatible plugin:"
+msgstr "Extension incompatible :"
+
+#: classes/woocs.php:6574
+msgid "We strongly recommend disabling one of these plugins for stable operation of your site."
+msgstr "Nous vous recommandons vivement de désactiver l’une de ces extensions pour assurer le bon fonctionnement de votre site."
+
+#: classes/woocs.php:6593 classes/woocs.php:6645
+msgid "Product not found"
+msgstr "Produit introuvable"
+
+#: views/fixed/product_coupon_data.php:12
+msgid "Coupon amount"
+msgstr "Valeur du code promo"
+
+#: views/fixed/product_coupon_data.php:18 views/fixed/product_coupon_restriction_data.php:22 views/fixed/product_price_data.php:25 views/fixed/product_price_data.php:55 views/fixed/product_user_role_data.php:41 views/plugin_options_2.php:2656 views/plugin_options_2.php:2657
+msgid "Remove"
+msgstr "Supprimer"
+
+#: views/fixed/product_coupon_data.php:32
+msgid "The coupon fixed amount rules"
+msgstr "Règles de montant fixe du code promo"
+
+#: views/fixed/product_coupon_data.php:43
+msgid "FOX - the coupon fixed amount"
+msgstr "FOX - montant fixe du code promo"
+
+#: views/fixed/product_coupon_data.php:43
+msgid "Here you can set FIXED amount for the coupon for any currency you want. In the case of empty amount field recounting by rate will work!"
+msgstr "Ici, vous pouvez définir un montant FIXE du code promo pour chaque devise souhaitée. Si le champ du montant est vide, la conversion selon le taux s’applique !"
+
+#: views/fixed/product_coupon_data.php:54 views/fixed/product_coupon_restriction_data.php:59 views/fixed/product_price_data.php:140
+msgid "Add"
+msgstr "Ajouter"
+
+#: views/fixed/product_coupon_data.php:55 views/fixed/product_coupon_restriction_data.php:60 views/fixed/product_price_data.php:141
+msgid "Add all"
+msgstr "Tout ajouter"
+
+#: views/fixed/product_coupon_restriction_data.php:12
+msgid "Minimum spend"
+msgstr "Dépense minimale"
+
+#: views/fixed/product_coupon_restriction_data.php:16
+msgid "Maximum spend"
+msgstr "Dépense maximum"
+
+#: views/fixed/product_coupon_restriction_data.php:36
+msgid "The coupon fixed Minimum and Maximum spend rules"
+msgstr "Règles de dépense minimale et maximum fixes du code promo"
+
+#: views/fixed/product_coupon_restriction_data.php:48
+msgid "FOX - fixed Minimum and Maximum spend"
+msgstr "FOX - dépense minimale et maximum fixes"
+
+#: views/fixed/product_coupon_restriction_data.php:48
+msgid "Here you can set FIXED amount for the coupon for any the currency you want. In the case of empty amount field - will work recounting by rate!"
+msgstr "Ici, vous pouvez définir un montant FIXE du code promo pour chaque devise souhaitée. Si le champ du montant est vide, la conversion selon le taux s’applique !"
+
+#: views/fixed/product_price_data.php:13 views/fixed/product_price_data.php:43 views/fixed/product_user_role_data.php:29
+msgid "Regular price"
+msgstr "Prix normal"
+
+#: views/fixed/product_price_data.php:19 views/fixed/product_price_data.php:49 views/fixed/product_user_role_data.php:35
+msgid "Sale price"
+msgstr "Prix promo"
+
+#: views/fixed/product_price_data.php:70
+msgid "select some countries"
+msgstr "sélectionnez des pays"
+
+#: views/fixed/product_price_data.php:78 views/plugin_options_2.php:1854
+msgid "GeoIP profiles"
+msgstr "Profils GeoIP"
+
+#: views/fixed/product_price_data.php:93
+msgid "Load countries from profile"
+msgstr "Charger les pays depuis un profil"
+
+#: views/fixed/product_price_data.php:111
+msgid "The product fixed prices rules"
+msgstr "Règles de prix fixes du produit"
+
+#: views/fixed/product_price_data.php:115
+msgid "The product custom GeoIP rules"
+msgstr "Règles GeoIP personnalisées du produit"
+
+#: views/fixed/product_price_data.php:129
+msgid "FOX - the product fixed prices"
+msgstr "FOX - prix fixes du produit"
+
+#: views/fixed/product_price_data.php:129
+msgid "Here you can set FIXED price for the product for any the currency you want. In the case of empty amount field - will work recounting by rate!"
+msgstr "Ici, vous pouvez définir un prix FIXE du produit pour chaque devise souhaitée. Si le champ du montant est vide, la conversion selon le taux s’applique !"
+
+#: views/fixed/product_price_data.php:165
+msgid "FOX - the product custom GeoIP rules"
+msgstr "FOX - règles GeoIP personnalisées du produit"
+
+#: views/fixed/product_price_data.php:165
+msgid "Here you can set prices in the basic currency for different countries, and recount will be done relatively of this values. ATTENTION: fixed price has higher priority!"
+msgstr "Ici, vous pouvez définir des prix dans la devise de base pour différents pays ; la conversion se fera à partir de ces valeurs. ATTENTION : le prix fixe est prioritaire !"
+
+#: views/fixed/product_price_data.php:167 views/fixed/product_user_role_data.php:72
+msgid "Add group"
+msgstr "Ajouter un groupe"
+
+#: views/fixed/product_user_role_data.php:14
+msgid "The price based on user role"
+msgstr "Prix selon le rôle du compte"
+
+#: views/fixed/product_user_role_data.php:54
+msgid "select user role"
+msgstr "sélectionnez un rôle"
+
+#: views/fixed/product_user_role_data.php:70
+msgid "FOX - the price based on user role"
+msgstr "FOX - prix selon le rôle du compte"
+
+#: views/fixed/product_user_role_data.php:70
+msgid "Gives ability to set different prices for each user role. Native WooCommerce price filter is blind for this data!"
+msgstr "Permet de définir des prix différents pour chaque rôle de compte. Le filtre de prix natif de WooCommerce ne prend pas en compte ces données !"
+
+#. translators: %s is a variable value.
+#: views/plugin_options_2.php:27
+#, php-format
+msgid "FOX - Currency Switcher Professional for WooCommerce %s"
+msgstr "FOX - Currency Switcher Professional for WooCommerce %s"
+
+#. translators: %s is plugin version
+#: views/plugin_options_2.php:41
+#, php-format
+msgid "Maintained for WooCommerce v.%s.x"
+msgstr "Maintenu pour WooCommerce v.%s.x"
+
+#. translators: %s is a variable value.
+#: views/plugin_options_2.php:214
+#, php-format
+msgid "Your version of WooCommerce plugin is too obsolete. Update minimum to %s version to avoid malfunctionality!"
+msgstr "Votre version de l’extension WooCommerce est trop ancienne. Mettez-la à jour au moins vers la version %s pour éviter des dysfonctionnements !"
+
+#: views/plugin_options_2.php:226
+msgid "Currencies"
+msgstr "Devises"
+
+#: views/plugin_options_2.php:232
+msgid "Options"
+msgstr "Options"
+
+#: views/plugin_options_2.php:238
+msgid "Advanced"
+msgstr "Avancé"
+
+#: views/plugin_options_2.php:248
+msgid "Payments"
+msgstr "Paiements"
+
+#: views/plugin_options_2.php:259
+msgid "GeoIP"
+msgstr "GeoIP"
+
+#: views/plugin_options_2.php:268 views/plugin_options_2.php:1268 views/plugin_options_2.php:1279 views/plugin_options_2.php:1965
+msgid "Statistic"
+msgstr "Statistiques"
+
+#: views/plugin_options_2.php:276
+msgid "Designer"
+msgstr "Designer"
+
+#: views/plugin_options_2.php:284 views/plugin_options_2.php:1464
+msgid "Side"
+msgstr "Latéral"
+
+#: views/plugin_options_2.php:291
+msgid "Help"
+msgstr "Aide"
+
+#: views/plugin_options_2.php:304
+msgid "Prepend Currency"
+msgstr "Ajouter une devise au début"
+
+#: views/plugin_options_2.php:305
+msgid "Update all rates"
+msgstr "Mettre à jour tous les taux"
+
+#: views/plugin_options_2.php:306
+msgid "Add custom currency symbols"
+msgstr "Ajouter des symboles de devise personnalisés"
+
+#: views/plugin_options_2.php:314
+msgid "Not styled drop-down"
+msgstr "Liste déroulante sans style"
+
+#: views/plugin_options_2.php:315
+msgid "Style #1"
+msgstr "Style #1"
+
+#: views/plugin_options_2.php:316
+msgid "Style #2"
+msgstr "Style #2"
+
+#: views/plugin_options_2.php:317
+msgid "Style #3"
+msgstr "Style #3"
+
+#: views/plugin_options_2.php:318
+msgid "Flags (as images)"
+msgstr "Drapeaux (en images)"
+
+#: views/plugin_options_2.php:320
+msgid "ddslick drop-down"
+msgstr "Liste déroulante ddslick"
+
+#: views/plugin_options_2.php:321
+msgid "Chosen drop-down"
+msgstr "Liste déroulante Chosen"
+
+#: views/plugin_options_2.php:322
+msgid "Chosen dark drop-down"
+msgstr "Liste déroulante Chosen sombre"
+
+#: views/plugin_options_2.php:323
+msgid "wSelect drop-down"
+msgstr "Liste déroulante wSelect"
+
+#: views/plugin_options_2.php:329
+msgid "How to display currency switcher (by default) on the site front. (NEW) Make your attention on skins with numbers - you can use them on the same page with different designs in shortcode [woocs] described in its attribute style and style number (see Codex page in Info Help tab)!"
+msgstr "Comment afficher le sélecteur de devise (par défaut) sur le site. (NOUVEAU) Notez les habillages numérotés : vous pouvez les utiliser sur une même page avec des designs différents dans le code court [woocs], via son attribut style et le numéro du style (voir la page Codex dans l’onglet Aide) !"
+
+#: views/plugin_options_2.php:362 views/plugin_options_2.php:2442
+msgid "Basic"
+msgstr "Base"
+
+#: views/plugin_options_2.php:363
+msgid "Move"
+msgstr "Déplacer"
+
+#: views/plugin_options_2.php:365 views/plugin_options_2.php:2323 views/plugin_options_2.php:2456 views/plugin_options_2.php:2465 views/shortcodes/woocs_rates.php:65 views/shortcodes/woocs_rates.php:73
+msgid "Flag"
+msgstr "Drapeau"
+
+#: views/plugin_options_2.php:368 views/plugin_options_2.php:2481
+msgid "Position"
+msgstr "Position"
+
+#: views/plugin_options_2.php:369 views/plugin_options_2.php:2510
+msgid "Rate+%"
+msgstr "Taux+%"
+
+#: views/plugin_options_2.php:370 views/plugin_options_2.php:2536
+msgid "Rate floor/ceiling"
+msgstr "Taux plancher/plafond"
+
+#: views/plugin_options_2.php:371 views/plugin_options_2.php:2563
+msgid "Decimal"
+msgstr "Décimales"
+
+#: views/plugin_options_2.php:373 views/plugin_options_2.php:2585 views/plugin_options_2.php:2587
+msgid "Separators"
+msgstr "Séparateurs"
+
+#: views/plugin_options_2.php:375 views/plugin_options_2.php:2617
+msgid "Visible"
+msgstr "Visible"
+
+#: views/plugin_options_2.php:376 views/plugin_options_2.php:2622
+msgid "Cents"
+msgstr "Centimes"
+
+#: views/plugin_options_2.php:377 views/plugin_options_2.php:506 views/plugin_options_2.php:524 views/plugin_options_2.php:542 views/plugin_options_2.php:565 views/plugin_options_2.php:583 views/plugin_options_2.php:601 views/plugin_options_2.php:638 views/plugin_options_2.php:774 views/plugin_options_2.php:792 views/plugin_options_2.php:810 views/plugin_options_2.php:828 views/plugin_options_2.php:846 views/plugin_options_2.php:864 views/plugin_options_2.php:882 views/plugin_options_2.php:900 views/plugin_options_2.php:918 views/plugin_options_2.php:938 views/plugin_options_2.php:956 views/plugin_options_2.php:974 views/plugin_options_2.php:992 views/plugin_options_2.php:1010 views/plugin_options_2.php:1043 views/plugin_options_2.php:1065 views/plugin_options_2.php:1090 views/plugin_options_2.php:1127 views/plugin_options_2.php:1149 views/plugin_options_2.php:1180 views/plugin_options_2.php:1202 views/plugin_options_2.php:1257 views/plugin_options_2.php:1286 views/plugin_options_2.php:1304 views/plugin_options_2.php:1321 views/plugin_options_2.php:1338 views/plugin_options_2.php:1353 views/plugin_options_2.php:1406 views/plugin_options_2.php:1449 views/plugin_options_2.php:1482 views/plugin_options_2.php:1507 views/plugin_options_2.php:1531 views/plugin_options_2.php:1556 views/plugin_options_2.php:1581 views/plugin_options_2.php:1606 views/plugin_options_2.php:1641 views/plugin_options_2.php:1663 views/plugin_options_2.php:1685 views/plugin_options_2.php:1713 views/plugin_options_2.php:2322 views/plugin_options_2.php:2652
+msgid "Description"
+msgstr "Description"
+
+#: views/plugin_options_2.php:408
+msgid "Append Currency"
+msgstr "Ajouter une devise à la fin"
+
+#: views/plugin_options_2.php:410
+msgid "Read wiki about Currency Active codes  <-  Get right currencies codes here if you are not sure about it!"
+msgstr "Lire le wiki sur les codes de devise actifs  <-  Trouvez ici les bons codes de devise en cas de doute !"
+
+#: views/plugin_options_2.php:432
+msgid "Install your own set of selected currencies in one click! Also you can install from here only one selected currency. Remember: if you not found currency you need here - you can always add it by hands using Prepend/Append Currency button! If you do not like preselected currency symbols you can always add your own in tab Options."
+msgstr "Installez votre propre ensemble de devises sélectionnées en un clic ! Vous pouvez aussi installer d’ici une seule devise sélectionnée. N’oubliez pas : si vous ne trouvez pas ici la devise souhaitée, vous pouvez toujours l’ajouter manuellement avec le bouton Ajouter une devise au début/à la fin ! Si les symboles de devise proposés ne vous conviennent pas, vous pouvez ajouter les vôtres dans l’onglet Options."
+
+#: views/plugin_options_2.php:453
+msgid "Install selected currencies"
+msgstr "Installer les devises sélectionnées"
+
+#: views/plugin_options_2.php:463
+msgid "Install your own set of selected currencies in one click. Disabled in free version as has no sense because of 2 currencies limitation."
+msgstr "Installez votre propre ensemble de devises sélectionnées en un clic. Désactivé dans la version gratuite, car inutile avec la limite de 2 devises."
+
+#: views/plugin_options_2.php:498 views/plugin_options_2.php:516 views/plugin_options_2.php:534 views/plugin_options_2.php:557 views/plugin_options_2.php:575 views/plugin_options_2.php:593 views/plugin_options_2.php:611 views/plugin_options_2.php:766 views/plugin_options_2.php:784 views/plugin_options_2.php:802 views/plugin_options_2.php:820 views/plugin_options_2.php:838 views/plugin_options_2.php:856 views/plugin_options_2.php:874 views/plugin_options_2.php:892 views/plugin_options_2.php:910 views/plugin_options_2.php:930 views/plugin_options_2.php:948 views/plugin_options_2.php:966 views/plugin_options_2.php:984 views/plugin_options_2.php:1002 views/plugin_options_2.php:1020 views/plugin_options_2.php:1063 views/plugin_options_2.php:1071 views/plugin_options_2.php:1104 views/plugin_options_2.php:1141 views/plugin_options_2.php:1172 views/plugin_options_2.php:1194 views/plugin_options_2.php:1212 views/plugin_options_2.php:1232 views/plugin_options_2.php:1267 views/plugin_options_2.php:1296 views/plugin_options_2.php:1313 views/plugin_options_2.php:1330 views/plugin_options_2.php:1347 views/plugin_options_2.php:1387 views/plugin_options_2.php:1420 views/plugin_options_2.php:1463 views/plugin_options_2.php:1496 views/plugin_options_2.php:1520 views/plugin_options_2.php:1545 views/plugin_options_2.php:1570 views/plugin_options_2.php:1595 views/plugin_options_2.php:1620 views/plugin_options_2.php:1655 views/plugin_options_2.php:1677 views/plugin_options_2.php:1711
+msgid "Option"
+msgstr "Option"
+
+#: views/plugin_options_2.php:499
+msgid "Welcome currency"
+msgstr "Devise initiale"
+
+#: views/plugin_options_2.php:501 views/plugin_options_2.php:519 views/plugin_options_2.php:537 views/plugin_options_2.php:560 views/plugin_options_2.php:578 views/plugin_options_2.php:596 views/plugin_options_2.php:614 views/plugin_options_2.php:769 views/plugin_options_2.php:787 views/plugin_options_2.php:805 views/plugin_options_2.php:823 views/plugin_options_2.php:841 views/plugin_options_2.php:859 views/plugin_options_2.php:877 views/plugin_options_2.php:895 views/plugin_options_2.php:913 views/plugin_options_2.php:933 views/plugin_options_2.php:951 views/plugin_options_2.php:969 views/plugin_options_2.php:987 views/plugin_options_2.php:1005 views/plugin_options_2.php:1023 views/plugin_options_2.php:1064 views/plugin_options_2.php:1074 views/plugin_options_2.php:1107 views/plugin_options_2.php:1144 views/plugin_options_2.php:1175 views/plugin_options_2.php:1197 views/plugin_options_2.php:1215 views/plugin_options_2.php:1235 views/plugin_options_2.php:1270 views/plugin_options_2.php:1299 views/plugin_options_2.php:1316 views/plugin_options_2.php:1333 views/plugin_options_2.php:1350 views/plugin_options_2.php:1390 views/plugin_options_2.php:1423 views/plugin_options_2.php:1466 views/plugin_options_2.php:1499 views/plugin_options_2.php:1523 views/plugin_options_2.php:1548 views/plugin_options_2.php:1573 views/plugin_options_2.php:1598 views/plugin_options_2.php:1623 views/plugin_options_2.php:1658 views/plugin_options_2.php:1680 views/plugin_options_2.php:1712
+msgid "Status"
+msgstr "État"
+
+#: views/plugin_options_2.php:509
+msgid "In which currency to show prices for first visit of your customer on your site. Do not do it by private currency to avoid logic mess!"
+msgstr "Devise dans laquelle afficher les prix lors de la première visite de votre client sur le site. N’utilisez pas une devise masquée, pour éviter les incohérences !"
+
+#: views/plugin_options_2.php:517
+msgid "Currency aggregator"
+msgstr "Agrégateur de taux"
+
+#: views/plugin_options_2.php:527
+msgid "Currency aggregators. Note: If you know aggregator which not is represented in FOX write request on support please with suggestion to add it!"
+msgstr "Agrégateurs de taux. Remarque : si vous connaissez un agrégateur qui n’est pas proposé dans FOX, écrivez au support pour suggérer son ajout !"
+
+#: views/plugin_options_2.php:535
+msgid "Aggregator API key"
+msgstr "Clé de l’API de l’agrégateur"
+
+#: views/plugin_options_2.php:545
+msgid "Some aggregators are required an API key."
+msgstr "Certains agrégateurs nécessitent une clé de l’API."
+
+#: views/plugin_options_2.php:545
+msgid "Get free API keys:"
+msgstr "Obtenir des clés de l’API gratuites :"
+
+#: views/plugin_options_2.php:545
+msgid "The Free Currency Converter"
+msgstr "The Free Currency Converter"
+
+#: views/plugin_options_2.php:558
+msgid "Currency storage"
+msgstr "Stockage de la devise"
+
+#: views/plugin_options_2.php:568
+msgid "In some servers there are troubles with sessions, and after currency selecting it reset to welcome currency or geo ip currency. In such cases use transient storage. If it is possible on your hosting use Memcached or Redis!"
+msgstr "Sur certains serveurs, les sessions posent problème : après le choix d’une devise, celle-ci revient à la devise initiale ou à la devise GeoIP. Dans ce cas, utilisez le stockage Transient. Si votre hébergement le permet, utilisez Memcached ou Redis !"
+
+#: views/plugin_options_2.php:576
+msgid "Storage server"
+msgstr "Serveur de stockage"
+
+#: views/plugin_options_2.php:586
+msgid "Server or socket for: memcached or redis. Usually is localhost. Read your hosting documentation about what host to use for memcached or redis."
+msgstr "Serveur ou socket pour memcached ou redis. Généralement localhost. Consultez la documentation de votre hébergeur pour savoir quel hôte utiliser pour memcached ou redis."
+
+#: views/plugin_options_2.php:594
+msgid "Storage port"
+msgstr "Port de stockage"
+
+#: views/plugin_options_2.php:604
+msgid "Port for: memcached or redis. Usually for memcached port is 11211, for redis port is 6379. Read your hosting documentation about what port to use for memcached or redis."
+msgstr "Port pour memcached ou redis. Généralement, le port est 11211 pour memcached et 6379 pour redis. Consultez la documentation de votre hébergeur pour savoir quel port utiliser pour memcached ou redis."
+
+#: views/plugin_options_2.php:612
+msgid "Rate auto update"
+msgstr "Mise à jour auto des taux"
+
+#: views/plugin_options_2.php:619
+msgid "no auto update"
+msgstr "pas de mise à jour auto"
+
+#: views/plugin_options_2.php:620
+msgid "hourly"
+msgstr "toutes les heures"
+
+#: views/plugin_options_2.php:621
+msgid "twicedaily"
+msgstr "deux fois par jour"
+
+#: views/plugin_options_2.php:622
+msgid "daily"
+msgstr "une fois par jour"
+
+#: views/plugin_options_2.php:623
+msgid "weekly"
+msgstr "une fois par semaine"
+
+#: views/plugin_options_2.php:624
+msgid "monthly"
+msgstr "une fois par mois"
+
+#: views/plugin_options_2.php:625
+msgid "special: every 2 hours"
+msgstr "spécial : toutes les 2 heures"
+
+#: views/plugin_options_2.php:626
+msgid "special: each 45 minutes"
+msgstr "spécial : toutes les 45 minutes"
+
+#: views/plugin_options_2.php:627
+msgid "special: each 30 minutes"
+msgstr "spécial : toutes les 30 minutes"
+
+#: views/plugin_options_2.php:628
+msgid "special: each 15 minutes"
+msgstr "spécial : toutes les 15 minutes"
+
+#: views/plugin_options_2.php:629
+msgid "special: each 5 minutes"
+msgstr "spécial : toutes les 5 minutes"
+
+#: views/plugin_options_2.php:630
+msgid "special: each minute"
+msgstr "spécial : toutes les minutes"
+
+#: views/plugin_options_2.php:641
+msgid "Currencies rate auto update by WordPress cron."
+msgstr "Mise à jour automatique des taux de change par le cron de WordPress."
+
+#: views/plugin_options_2.php:660
+msgid "less than a second"
+msgstr "moins d’une seconde"
+
+#: views/plugin_options_2.php:700
+msgid "Scheduler:"
+msgstr "Planificateur :"
+
+#: views/plugin_options_2.php:702
+msgid "no schedule stored yet. Select an interval above and press Save."
+msgstr "aucune planification enregistrée. Sélectionnez un intervalle ci-dessus et cliquez sur Enregistrer."
+
+#: views/plugin_options_2.php:716
+msgid "Last run:"
+msgstr "Dernière exécution :"
+
+#: views/plugin_options_2.php:721
+#, php-format
+msgid "%s ago"
+msgstr "il y a %s"
+
+#: views/plugin_options_2.php:724
+msgid "never"
+msgstr "jamais"
+
+#: views/plugin_options_2.php:730
+msgid "Next run:"
+msgstr "Prochaine exécution :"
+
+#: views/plugin_options_2.php:735
+#, php-format
+msgid "overdue by %s, waiting for the next request that loads WordPress"
+msgstr "en retard de %s, en attente de la prochaine requête qui charge WordPress"
+
+#: views/plugin_options_2.php:737
+#, php-format
+msgid "in %s"
+msgstr "dans %s"
+
+#: views/plugin_options_2.php:743
+msgid "Interval:"
+msgstr "Intervalle :"
+
+#: views/plugin_options_2.php:751
+msgid "Times are shown in the timezone configured in WordPress settings."
+msgstr "Les heures sont affichées dans le fuseau horaire défini dans les réglages de WordPress."
+
+#: views/plugin_options_2.php:767
+msgid "Custom currency symbols"
+msgstr "Symboles de devise personnalisés"
+
+#: views/plugin_options_2.php:777
+msgid "Add your custom currencies symbols in your shop. Example: $USD,AAA,AUD$,DDD,X - separated by commas"
+msgstr "Ajoutez vos symboles de devise personnalisés dans votre boutique. Exemple : $USD,AAA,AUD$,DDD,X - séparés par des virgules"
+
+#: views/plugin_options_2.php:785
+msgid "Custom price format"
+msgstr "Format de prix personnalisé"
+
+#: views/plugin_options_2.php:795
+msgid "Set your format how to display price on front. Use keys: __CODE__,__PRICE__. Leave it empty to use default format. Example: __PRICE__ (__CODE__)"
+msgstr "Définissez le format d’affichage du prix sur le site. Utilisez les clés : __CODE__,__PRICE__. Laissez vide pour utiliser le format par défaut. Exemple : __PRICE__ (__CODE__)"
+
+#: views/plugin_options_2.php:803
+msgid "Prices without cents"
+msgstr "Prix sans centimes"
+
+#: views/plugin_options_2.php:813
+msgid "Recounts prices without cents everywhere like in JPY and TWD which by its nature have not cents. Use comma. Example: UAH,RUB. Test it for checkout after setup!"
+msgstr "Recalcule les prix sans centimes partout, comme pour JPY et TWD qui n’ont pas de centimes. Séparez par des virgules. Exemple : UAH,RUB. Testez la validation de commande après la configuration !"
+
+#: views/plugin_options_2.php:821
+msgid "Show flags by default"
+msgstr "Afficher les drapeaux par défaut"
+
+#: views/plugin_options_2.php:831
+msgid "Show / Hide flags on the front drop-down"
+msgstr "Afficher / masquer les drapeaux dans la liste déroulante du site"
+
+#: views/plugin_options_2.php:839
+msgid "No GET data in link"
+msgstr "Pas de données GET dans le lien"
+
+#: views/plugin_options_2.php:849
+msgid "Switches currency without GET parameters (?currency=USD) in the link"
+msgstr "Change de devise sans paramètres GET (?currency=USD) dans le lien"
+
+#: views/plugin_options_2.php:857
+msgid "Show currency symbols"
+msgstr "Afficher les symboles de devise"
+
+#: views/plugin_options_2.php:867
+msgid "Show or hide money symbols on the site front drop-down"
+msgstr "Afficher ou masquer les symboles de devise dans la liste déroulante du site"
+
+#: views/plugin_options_2.php:875
+msgid "Show price info icon"
+msgstr "Afficher l’icône d’info sur le prix"
+
+#: views/plugin_options_2.php:885
+msgid "Show info icon near the price of the product which while its under hover shows prices of products in all currencies"
+msgstr "Affiche une icône d’info à côté du prix du produit ; au survol, elle affiche les prix du produit dans toutes les devises"
+
+#: views/plugin_options_2.php:893
+msgid "Email notice about \"Rate auto update\" results"
+msgstr "E-mail avec les résultats de « Mise à jour auto des taux »"
+
+#: views/plugin_options_2.php:903
+msgid "After cron done its job - new currency rates will be sent on the site admin email. ATTENTION: if you not got emails - it is mean that PHP function mail() doesnt work on your server or sending emails by this function is locked."
+msgstr "Après l’exécution du cron, les nouveaux taux de change sont envoyés à l’adresse e-mail de l’administrateur du site. ATTENTION : si vous ne recevez pas d’e-mails, la fonction PHP mail() ne fonctionne pas sur votre serveur ou l’envoi d’e-mails par cette fonction est bloqué."
+
+#: views/plugin_options_2.php:911
+msgid "Hide switcher on checkout page"
+msgstr "Masquer le sélecteur sur la page de validation de commande"
+
+#: views/plugin_options_2.php:921
+msgid "Hide switcher on the checkout page, if it is necessary."
+msgstr "Masquer le sélecteur sur la page de validation de commande, si nécessaire."
+
+#: views/plugin_options_2.php:931
+msgid "Show approximate amount"
+msgstr "Afficher le montant approximatif"
+
+#: views/plugin_options_2.php:941
+msgid "Show approximate amount on the checkout page and the cart page with currency of user defined by IP in the GeoIp rules tab. Works only with the currencies rates data and NOT with: fixed prices rules, geo rules."
+msgstr "Affiche le montant approximatif sur les pages de validation de commande et du panier, dans la devise du visiteur déterminée par son IP selon l’onglet Règles GeoIp. Fonctionne uniquement avec les taux de change et PAS avec : les règles de prix fixes, les règles géographiques."
+
+#: views/plugin_options_2.php:949
+msgid "Show approx. price"
+msgstr "Afficher le prix approx."
+
+#: views/plugin_options_2.php:959
+msgid "Show approximate price on the shop page and the product single page with currency of user defined by IP in the GeoIp rules tab. Works only with currencies rates data and NOT with: fixed prices rules, geo rules."
+msgstr "Affiche le prix approximatif sur la page boutique et la page produit, dans la devise du visiteur déterminée par son IP selon l’onglet Règles GeoIp. Fonctionne uniquement avec les taux de change et PAS avec : les règles de prix fixes, les règles géographiques."
+
+#: views/plugin_options_2.php:967
+msgid "I am using cache plugin on my site"
+msgstr "J’utilise une extension de cache sur mon site"
+
+#: views/plugin_options_2.php:977
+msgid "Set Yes here ONLY if you are REALLY use cache plugin for your site, for example like Super cache or Hiper cache (doesn matter). + Set \"Custom price format\", for example: __PRICE__ (__CODE__). After enabling this feature - clean your cache to make it works. It will allow show prices in selected currency on all pages of site. Fee for this feature - additional AJAX queries for products prices redrawing."
+msgstr "Choisissez Oui ici UNIQUEMENT si vous utilisez VRAIMENT une extension de cache sur votre site, par exemple Super cache ou Hiper cache (peu importe laquelle). + Définissez « Format de prix personnalisé », par exemple : __PRICE__ (__CODE__). Après avoir activé cette fonctionnalité, videz votre cache pour qu’elle fonctionne. Les prix s’afficheront alors dans la devise sélectionnée sur toutes les pages du site. Contrepartie : des requêtes AJAX supplémentaires pour réafficher les prix des produits."
+
+#: views/plugin_options_2.php:985
+msgid "Prices preloader"
+msgstr "Indicateur de chargement des prix"
+
+#: views/plugin_options_2.php:995
+msgid "For ajax  redraw."
+msgstr "Pour le réaffichage en AJAX."
+
+#: views/plugin_options_2.php:1003
+msgid "Show options button on top admin bar."
+msgstr "Afficher le bouton des options dans la barre d’outils."
+
+#: views/plugin_options_2.php:1013
+msgid "Show FOX options button on top admin bar for quick access. Very handy for active work. Visible for site administrators only!"
+msgstr "Affiche le bouton des options FOX dans la barre d’outils pour un accès rapide. Très pratique en cours de travail. Visible uniquement par les administrateurs du site !"
+
+#: views/plugin_options_2.php:1021
+msgid "Disable on pages"
+msgstr "Désactiver sur les pages"
+
+#: views/plugin_options_2.php:1027
+msgid "Direct use"
+msgstr "Utilisation directe"
+
+#: views/plugin_options_2.php:1028
+msgid "Reverse use"
+msgstr "Utilisation inversée"
+
+#: views/plugin_options_2.php:1035
+msgid "Reverse this option"
+msgstr "Inverser cette option"
+
+#: views/plugin_options_2.php:1046
+msgid "Disabling or Enabling FOX on the described pages only. Use comma and pages slugs. Example: blog,account"
+msgstr "Désactive ou active FOX uniquement sur les pages indiquées. Indiquez les slugs des pages séparés par des virgules. Exemple : blog,account"
+
+#: views/plugin_options_2.php:1072 views/plugin_options_2.php:1083
+msgid "Is multiple allowed"
+msgstr "Payer dans la devise sélectionnée"
+
+#: views/plugin_options_2.php:1078 views/plugin_options_2.php:1274
+msgid "No"
+msgstr "Non"
+
+#: views/plugin_options_2.php:1079 views/plugin_options_2.php:1275
+msgid "Yes"
+msgstr "Oui"
+
+#: views/plugin_options_2.php:1093
+msgid "Customer will pay using selected currency (Yes) or using default currency (No)."
+msgstr "Le client paiera dans la devise sélectionnée (Oui) ou dans la devise de base (Non)."
+
+#: views/plugin_options_2.php:1105
+msgid "Individual fixed prices rules for each product"
+msgstr "Règles de prix fixes individuels pour chaque produit"
+
+#: views/plugin_options_2.php:1118 views/plugin_options_2.php:1243
+msgid "Watch video instructions"
+msgstr "Voir les instructions vidéo"
+
+#: views/plugin_options_2.php:1130
+msgid "You will be able to set FIXED prices for simple and variable products. ATTENTION: 'Is multiple allowed' should be enabled!"
+msgstr "Vous pourrez définir des prix FIXES pour les produits simples et variables. ATTENTION : l’option « Payer dans la devise sélectionnée » doit être activée !"
+
+#: views/plugin_options_2.php:1142
+msgid "Checkout by GeoIP rules"
+msgstr "Validation de commande selon les règles GeoIP"
+
+#: views/plugin_options_2.php:1152
+msgid "Forces the customers to pay on checkout page by the rules defined in [GeoIP rules] tab. ATTENTION: this feature has logical sense if you enabled [Enable fixed pricing] and also set fixed prices rules to the products in different currencies!"
+msgstr "Oblige les clients à payer sur la page de validation de commande selon les règles définies dans l’onglet [Règles GeoIP]. ATTENTION : cette fonctionnalité n’a de sens que si vous avez activé [Activer les prix fixes] et défini des règles de prix fixes pour les produits dans différentes devises !"
+
+#. translators: %s is a variable value.
+#: views/plugin_options_2.php:1156
+#, php-format
+msgid "Your country is: %s"
+msgstr "Votre pays est : %s"
+
+#: views/plugin_options_2.php:1158
+msgid "Your country is not defined! Troubles with internet connection or GeoIp service."
+msgstr "Votre pays n’est pas déterminé ! Problème de connexion Internet ou de service GeoIp."
+
+#: views/plugin_options_2.php:1173
+msgid "Individual fixed amount for coupon"
+msgstr "Montant fixe individuel pour les codes promo"
+
+#: views/plugin_options_2.php:1183
+msgid "You will be able to set FIXED amount for coupon for each currency. ATTENTION: 'Is multiple allowed' should be enabled!"
+msgstr "Vous pourrez définir un montant FIXE de code promo pour chaque devise. ATTENTION : l’option « Payer dans la devise sélectionnée » doit être activée !"
+
+#: views/plugin_options_2.php:1195
+msgid "Individual fixed amount for shipping"
+msgstr "Montant fixe individuel pour l’expédition"
+
+#: views/plugin_options_2.php:1205
+msgid "You will be able to set FIXED amount for each currency for free and all another shipping ways. ATTENTION: 'Is multiple allowed' should be enabled!"
+msgstr "Vous pourrez définir un montant FIXE pour chaque devise pour la livraison gratuite et tous les autres modes d’expédition. ATTENTION : l’option « Payer dans la devise sélectionnée » doit être activée !"
+
+#: views/plugin_options_2.php:1213
+msgid "Individual prices based on user role"
+msgstr "Prix individuels selon le rôle du compte"
+
+#: views/plugin_options_2.php:1223
+msgid "Gives ability to set different prices for each user role"
+msgstr "Permet de définir des prix différents pour chaque rôle de compte"
+
+#: views/plugin_options_2.php:1233
+msgid "Individual GeoIP rules for each product"
+msgstr "Règles GeoIP individuelles pour chaque produit"
+
+#: views/plugin_options_2.php:1249
+msgid "a hint"
+msgstr "un conseil"
+
+#: views/plugin_options_2.php:1260
+msgid "You will be able to set different prices for each product (in BASIC currency) for different countries"
+msgstr "Vous pourrez définir des prix différents pour chaque produit (dans la devise de BASE) selon les pays"
+
+#: views/plugin_options_2.php:1289
+msgid "Collect currencies switching statistic for business purposes. No any private data of customers collects, only currency, country and time of switching. Also statistic for order currencies is there."
+msgstr "Collecte des statistiques de changement de devise à des fins commerciales. Aucune donnée personnelle des clients n’est collectée, uniquement la devise, le pays et l’heure du changement. Des statistiques sur les devises des commandes sont aussi disponibles."
+
+#: views/plugin_options_2.php:1297 views/plugin_options_2.php:1705
+msgid "Payments rules"
+msgstr "Règles de paiement"
+
+#: views/plugin_options_2.php:1307
+msgid "Hide or show payments systems on checkout page depending of the current currency"
+msgstr "Masquer ou afficher les moyens de paiement sur la page de validation de commande selon la devise actuelle"
+
+#: views/plugin_options_2.php:1314
+msgid "Disable [reset currency] for bots"
+msgstr "Désactiver [réinitialisation de la devise] pour les robots"
+
+#: views/plugin_options_2.php:1324
+msgid "By default, the plugin switches to the base currency for bots that crawl the site. This setting can disable this behavior. If you need let bots see prices in shop basic currency do NOT activate this option. If to enable this option, will work for bots such options as welcome currency and geo ip options, but this need in specific situations"
+msgstr "Par défaut, l’extension passe à la devise de base pour les robots qui explorent le site. Ce réglage permet de désactiver ce comportement. Si vous voulez que les robots voient les prix dans la devise de base de la boutique, n’activez PAS cette option. Si vous l’activez, les options de devise initiale et GeoIP s’appliqueront aussi aux robots ; cela n’est utile que dans certains cas particuliers."
+
+#: views/plugin_options_2.php:1331
+msgid "Selected currency in Schema.org"
+msgstr "Devise sélectionnée dans Schema.org"
+
+#: views/plugin_options_2.php:1341
+msgid "By default, product price fields in schema.org are displayed in the base currency. Activate this option so that the prices are displayed in the selected currency (for example scanning using GET params in the link)"
+msgstr "Par défaut, les champs de prix des produits dans schema.org sont affichés dans la devise de base. Activez cette option pour afficher les prix dans la devise sélectionnée (par exemple lors d’une exploration avec des paramètres GET dans le lien)"
+
+#: views/plugin_options_2.php:1348
+msgid "Notes*"
+msgstr "Remarques*"
+
+#: views/plugin_options_2.php:1356
+msgid "Native WooCommerce price filter is blind for all data generated by marked features"
+msgstr "Le filtre de prix natif de WooCommerce ne prend pas en compte les données générées par les fonctionnalités marquées"
+
+#: views/plugin_options_2.php:1374
+msgid "Side switcher"
+msgstr "Sélecteur latéral"
+
+#: views/plugin_options_2.php:1388
+msgid "Enable / Disable"
+msgstr "Activer / Désactiver"
+
+#: views/plugin_options_2.php:1409
+msgid "Enable / Disable the side currency switcher on your site"
+msgstr "Activer / désactiver le sélecteur de devise latéral sur votre site"
+
+#: views/plugin_options_2.php:1421
+msgid "Skin"
+msgstr "Habillage"
+
+#: views/plugin_options_2.php:1427
+msgid "Classic blocks"
+msgstr "Blocs classiques"
+
+#: views/plugin_options_2.php:1428
+msgid "Roll blocks"
+msgstr "Blocs déroulants"
+
+#: views/plugin_options_2.php:1429
+msgid "Round select"
+msgstr "Sélection ronde"
+
+#: views/plugin_options_2.php:1434
+msgid "Choice skin"
+msgstr "Choisir l’habillage"
+
+#: views/plugin_options_2.php:1444
+msgid "enter roll width"
+msgstr "saisissez la largeur dépliée"
+
+#: views/plugin_options_2.php:1452
+msgid "Style of the switcher on the site front (px)"
+msgstr "Style du sélecteur sur le site (px)"
+
+#: views/plugin_options_2.php:1470
+msgid "Left"
+msgstr "Gauche"
+
+#: views/plugin_options_2.php:1471
+msgid "Right"
+msgstr "Droite"
+
+#: views/plugin_options_2.php:1475
+msgid "Choice side"
+msgstr "Choisir le côté"
+
+#: views/plugin_options_2.php:1485
+msgid "The side where the switcher is be placed"
+msgstr "Côté où le sélecteur est placé"
+
+#: views/plugin_options_2.php:1497
+msgid "Top margin"
+msgstr "Marge supérieure"
+
+#: views/plugin_options_2.php:1510
+msgid "Distance from the top of the screen to the switcher html block. You can set in px or in %. Example 1: 100px. Example 2: 10%."
+msgstr "Distance entre le haut de l’écran et le bloc HTML du sélecteur. Vous pouvez la définir en px ou en %. Exemple 1 : 100px. Exemple 2 : 10%."
+
+#: views/plugin_options_2.php:1521
+msgid "Basic field(s)"
+msgstr "Champ(s) de base"
+
+#: views/plugin_options_2.php:1534
+msgid "What content to show in the switcher after the site page loading. Variants:  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+msgstr "Contenu à afficher dans le sélecteur après le chargement de la page. Variantes :  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+
+#: views/plugin_options_2.php:1546
+msgid "Hover field(s)"
+msgstr "Champ(s) au survol"
+
+#: views/plugin_options_2.php:1559
+msgid "What content to show in the switcher after mouse hover on any currency there. Variants:  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+msgstr "Contenu à afficher dans le sélecteur au survol d’une devise. Variantes :  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+
+#: views/plugin_options_2.php:1571
+msgid "Show on the pages"
+msgstr "Afficher sur les pages"
+
+#: views/plugin_options_2.php:1584
+msgid "Where on the site the switcher should be visible. If any value is presented here switcher will be hidden on all another pages which not presented in this field. You can use pages IDs using comma, example: 28,34,232. Also you can use special words as: product, shop, checkout, front_page, woocommerce"
+msgstr "Pages du site où le sélecteur doit être visible. Si une valeur est indiquée ici, le sélecteur sera masqué sur toutes les autres pages non indiquées dans ce champ. Vous pouvez utiliser des ID de pages séparés par des virgules, exemple : 28,34,232. Vous pouvez aussi utiliser des mots spéciaux : product, shop, checkout, front_page, woocommerce"
+
+#: views/plugin_options_2.php:1596
+msgid "Hide on the pages"
+msgstr "Masquer sur les pages"
+
+#: views/plugin_options_2.php:1609
+msgid "Where on the site the switcher should be hidden. If any value is presented here switcher will be hidden on that pages and visible on all another ones. You can use pages IDs using comma, example: 28,34,232. Also you can use special words as: product, shop, checkout, front_page, woocommerce"
+msgstr "Pages du site où le sélecteur doit être masqué. Si une valeur est indiquée ici, le sélecteur sera masqué sur ces pages et visible sur toutes les autres. Vous pouvez utiliser des ID de pages séparés par des virgules, exemple : 28,34,232. Vous pouvez aussi utiliser des mots spéciaux : product, shop, checkout, front_page, woocommerce"
+
+#: views/plugin_options_2.php:1621
+msgid "Behavior for devices"
+msgstr "Comportement selon l’appareil"
+
+#: views/plugin_options_2.php:1627
+msgid "Show on all devices"
+msgstr "Afficher sur tous les appareils"
+
+#: views/plugin_options_2.php:1628
+msgid "Show on mobile devices only"
+msgstr "Afficher uniquement sur les appareils mobiles"
+
+#: views/plugin_options_2.php:1629
+msgid "Hide on mobile devices"
+msgstr "Masquer sur les appareils mobiles"
+
+#: views/plugin_options_2.php:1633
+msgid "Choice behaviour"
+msgstr "Choisir le comportement"
+
+#: views/plugin_options_2.php:1644
+msgid "Show / Hide on mobile device (highest priority)"
+msgstr "Afficher / masquer sur les appareils mobiles (priorité la plus haute)"
+
+#: views/plugin_options_2.php:1656
+msgid "Main color"
+msgstr "Couleur principale"
+
+#: views/plugin_options_2.php:1666
+msgid "Main color which coloring the switcher elements"
+msgstr "Couleur principale des éléments du sélecteur"
+
+#: views/plugin_options_2.php:1678
+msgid "Hover color"
+msgstr "Couleur au survol"
+
+#: views/plugin_options_2.php:1688
+msgid "The switcher color when mouse hovering"
+msgstr "Couleur du sélecteur au survol de la souris"
+
+#: views/plugin_options_2.php:1720
+msgid "Payments behavior"
+msgstr "Comportement des paiements"
+
+#: views/plugin_options_2.php:1726
+msgid "Is hidden"
+msgstr "Masqués"
+
+#: views/plugin_options_2.php:1727
+msgid "Is shown"
+msgstr "Affichés"
+
+#: views/plugin_options_2.php:1731
+msgid "Behavior"
+msgstr "Comportement"
+
+#: views/plugin_options_2.php:1741
+msgid "Should the payment systems be hidden for selected currencies or vice versa shown!"
+msgstr "Les moyens de paiement doivent-ils être masqués pour les devises sélectionnées, ou au contraire affichés ?"
+
+#: views/plugin_options_2.php:1761
+msgid "Choice currencies"
+msgstr "Choisir les devises"
+
+#: views/plugin_options_2.php:1777 views/plugin_options_2.php:1838
+msgid "Select all"
+msgstr "Tout sélectionner"
+
+#: views/plugin_options_2.php:1778 views/plugin_options_2.php:1839
+msgid "Clear all"
+msgstr "Tout effacer"
+
+#: views/plugin_options_2.php:1802
+msgid "GeoIP rules"
+msgstr "Règles GeoIP"
+
+#: views/plugin_options_2.php:1805
+msgid "WooCommerce GeoIP functionality doesn't work on your site"
+msgstr "La fonctionnalité GeoIP de WooCommerce ne fonctionne pas sur votre site"
+
+#: views/plugin_options_2.php:1805
+msgid "read this please"
+msgstr "lisez ceci"
+
+#: views/plugin_options_2.php:1862
+msgid "Here you can create set of countries profiles to apply it then in the products by your business logic."
+msgstr "Ici, vous pouvez créer des profils de pays, puis les appliquer aux produits selon votre logique commerciale."
+
+#: views/plugin_options_2.php:1864
+msgid "This make work on rules settings for each product more fast"
+msgstr "Cela accélère la configuration des règles pour chaque produit"
+
+#: views/plugin_options_2.php:1875
+msgid "Set title"
+msgstr "Saisir un titre"
+
+#: views/plugin_options_2.php:1883
+msgid "Add new profile"
+msgstr "Ajouter un nouveau profil"
+
+#: views/plugin_options_2.php:1884
+msgid "Update profile"
+msgstr "Mettre à jour le profil"
+
+#: views/plugin_options_2.php:1885
+msgid "Cancel"
+msgstr "Annuler"
+
+#: views/plugin_options_2.php:1893
+msgid "Profiles"
+msgstr "Profils"
+
+#: views/plugin_options_2.php:1911
+msgid "Empty profile."
+msgstr "Profil vide."
+
+#: views/plugin_options_2.php:1922
+msgid "Edit profile"
+msgstr "Modifier le profil"
+
+#: views/plugin_options_2.php:1923
+msgid "Delete profile"
+msgstr "Supprimer le profil"
+
+#: views/plugin_options_2.php:1926
+msgid "Add to:"
+msgstr "Ajouter à :"
+
+#: views/plugin_options_2.php:1931
+msgid "Select currency..."
+msgstr "Sélectionner une devise…"
+
+#: views/plugin_options_2.php:1975
+msgid "Chart type: pie"
+msgstr "Type de graphique : secteurs"
+
+#: views/plugin_options_2.php:1976
+msgid "Chart type: bar"
+msgstr "Type de graphique : barres"
+
+#: views/plugin_options_2.php:1989
+msgid "Orders (completed)"
+msgstr "Commandes (terminées)"
+
+#: views/plugin_options_2.php:2005
+msgid "from"
+msgstr "de"
+
+#: views/plugin_options_2.php:2007 views/shortcodes/woocs_converter.php:46
+msgid "to"
+msgstr "à"
+
+#: views/plugin_options_2.php:2015
+msgid "For currencies - aggregated data about selected currencies on the site front. For orders - count of orders made in the selected currencies."
+msgstr "Pour les devises : données agrégées sur les devises sélectionnées sur le site. Pour les commandes : nombre de commandes passées dans les devises sélectionnées."
+
+#: views/plugin_options_2.php:2022
+msgid "For currencies - aggregated data about count of countries which users selected currencies on the site front. For orders - count of orders made from countries, detected by selected country in the billing address."
+msgstr "Pour les devises : données agrégées sur le nombre de pays dont les visiteurs ont sélectionné des devises sur le site. Pour les commandes : nombre de commandes par pays, déterminé selon le pays de l’adresse de facturation."
+
+#: views/plugin_options_2.php:2033
+msgid "If you have ideas about scenarios of the statistic please share and discuss them on "
+msgstr "Si vous avez des idées de scénarios pour les statistiques, partagez-les et discutez-en sur "
+
+#: views/plugin_options_2.php:2035
+msgid "the plugin forum"
+msgstr "le forum de l’extension"
+
+#: views/plugin_options_2.php:2042 views/plugin_options_2.php:2381
+msgid "Note"
+msgstr "Remarque"
+
+#: views/plugin_options_2.php:2043
+msgid "If in tab Options activated option I am using cache plugin on my site - to avoid double data for statistical data registration in tab Options activate option No GET data in link!"
+msgstr "Si l’option « J’utilise une extension de cache sur mon site » est activée dans l’onglet Options, activez aussi l’option « Pas de données GET dans le lien » dans l’onglet Options pour éviter le double enregistrement des données statistiques !"
+
+#: views/plugin_options_2.php:2064
+msgid "Support"
+msgstr "Support"
+
+#: views/plugin_options_2.php:2065
+msgid "If you have questions about plugin functionality or found bug write us please"
+msgstr "Si vous avez des questions sur le fonctionnement de l’extension ou si vous avez trouvé un bogue, écrivez-nous"
+
+#: views/plugin_options_2.php:2076
+msgid "FAQ"
+msgstr "FAQ"
+
+#: views/plugin_options_2.php:2077
+msgid "Check please already prepared answers"
+msgstr "Consultez les réponses déjà préparées"
+
+#: views/plugin_options_2.php:2088
+msgid "Codex"
+msgstr "Codex"
+
+#: views/plugin_options_2.php:2089
+msgid "FOX has power bunch of functionality"
+msgstr "FOX offre de nombreuses fonctionnalités"
+
+#: views/plugin_options_2.php:2100
+msgid "Labs"
+msgstr "Labs"
+
+#: views/plugin_options_2.php:2101
+msgid "Found incompatibility? We can help!"
+msgstr "Vous avez trouvé une incompatibilité ? Nous pouvons vous aider !"
+
+#: views/plugin_options_2.php:2113
+msgid "Chat GPT"
+msgstr "Chat GPT"
+
+#: views/plugin_options_2.php:2114
+msgid "You can try to ask chat GPT about how to use this plugin. Use former name of the plugin WOOCS."
+msgstr "Vous pouvez demander à Chat GPT comment utiliser cette extension. Utilisez l’ancien nom de l’extension : WOOCS."
+
+#: views/plugin_options_2.php:2133
+msgid "Quick Introduction"
+msgstr "Introduction rapide"
+
+#: views/plugin_options_2.php:2148
+msgid "FOX - Currency Switcher Professional Support"
+msgstr "Support de FOX - Currency Switcher Professional"
+
+#: views/plugin_options_2.php:2161
+msgid "Translations"
+msgstr "Traductions"
+
+#: views/plugin_options_2.php:2174
+msgid "Read wiki about Currency Active codes"
+msgstr "Lire le wiki sur les codes de devise actifs"
+
+#: views/plugin_options_2.php:2187
+msgid "Free flags images"
+msgstr "Images de drapeaux gratuites"
+
+#: views/plugin_options_2.php:2189
+msgid "Find and use free flags to your taste according to your business preferences"
+msgstr "Trouvez et utilisez des drapeaux gratuits selon vos goûts et vos besoins commerciaux"
+
+#: views/plugin_options_2.php:2201
+msgid "Video tutorials"
+msgstr "Tutoriels vidéo"
+
+#: views/plugin_options_2.php:2203
+msgid "Watch video tutorials about FOX features to use its functionality in full force"
+msgstr "Regardez les tutoriels vidéo sur les fonctionnalités de FOX pour en tirer pleinement parti"
+
+#: views/plugin_options_2.php:2219
+msgid "Some questions"
+msgstr "Quelques questions"
+
+#: views/plugin_options_2.php:2222
+msgid "I cant add flags! What to do?"
+msgstr "Je ne peux pas ajouter de drapeaux ! Que faire ?"
+
+#: views/plugin_options_2.php:2223
+msgid "Using Geolocation causes problems, doesn’t seem to work for me"
+msgstr "La géolocalisation pose problème, elle ne semble pas fonctionner chez moi"
+
+#: views/plugin_options_2.php:2224
+msgid "How to insert currency switcher into site menu?"
+msgstr "Comment insérer le sélecteur de devise dans le menu du site ?"
+
+#: views/plugin_options_2.php:2225
+msgid "How to Fix WooCommerce Analytics Reports for Multi-Currency Stores?"
+msgstr "Comment corriger les rapports WooCommerce Analytics pour les boutiques multidevises ?"
+
+#: views/plugin_options_2.php:2226
+msgid "Custom Currency Code"
+msgstr "Code de devise personnalisé"
+
+#: views/plugin_options_2.php:2227
+msgid "How to round prices to 0 cents"
+msgstr "Comment arrondir les prix à 0 centime"
+
+#: views/plugin_options_2.php:2233
+msgid "More power for your shop"
+msgstr "Plus de puissance pour votre boutique"
+
+#: views/plugin_options_2.php:2257
+msgid "Smart Designer"
+msgstr "Smart Designer"
+
+#: views/plugin_options_2.php:2263
+msgid "In this section you can create your own view of currency drop-down switcher"
+msgstr "Dans cette section, vous pouvez créer votre propre apparence du sélecteur de devise en liste déroulante"
+
+#: views/plugin_options_2.php:2266
+msgid "Create"
+msgstr "Créer"
+
+#: views/plugin_options_2.php:2320
+msgid "General"
+msgstr "Général"
+
+#: views/plugin_options_2.php:2321 views/widgets/converter_form.php:6 views/widgets/rates_form.php:6 views/widgets/selector_form.php:6
+msgid "Title"
+msgstr "Titre"
+
+#: views/plugin_options_2.php:2337
+msgid "Missing options? Describe your proposal please on the support forum."
+msgstr "Une option manque ? Décrivez votre proposition sur le forum de support."
+
+#: views/plugin_options_2.php:2356
+msgid "Save changes"
+msgstr "Enregistrer les modifications"
+
+#: views/plugin_options_2.php:2357
+msgid "Save and exit"
+msgstr "Enregistrer et quitter"
+
+#: views/plugin_options_2.php:2358
+msgid "Exit without save"
+msgstr "Quitter sans enregistrer"
+
+#: views/plugin_options_2.php:2359
+msgid "Reset to default"
+msgstr "Rétablir les valeurs par défaut"
+
+#: views/plugin_options_2.php:2380
+msgid "Hint"
+msgstr "Conseil"
+
+#: views/plugin_options_2.php:2380
+msgid "If you want let your customers pay in their selected currency in tab Advanced set the option Is multiple allowed to Yes."
+msgstr "Si vous voulez que vos clients paient dans la devise qu’ils ont sélectionnée, réglez l’option « Payer dans la devise sélectionnée » sur Oui dans l’onglet Avancé."
+
+#: views/plugin_options_2.php:2381
+msgid "If FOX settings panel looks incorrect or you have JavaScript errors (after update) - firstly"
+msgstr "Si le panneau de réglages FOX s’affiche mal ou si vous avez des erreurs JavaScript (après une mise à jour), commencez par"
+
+#: views/plugin_options_2.php:2381
+msgid "reset the browser cache"
+msgstr "vider le cache du navigateur"
+
+#: views/plugin_options_2.php:2388
+msgid "In the free version of the plugin "
+msgstr "Dans la version gratuite de l’extension "
+
+#: views/plugin_options_2.php:2390
+msgid "you can operate with 2 ANY currencies only!"
+msgstr "vous ne pouvez utiliser que 2 devises AU CHOIX !"
+
+#: views/plugin_options_2.php:2392
+msgid " If you want to use more currencies"
+msgstr " Si vous voulez utiliser plus de devises,"
+
+#: views/plugin_options_2.php:2394
+msgid " you can make upgrade to the premium version"
+msgstr " vous pouvez passer à la version premium"
+
+#: views/plugin_options_2.php:2396
+msgid " of the plugin"
+msgstr " de l’extension"
+
+#: views/plugin_options_2.php:2403
+msgid "UPGRADE to Full version"
+msgstr "PASSER à la version complète"
+
+#: views/plugin_options_2.php:2404
+msgid "full version of the plugin"
+msgstr "version complète de l’extension"
+
+#: views/plugin_options_2.php:2408
+msgid "HUSKY - Products Filter"
+msgstr "HUSKY - Products Filter"
+
+#: views/plugin_options_2.php:2409
+msgid "WOOF - WooCommerce Products Filter"
+msgstr "WOOF - WooCommerce Products Filter"
+
+#: views/plugin_options_2.php:2413
+msgid "BEAR - Bulk Editor"
+msgstr "BEAR - Bulk Editor"
+
+#: views/plugin_options_2.php:2414
+msgid "WOOBE - WooCommerce Bulk Editor Professional"
+msgstr "WOOBE - WooCommerce Bulk Editor Professional"
+
+#: views/plugin_options_2.php:2418
+msgid "WOOT Products Tables"
+msgstr "WOOT Products Tables"
+
+#: views/plugin_options_2.php:2419
+msgid "WOOT - WooCommerce Active Products Tables"
+msgstr "WOOT - WooCommerce Active Products Tables"
+
+#: views/plugin_options_2.php:2444
+msgid "Set etalon main currency. This should be the currency in which the price of goods exhibited!"
+msgstr "Définissez la devise de base. Il doit s’agir de la devise dans laquelle les prix des produits sont saisis !"
+
+#: views/plugin_options_2.php:2450 views/plugin_options_2.php:2451
+msgid "Drag and Drop"
+msgstr "Glisser-déposer"
+
+#: views/plugin_options_2.php:2464
+msgid "Click to select the flag"
+msgstr "Cliquez pour sélectionner le drapeau"
+
+#: views/plugin_options_2.php:2470
+msgid "Code"
+msgstr "Code"
+
+#: views/plugin_options_2.php:2473
+msgid "Symbol"
+msgstr "Symbole"
+
+#: views/plugin_options_2.php:2474
+msgid "Currency symbols"
+msgstr "Symboles de devise"
+
+#: views/plugin_options_2.php:2482
+msgid "Select symbol position"
+msgstr "Sélectionner la position du symbole"
+
+#: views/plugin_options_2.php:2488
+msgid "P$ - right"
+msgstr "P$ - droite"
+
+#: views/plugin_options_2.php:2492
+msgid "P $ - right space"
+msgstr "P $ - droite avec espace"
+
+#: views/plugin_options_2.php:2496
+msgid "$ P - left space"
+msgstr "$ P - gauche avec espace"
+
+#: views/plugin_options_2.php:2500
+msgid "$P - left"
+msgstr "$P - gauche"
+
+#: views/plugin_options_2.php:2521
+msgid "Exchange rate"
+msgstr "Taux de change"
+
+#: views/plugin_options_2.php:2527
+msgid "interest"
+msgstr "majoration"
+
+#: views/plugin_options_2.php:2528
+msgid "+ to your interest in the rate, example values: 0.15, 20%"
+msgstr "+ votre majoration sur le taux, exemples de valeurs : 0.15, 20%"
+
+#: views/plugin_options_2.php:2530
+msgid "Press the button if you want to update currency rate!"
+msgstr "Cliquez sur le bouton pour mettre à jour le taux de change !"
+
+#: views/plugin_options_2.php:2552
+msgid "Floor"
+msgstr "Plancher"
+
+#: views/plugin_options_2.php:2553
+msgid "Minimum possible rate"
+msgstr "Taux minimum possible"
+
+#: views/plugin_options_2.php:2557
+msgid "Ceiling"
+msgstr "Plafond"
+
+#: views/plugin_options_2.php:2558
+msgid "Maximum possible rate"
+msgstr "Taux maximum possible"
+
+#: views/plugin_options_2.php:2565
+msgid "Decimals"
+msgstr "Décimales"
+
+#: views/plugin_options_2.php:2630
+msgid "Show cents"
+msgstr "Afficher les centimes"
+
+#: views/plugin_options_2.php:2631
+msgid "Hide cents"
+msgstr "Masquer les centimes"
+
+#: views/plugin_options_2.php:2653 views/widgets/selector_form.php:58
+msgid "description"
+msgstr "Description"
+
+#: views/plugin_options_data.php:54
+msgid "PHP Session"
+msgstr "Session PHP"
+
+#: views/plugin_options_data.php:55
+msgid "FOX Session"
+msgstr "FOX Session"
+
+#: views/plugin_options_data.php:56
+msgid "Transient"
+msgstr "Transient"
+
+#: views/shortcodes/styles/style-3/index.php:84
+msgid "Select Currency"
+msgstr "Sélectionner une devise"
+
+#: views/shortcodes/woocs.php:7 views/shortcodes/woocs_converter.php:7 views/shortcodes/woocs_rates.php:5
+msgid "Warning: Woocommerce is not activated"
+msgstr "Avertissement : WooCommerce n’est pas activé"
+
+#: views/shortcodes/woocs.php:110
+msgid "Currency switcher"
+msgstr "Sélecteur de devise"
+
+#: views/shortcodes/woocs_converter.php:26
+msgid "enter amount"
+msgstr "saisissez le montant"
+
+#: views/shortcodes/woocs_converter.php:65
+msgid "results"
+msgstr "résultats"
+
+#: views/shortcodes/woocs_converter.php:67
+msgid "Convert"
+msgstr "Convertir"
+
+#. translators: %s is a currency code or value.
+#: views/shortcodes/woocs_rates.php:49
+#, php-format
+msgid "1 %s is"
+msgstr "1 %s vaut"
+
+#: views/shortcodes/woocs_rates.php:67 views/shortcodes/woocs_rates.php:75
+msgid "Rate"
+msgstr "Taux"
+
+#: views/widgets/converter_form.php:12 views/widgets/rates_form.php:12
+msgid "Currencies excluding from view"
+msgstr "Devises exclues de l’affichage"
+
+#: views/widgets/converter_form.php:14 views/widgets/rates_form.php:14
+msgid "Examples: EUR,GBP,UAH"
+msgstr "Exemples : EUR,GBP,UAH"
+
+#: views/widgets/converter_form.php:19 views/widgets/rates_form.php:19
+msgid "Precision"
+msgstr "Précision"
+
+#: views/widgets/converter_form.php:21 views/widgets/rates_form.php:21
+msgid "Count of digits after point"
+msgstr "Nombre de chiffres après la virgule"
+
+#: views/widgets/selector_form.php:14
+msgid "Examples: 300px,100%,auto"
+msgstr "Exemples : 300px,100%,auto"
+
+#: views/widgets/selector_form.php:30
+msgid "Show flags"
+msgstr "Afficher les drapeaux"
+
+#: views/widgets/selector_form.php:39
+msgid "right"
+msgstr "droite"
+
+#: views/widgets/selector_form.php:40
+msgid "left"
+msgstr "gauche"
+
+#: views/widgets/selector_form.php:48
+msgid "For ddslick script only!"
+msgstr "Uniquement pour le script ddslick !"
+
+#: views/widgets/selector_form.php:54
+msgid "Drop-down options text type"
+msgstr "Type de texte des options de la liste déroulante"
+
+#: views/widgets/selector_form.php:57
+msgid "code"
+msgstr "Code"
+
+#: views/widgets/selector_form.php:66
+msgid "Which text display in the drop-down options - currency code OR description text. Looks good for all dropdowns except ddslick."
+msgstr "Texte à afficher dans les options de la liste déroulante : code de devise OU description. Convient à toutes les listes déroulantes sauf ddslick."
+
+#: views/woocs_order_metabox.php:23
+msgid "Order currency"
+msgstr "Devise de la commande"
+
+#: views/woocs_order_metabox.php:31
+msgid "Currency in which the customer paid."
+msgstr "Devise dans laquelle le client a payé."
+
+#. translators: %s is a currency code.
+#: views/woocs_order_metabox.php:34
+#, php-format
+msgid "THIS order currency is changed manually %s!"
+msgstr "La devise de CETTE commande a été modifiée manuellement le %s !"
+
+#: views/woocs_order_metabox.php:37
+msgid "Base currency"
+msgstr "Devise de base"
+
+#: views/woocs_order_metabox.php:38
+msgid "Order currency rate"
+msgstr "Taux de la devise de la commande"
+
+#: views/woocs_order_metabox.php:38
+msgid "Currency rate when the customer paid"
+msgstr "Taux de la devise au moment du paiement"
+
+#: views/woocs_order_metabox.php:39
+msgid "Total amount"
+msgstr "Montant total"
+
+#: views/woocs_order_metabox.php:51
+msgid "Change order currency"
+msgstr "Modifier la devise de la commande"
+
+#: views/woocs_order_metabox.php:51
+msgid "Change the order currency to any other"
+msgstr "Remplacer la devise de la commande par une autre"
+
+#. translators: %1$s is current base currency, %2$s is order base currency.
+#: views/woocs_order_metabox.php:55
+#, php-format
+msgid "Not possible to recalculate the order - because current base currency is %1$s, and order base currency is %2$s!"
+msgstr "Impossible de recalculer la commande : la devise de base actuelle est %1$s et la devise de base de la commande est %2$s !"
+
+#: views/woocs_order_metabox.php:59
+msgid "cancel"
+msgstr "Annuler"
+
+#: views/woocs_order_metabox.php:60
+msgid "Recalculate order"
+msgstr "Recalculer la commande"
+
+#: views/woocs_order_metabox.php:60
+msgid "Recalculate current order with the selected currency."
+msgstr "Recalculer la commande actuelle dans la devise sélectionnée."
+
+#: views/woocs_order_metabox.php:63
+msgid "Rate update field. Be careful with this setting"
+msgstr "Champ de mise à jour du taux. Modifiez ce réglage avec prudence"
+
+#: views/woocs_order_metabox.php:64
+msgid "Open/Close"
+msgstr "Ouvrir / Fermer"
+
+#: views/woocs_order_metabox.php:74
+msgid "Update rate"
+msgstr "Mettre à jour le taux"

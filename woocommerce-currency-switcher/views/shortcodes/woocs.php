@@ -153,19 +153,33 @@ if ( ! isset( $shortcode_params['sd'] ) ) {
 	if ( isset( $_GET['action'] ) and $_GET['action'] === 'elementor' ) {
 		echo esc_html( "[woocs sd={$sd_id}]" ); // fix for elementor to avoid showing loader
 	} else {
+		// front.js draws only the switchers printed here, with the data the server prints in a script (see below);
+		// the key is the design id and the number of this design on the page (the data, not the key, is what is trusted)
+		$GLOBALS['woocs_sd_printed'][ $sd_id ] = isset( $GLOBALS['woocs_sd_printed'][ $sd_id ] ) ? $GLOBALS['woocs_sd_printed'][ $sd_id ] + 1 : 1;
+		$sd_key = $sd_id . '-' . $GLOBALS['woocs_sd_printed'][ $sd_id ];
 		?>
 			<div data-woocs-sd='
 		<?php
 		// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- wc_esc_json() is a WooCommerce escaping function
 		echo wc_esc_json( json_encode( $sd_settings ) )
 		?>
-			' data-woocs-ver='<?php echo esc_attr( WOOCS_VERSION ); ?>' style="width: <?php echo esc_attr( ( isset( $sd_settings['width'] ) ? esc_attr( $sd_settings['width'] ) . 'px' : 'auto' ) ); ?>; max-width: 100%;" data-woocs-sd-currencies='
+			' data-woocs-sd-key='<?php echo esc_attr( $sd_key ); ?>' data-woocs-ver='<?php echo esc_attr( WOOCS_VERSION ); ?>' style="width: <?php echo esc_attr( ( isset( $sd_settings['width'] ) ? esc_attr( $sd_settings['width'] ) . 'px' : 'auto' ) ); ?>; max-width: 100%;" data-woocs-sd-currencies='
 			<?php
 			// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- wc_esc_json() is a WooCommerce escaping function
 			echo wc_esc_json( json_encode( $currencies ) )
 			?>
 			'><div class="woocs-lds-ellipsis"><div></div><div></div><div></div><div></div></div></div>
 			<?php
+		$sd_data  = wp_json_encode( array( 'settings' => $sd_settings, 'currencies' => $currencies ), JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT );
+		$sd_entry = 'window.woocs_sd_instances = window.woocs_sd_instances && 1 === window.woocs_sd_instances.woocs_sd ? window.woocs_sd_instances : { woocs_sd: 1 }; window.woocs_sd_instances[' . wp_json_encode( $sd_key ) . '] = ' . $sd_data . ';';
+		// the entry goes with front.js, where filters applied to the shortcode output (wp_kses_post and the like) do not reach it;
+		// next to the switcher only when front.js is already printed
+		if ( wp_script_is( 'woocs-sd-front', 'done' ) ) {
+			// phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- JSON with tags, ampersands and quotes escaped
+			echo wp_get_inline_script_tag( $sd_entry );
+		} else {
+			wp_add_inline_script( 'woocs-sd-front', $sd_entry, 'before' );
+		}
 	}
 }
 

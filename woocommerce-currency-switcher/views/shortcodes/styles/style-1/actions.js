@@ -4,11 +4,11 @@
 jQuery(function ($) {
     /*Dropdown Menu*/
     $('.woocs-style-1-dropdown').on('click', function () {
-        $(this).attr('tabindex', 1).focus();
+        $(this).attr('tabindex', 1).trigger('focus');
         $(this).toggleClass('woocs-style-1-active');
         $(this).find('.woocs-style-1-dropdown-menu').slideToggle(300);
     });
-    $('.woocs-style-1-dropdown').focusout(function () {
+    $('.woocs-style-1-dropdown').on('focusout', function () {
         $(this).removeClass('woocs-style-1-active');
         $(this).find('.woocs-style-1-dropdown-menu').slideUp(300);
     });

@@ -1,0 +1,2116 @@
+# Hungarian translation of FOX - Currency Switcher Professional for WooCommerce.
+# This file is distributed under the same license as the plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: FOX - Currency Switcher Professional for WooCommerce 2.5.8\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woocommerce-currency-switcher\n"
+"POT-Creation-Date: 2026-11-30T12:03:05+00:00\n"
+"PO-Revision-Date: 2026-11-30 12:41+0000\n"
+"Last-Translator: FOX team\n"
+"Language-Team: Hungarian\n"
+"Language: hu_HU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: FOX i18n build\n"
+"X-Domain: woocommerce-currency-switcher\n"
+
+#. Plugin Name of the plugin
+#: index.php
+msgid "FOX - Currency Switcher Professional for WooCommerce"
+msgstr "FOX - Currency Switcher Professional for WooCommerce"
+
+#. Plugin URI of the plugin
+#: index.php
+msgid "https://currency-switcher.com/"
+msgstr "https://currency-switcher.com/"
+
+#. Description of the plugin
+#: index.php
+msgid "Currency Switcher for WooCommerce that allows to the visitors and customers on your woocommerce store site switch currencies and optionally apply selected currency on checkout"
+msgstr "Pénznemváltó WooCommerce-hez, amellyel a webáruház látogatói és vásárlói pénznemet válthatnak, és a kiválasztott pénznem igény szerint a pénztárban is érvényesíthető"
+
+#. Author of the plugin
+#: index.php
+msgid "realmag777"
+msgstr "realmag777"
+
+#. Author URI of the plugin
+#: index.php
+msgid "https://pluginus.net/"
+msgstr "https://pluginus.net/"
+
+#. translators: %1$s refers to the price. This string is meant to prefix another string below, e.g."$5 now, and $5 on March 15th each year"
+#: classes/compatibility/woocommerce_subscriptions.php:228
+#, php-format
+msgid "%1$s now, and "
+msgstr "%1$s most, és "
+
+#. translators: 1$: recurring amount string, 2$: day of the week (e.g."$10 every Wednesday").
+#: classes/compatibility/woocommerce_subscriptions.php:239
+#, php-format
+msgid "%1$s every %2$s"
+msgstr "%1$s minden héten (%2$s)"
+
+#. translators: 1$: recurring amount string, 2$: period, 3$: day of the week (e.g."$10 every 2nd week on Wednesday").
+#: classes/compatibility/woocommerce_subscriptions.php:244
+#, php-format
+msgid "%1$s every %2$s on %3$s"
+msgstr "%1$s / %2$s (%3$s)"
+
+#. translators: placeholder is recurring amount.
+#: classes/compatibility/woocommerce_subscriptions.php:257
+#, php-format
+msgid "%s on the last day of each month"
+msgstr "%s minden hónap utolsó napján"
+
+#. translators: 1$: recurring amount, 2$: day of the month (e.g."23rd") (e.g."$5 every 23rd of each month").
+#: classes/compatibility/woocommerce_subscriptions.php:262
+#, php-format
+msgid "%1$s on the %2$s of each month"
+msgstr "%1$s minden hónap %2$s napján"
+
+#. translators: 1$: recurring amount, 2$: interval (e.g."3rd") (e.g."$10 on the last day of every 3rd month").
+#: classes/compatibility/woocommerce_subscriptions.php:272
+#, php-format
+msgid "%1$s on the last day of every %2$s month"
+msgstr "%1$s minden %2$s hónap utolsó napján"
+
+#. translators: 1$: <price> on the, 2$: <date> day of every, 3$: <interval> month (e.g."$10 on the 23rd day of every 2nd month").
+#: classes/compatibility/woocommerce_subscriptions.php:281
+#, php-format
+msgid "%1$s on the %2$s day of every %3$s month"
+msgstr "%1$s minden %3$s hónap %2$s napján"
+
+#. translators: 1$: <price> on, 2$: <date>, 3$: <month> each year (e.g."$15 on March 15th each year").
+#: classes/compatibility/woocommerce_subscriptions.php:295
+#, php-format
+msgid "%1$s on %2$s %3$s each year"
+msgstr "%1$s minden évben %2$s %3$s napján"
+
+#. translators: 1$: recurring amount, 2$: month (e.g."March"), 3$: day of the month (e.g."23rd").
+#: classes/compatibility/woocommerce_subscriptions.php:305
+#, php-format
+msgid "%1$s on %2$s %3$s every %4$s year"
+msgstr "%1$s minden %4$s évben %2$s %3$s napján"
+
+#. translators: 1$: recurring amount, 2$: subscription period (e.g."month" or"3 months") (e.g."$15 / month" or"$15 every 2nd month").
+#: classes/compatibility/woocommerce_subscriptions.php:320
+#, php-format
+msgid "%1$s / %2$s"
+msgid_plural "%1$s every %2$s"
+msgstr[0] "%1$s / %2$s"
+msgstr[1] "%1$s / %2$s"
+
+#. translators: billing period (e.g."every week").
+#: classes/compatibility/woocommerce_subscriptions.php:332
+#, php-format
+msgid "every %s"
+msgstr "ismétlődés: %s"
+
+#. translators: 1$: subscription string (e.g."$10 up front then $5 on March 23rd every 3rd year"), 2$: length (e.g."4 years").
+#: classes/compatibility/woocommerce_subscriptions.php:344
+#, php-format
+msgid "%1$s for %2$s"
+msgstr "%1$s, %2$s időtartamra"
+
+#. translators: 1$: subscription string (e.g."$15 on March 15th every 3 years for 6 years"), 2$: trial length (e.g.:"with 4 months free trial").
+#: classes/compatibility/woocommerce_subscriptions.php:351
+#, php-format
+msgid "%1$s with %2$s free trial"
+msgstr "%1$s, %2$s ingyenes próbaidőszakkal"
+
+#. translators: 1$: subscription string (e.g."$15 on March 15th every 3 years for 6 years with 2 months free trial"), 2$: signup fee price (e.g."and a $30 sign-up fee").
+#: classes/compatibility/woocommerce_subscriptions.php:358
+#, php-format
+msgid "%1$s and a %2$s sign-up fee"
+msgstr "%1$s és %2$s feliratkozási díj"
+
+#. translators: %s is a currency or value.
+#: classes/fixed/fixed_shipping.php:30
+#, php-format
+msgid "Fixed cost %s"
+msgstr "Fix költség %s"
+
+#: classes/fixed/fixed_shipping.php:32 classes/fixed/fixed_shipping_free.php:31 views/fixed/product_coupon_data.php:13 views/fixed/product_coupon_restriction_data.php:13 views/fixed/product_coupon_restriction_data.php:17 views/fixed/product_price_data.php:14 views/fixed/product_price_data.php:20 views/fixed/product_price_data.php:44 views/fixed/product_price_data.php:50 views/fixed/product_user_role_data.php:30 views/fixed/product_user_role_data.php:36
+msgid "auto"
+msgstr "automatikus"
+
+#. translators: %s is a currency or value.
+#: classes/fixed/fixed_shipping_free.php:29
+#, php-format
+msgid "Minimum order amount in %s"
+msgstr "Legkisebb rendelési összeg (%s)"
+
+#: classes/Rates/Aggregators/Bank_polskiRateProvider.php:15
+msgid "Bank Polski"
+msgstr "Bank Polski"
+
+#. translators: %s is an error message or value.
+#. translators: %s is a currency code or value.
+#: classes/Rates/Aggregators/Bank_polskiRateProvider.php:39 classes/Rates/Aggregators/Bank_polskiRateProvider.php:51 classes/Rates/Aggregators/BnmRateProvider.php:56 classes/Rates/Aggregators/CryptocompareRateProvider.php:36 classes/Rates/Aggregators/CurrencylayerRateProvider.php:44 classes/Rates/Aggregators/EcbRateProvider.php:34 classes/Rates/Aggregators/EcbRateProvider.php:50 classes/Rates/Aggregators/EcbRateProvider.php:64 classes/Rates/Aggregators/FixerRateProvider.php:46 classes/Rates/Aggregators/MnbRateProvider.php:51 classes/Rates/Aggregators/NatbankRateProvider.php:38 classes/Rates/Aggregators/NatbankRateProvider.php:62 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:46 classes/Rates/Aggregators/PrivatbankRateProvider.php:64 classes/Rates/Aggregators/PrivatbankRateProvider.php:78 classes/Rates/Aggregators/PrivatbankRateProvider.php:83 classes/Rates/Aggregators/PulseverityRateProvider.php:119 classes/Rates/Aggregators/RfRateProvider.php:59 classes/Rates/Aggregators/RfRateProvider.php:73 classes/Rates/Aggregators/RonRateProvider.php:40 classes/Rates/Aggregators/RonRateProvider.php:55 classes/Rates/Aggregators/RonRateProvider.php:71
+#, php-format
+msgid "no data for %s"
+msgstr "nincs adat ehhez: %s"
+
+#: classes/Rates/Aggregators/Bank_polskiRateProvider.php:54 classes/Rates/Aggregators/BnmRateProvider.php:27 classes/Rates/Aggregators/BnmRateProvider.php:60 classes/Rates/Aggregators/CryptocompareRateProvider.php:39 classes/Rates/Aggregators/CurrencyapiRateProvider.php:46 classes/Rates/Aggregators/CurrencylayerRateProvider.php:48 classes/Rates/Aggregators/EcbRateProvider.php:23 classes/Rates/Aggregators/EcbRateProvider.php:67 classes/Rates/Aggregators/FixerRateProvider.php:50 classes/Rates/Aggregators/MnbRateProvider.php:54 classes/Rates/Aggregators/NatbankRateProvider.php:65 classes/Rates/Aggregators/NatbankRateProvider.php:68 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:50 classes/Rates/Aggregators/PrivatbankRateProvider.php:86 classes/Rates/Aggregators/RateProvider.php:52 classes/Rates/Aggregators/RfRateProvider.php:24 classes/Rates/Aggregators/RfRateProvider.php:76 classes/Rates/Aggregators/RonRateProvider.php:24 classes/Rates/Aggregators/RonRateProvider.php:74 classes/Rates/Aggregators/YahooRateProvider.php:62
+msgid "It looks like the aggregator server sent an incorrect response."
+msgstr "Úgy tűnik, az árfolyamforrás szervere hibás választ küldött."
+
+#: classes/Rates/Aggregators/BnmRateProvider.php:15
+msgid "Bnm"
+msgstr "Bnm"
+
+#: classes/Rates/Aggregators/CryptocompareRateProvider.php:15
+msgid "Crypto Compare"
+msgstr "Crypto Compare"
+
+#. translators: %s is an error message or value.
+#. translators: %s is a currency code or value.
+#: classes/Rates/Aggregators/CryptocompareRateProvider.php:29 classes/Rates/Aggregators/CurrencylayerRateProvider.php:41 classes/Rates/Aggregators/FixerRateProvider.php:38 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:39 classes/Rates/Aggregators/PulseverityRateProvider.php:102
+#, php-format
+msgid "Aggregator Error:%s"
+msgstr "Árfolyamforrás-hiba:%s"
+
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:15 classes/Rates/Aggregators/FixerRateProvider.php:16
+msgid "Currency API"
+msgstr "Currency API"
+
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:21 classes/Rates/Aggregators/CurrencylayerRateProvider.php:21 classes/Rates/Aggregators/FixerRateProvider.php:22 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:21 classes/Rates/Aggregators/PulseverityRateProvider.php:35
+msgid "This aggregator requires a license code"
+msgstr "Ehhez az árfolyamforráshoz licenckód szükséges"
+
+#. translators: %s is an error message or value.
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:40
+#, php-format
+msgid "Aggregator Error: %s"
+msgstr "Árfolyamforrás-hiba: %s"
+
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:42
+msgid "Invalid API key or no data for these currencies:"
+msgstr "Érvénytelen API-kulcs, vagy nincs adat ezekhez a pénznemekhez:"
+
+#: classes/Rates/Aggregators/CurrencylayerRateProvider.php:15
+msgid "Currency layer"
+msgstr "Currency layer"
+
+#: classes/Rates/Aggregators/EcbRateProvider.php:10
+msgid "ECB"
+msgstr "ECB"
+
+#: classes/Rates/Aggregators/MnbRateProvider.php:14
+msgid "MNB"
+msgstr "MNB"
+
+#: classes/Rates/Aggregators/NatbankRateProvider.php:16
+msgid "National Bank"
+msgstr "National Bank"
+
+#: classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:15
+msgid "Open Exchange Rates"
+msgstr "Open Exchange Rates"
+
+#: classes/Rates/Aggregators/PrivatbankRateProvider.php:16
+msgid "Private Bank"
+msgstr "Private Bank"
+
+#: classes/Rates/Aggregators/PulseverityRateProvider.php:22
+msgid "Pulse Verity"
+msgstr "Pulse Verity"
+
+#: classes/Rates/Aggregators/PulseverityRateProvider.php:30
+msgid "Pulse Verity works only with USD as the base currency"
+msgstr "A Pulse Verity csak USD alappénznemmel működik"
+
+#. translators: %s is a currency code.
+#: classes/Rates/Aggregators/PulseverityRateProvider.php:48
+#, php-format
+msgid "Pulse Verity provides crypto currencies only, %s is not a crypto currency"
+msgstr "A Pulse Verity csak kriptovaluták árfolyamát adja meg, a(z) %s nem kriptovaluta"
+
+#: classes/Rates/Aggregators/RfRateProvider.php:15
+msgid "RF"
+msgstr "RF"
+
+#: classes/Rates/Aggregators/RonRateProvider.php:15
+msgid "Ron"
+msgstr "Ron"
+
+#: classes/Rates/Aggregators/YahooRateProvider.php:16
+msgid "Yahoo"
+msgstr "Yahoo"
+
+#: classes/Rates/Aggregators/YahooRateProvider.php:31 classes/Rates/Aggregators/YahooRateProvider.php:45 classes/Rates/Aggregators/YahooRateProvider.php:59
+msgid "There is no data for these currencies:"
+msgstr "Nincs adat ezekhez a pénznemekhez:"
+
+#: classes/smart-designer.php:75
+msgid "Loading ..."
+msgstr "Betöltés ..."
+
+#: classes/smart-designer.php:76
+msgid "Loaded!"
+msgstr "Betöltve!"
+
+#: classes/smart-designer.php:77
+msgid "Something wrong!"
+msgstr "Valami hiba történt!"
+
+#: classes/smart-designer.php:78
+msgid "saving ..."
+msgstr "mentés ..."
+
+#: classes/smart-designer.php:79
+msgid "Saved!"
+msgstr "Mentve!"
+
+#: classes/smart-designer.php:80 classes/woocs.php:1353
+msgid "Are you sure?"
+msgstr "Biztosan?"
+
+#: classes/smart-designer.php:81
+msgid "Created!"
+msgstr "Létrehozva!"
+
+#: classes/smart-designer.php:82
+msgid "Creating ..."
+msgstr "Létrehozás ..."
+
+#: classes/smart-designer.php:83
+msgid "Select currency"
+msgstr "Pénznem kiválasztása"
+
+#: classes/smart-designer.php:84 views/widgets/selector_form.php:12
+msgid "Width"
+msgstr "Szélesség"
+
+#: classes/smart-designer.php:85
+msgid "Width 100%"
+msgstr "Szélesség 100%"
+
+#: classes/smart-designer.php:86
+msgid "Scale"
+msgstr "Méretarány"
+
+#: classes/smart-designer.php:87
+msgid "Description font size"
+msgstr "Leírás betűmérete"
+
+#: classes/smart-designer.php:88
+msgid "Show title"
+msgstr "Cím megjelenítése"
+
+#: classes/smart-designer.php:89
+msgid "Title value"
+msgstr "Cím szövege"
+
+#: classes/smart-designer.php:90
+msgid "Title font size"
+msgstr "Cím betűmérete"
+
+#: classes/smart-designer.php:91
+msgid "Title color"
+msgstr "Cím színe"
+
+#: classes/smart-designer.php:92
+msgid "Title font"
+msgstr "Cím betűtípusa"
+
+#: classes/smart-designer.php:93
+msgid "Border radius"
+msgstr "Szegély lekerekítése"
+
+#: classes/smart-designer.php:94
+msgid "Border color"
+msgstr "Szegély színe"
+
+#: classes/smart-designer.php:95
+msgid "Show flag"
+msgstr "Zászló megjelenítése"
+
+#: classes/smart-designer.php:96 views/widgets/selector_form.php:36
+msgid "Flag position"
+msgstr "Zászló pozíciója"
+
+#: classes/smart-designer.php:97
+msgid "Flag height"
+msgstr "Zászló magassága"
+
+#: classes/smart-designer.php:98
+msgid "Flag vertical position"
+msgstr "Zászló függőleges pozíciója"
+
+#: classes/smart-designer.php:99
+msgid "Show description"
+msgstr "Leírás megjelenítése"
+
+#: classes/smart-designer.php:100
+msgid "Description color"
+msgstr "Leírás színe"
+
+#: classes/smart-designer.php:101
+msgid "Description font"
+msgstr "Leírás betűtípusa"
+
+#: classes/smart-designer.php:102
+msgid "Background color"
+msgstr "Háttérszín"
+
+#: classes/smart-designer.php:103
+msgid "Pointer color"
+msgstr "Mutató színe"
+
+#: classes/smart-designer.php:104
+msgid "Options divider color"
+msgstr "Opcióelválasztó színe"
+
+#: classes/smart-designer.php:105
+msgid "Options divider size"
+msgstr "Opcióelválasztó mérete"
+
+#: classes/smart-designer.php:106
+msgid "Border width"
+msgstr "Szegély szélessége"
+
+#: classes/smart-designer.php:107
+msgid "Max open height"
+msgstr "Lenyitott lista max. magassága"
+
+#: classes/smart-designer.php:108
+msgid "Title Bold"
+msgstr "Félkövér cím"
+
+#: classes/smart-designer.php:109
+msgid "Deleting ..."
+msgstr "Törlés ..."
+
+#: classes/smart-designer.php:110
+msgid "Deleted!"
+msgstr "Törölve!"
+
+#: classes/smart-designer.php:111 views/plugin_options_2.php:2296
+msgid "delete"
+msgstr "törlés"
+
+#: classes/smart-designer.php:112 views/plugin_options_2.php:2292
+msgid "edit"
+msgstr "szerkesztés"
+
+#: classes/smart-designer.php:113
+msgid "Use special keywords and their combination: __CODE__, __SIGN__, __DESCR__. Also you can use usual static text. Example: __CODE__ - __SIGN__"
+msgstr "Használhatók a speciális kulcsszavak és kombinációik: __CODE__, __SIGN__, __DESCR__. Hagyományos statikus szöveg is használható. Példa: __CODE__ - __SIGN__"
+
+#: classes/smart-designer.php:114
+msgid "Currencies do not exist or are not visible. Please make them visible under Currencies → Visible and then click the Save button."
+msgstr "Nincsenek pénznemek, vagy nem láthatók. Tegyük őket láthatóvá a Pénznemek → Látható oszlopban, majd kattintsunk a mentés gombra."
+
+#: classes/statistic.php:302
+msgid "Currencies popularity"
+msgstr "Pénznemek népszerűsége"
+
+#: classes/statistic.php:305
+msgid "Countries popularity"
+msgstr "Országok népszerűsége"
+
+#: classes/widgets/widget-currency-converter.php:11 classes/widgets/widget-currency-converter.php:38
+msgid "WooCommerce Currency Converter"
+msgstr "WooCommerce pénznemátváltó"
+
+#: classes/widgets/widget-currency-converter.php:14
+msgid "WooCommerce Currency Converter by realmag777"
+msgstr "WooCommerce pénznemátváltó, készítette: realmag777"
+
+#: classes/widgets/widget-currency-rates.php:11 classes/widgets/widget-currency-rates.php:38
+msgid "WooCommerce Currency Rates"
+msgstr "WooCommerce árfolyamok"
+
+#: classes/widgets/widget-currency-rates.php:14
+msgid "WooCommerce Currency Rates by realmag777"
+msgstr "WooCommerce árfolyamok, készítette: realmag777"
+
+#: classes/widgets/widget-woocs-selector.php:9 classes/widgets/widget-woocs-selector.php:39
+msgid "FOX Currency Switcher"
+msgstr "FOX pénznemváltó"
+
+#: classes/widgets/widget-woocs-selector.php:12
+msgid "Currency Switcher for WooCommerce by realmag777"
+msgstr "Pénznemváltó WooCommerce-hez, készítette: realmag777"
+
+#: classes/woocs.php:196
+msgid "EU countries"
+msgstr "EU-országok"
+
+#: classes/woocs.php:918
+msgid "FOX Currency Options"
+msgstr "FOX pénznem-beállítások"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:945
+#, php-format
+msgid "The following options affect how prices are displayed on the frontend. FOX - Currency Switcher Professional is activated. Set default currency %s please."
+msgstr "Az alábbi beállítások határozzák meg, hogyan jelennek meg az árak a látogatói oldalon. A FOX - Currency Switcher Professional aktív. Az alappénznemet %s kell beállítani."
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:945
+msgid "here"
+msgstr "itt"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:1094
+#, php-format
+msgid "Base currency of the site is: %s"
+msgstr "A webhely alappénzneme: %s"
+
+#: classes/woocs.php:1193
+msgid "Settings"
+msgstr "Beállítások"
+
+#: classes/woocs.php:1194
+msgid "Documentation"
+msgstr "Dokumentáció"
+
+#: classes/woocs.php:1199
+msgid "Go Pro!"
+msgstr "Váltás Pro verzióra!"
+
+#: classes/woocs.php:1268 classes/woocs.php:1270
+msgid "FOX Order Info"
+msgstr "FOX megrendelésadatok"
+
+#: classes/woocs.php:1517
+msgid "loading"
+msgstr "betöltés"
+
+#: classes/woocs.php:1556 classes/woocs.php:1787 views/plugin_options_2.php:366 views/plugin_options_2.php:1988 views/plugin_options_2.php:2469 views/shortcodes/woocs_rates.php:66 views/shortcodes/woocs_rates.php:74
+msgid "Currency"
+msgstr "Pénznem"
+
+#: classes/woocs.php:1565
+msgid "You do not have permission."
+msgstr "Nincs megfelelő jogosultság."
+
+#: classes/woocs.php:1781
+msgid "Native WooCommerce price filter does not see data generated by this feature."
+msgstr "A WooCommerce beépített árszűrője nem veszi figyelembe az ezzel a funkcióval létrehozott adatokat."
+
+#: classes/woocs.php:1782
+msgid "Loading"
+msgstr "Betöltés"
+
+#: classes/woocs.php:1783
+msgid "Save changes please!"
+msgstr "Mentsük el a módosításokat!"
+
+#: classes/woocs.php:1784
+msgid "Set title!"
+msgstr "Adjunk meg címet!"
+
+#: classes/woocs.php:1785
+msgid "Select flag for"
+msgstr "Zászló kiválasztása ehhez:"
+
+#: classes/woocs.php:1786
+msgid "Enter by hands or use this helper"
+msgstr "Adjuk meg kézzel, vagy használjuk ezt a segédet"
+
+#: classes/woocs.php:1788 views/plugin_options_2.php:308
+msgid "Currency Wizard"
+msgstr "Pénznem-varázsló"
+
+#: classes/woocs.php:1789
+msgid "Installing"
+msgstr "Telepítés"
+
+#: classes/woocs.php:2678
+msgid "Current currency is:"
+msgstr "Aktuális pénznem:"
+
+#: classes/woocs.php:2738
+msgid "Wrong currency code"
+msgstr "Hibás pénznemkód"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:2762
+#, php-format
+msgid "Your country is: %s. (defined by woocommerce GeoIP functionality)"
+msgstr "Észlelt ország: %s. (a WooCommerce GeoIP funkciója alapján)"
+
+#: classes/woocs.php:2764
+msgid "Your country is not defined! Troubles with GeoIp service."
+msgstr "Az ország nem állapítható meg! Hiba a GeoIp szolgáltatással."
+
+#: classes/woocs.php:3277
+msgid "Total in basic currency: "
+msgstr "Összesen alappénznemben: "
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:3820
+#, php-format
+msgid "The maximum spend for this coupon is %s."
+msgstr "Ennél a kuponnál a maximális költés %s."
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:3826
+#, php-format
+msgid "The minimum spend for this coupon is %s."
+msgstr "Ennek a kuponnak a minimum vásárlási értéke %s."
+
+#: classes/woocs.php:4495
+msgid "Not possible to change the order currency - the exchange rate of this order was not saved, so its amounts can not be recalculated. If you know the rate, set it in the rate update field below."
+msgstr "A megrendelés pénzneme nem módosítható – a megrendelés árfolyama nem lett elmentve, ezért az összegei nem számolhatók újra. Ha ismert az árfolyam, adjuk meg lent, az árfolyam-frissítési mezőben."
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:5362
+#, php-format
+msgid "(Approx. %s)"
+msgstr "(kb. %s)"
+
+#: classes/woocs.php:5754
+msgid "change the rate and this description to the right values"
+msgstr "módosítsuk az árfolyamot és ezt a leírást a megfelelő értékekre"
+
+#: classes/woocs.php:5995
+msgid "Recalculate all orders"
+msgstr "Összes megrendelés újraszámítása"
+
+#: classes/woocs.php:5995
+msgid "Recalculate all orders with basic currency. Recommended test this option on the clone of your site! Read the documentation of the plugin about it!"
+msgstr "Az összes megrendelés újraszámítása alappénznemben. Ezt az opciót ajánlott először a webhely egy másolatán kipróbálni! Olvassuk el a bővítmény erről szóló dokumentációját!"
+
+#: classes/woocs.php:6123 classes/woocs.php:6205
+msgid "Security problem"
+msgstr "Biztonsági probléma"
+
+#: classes/woocs.php:6131
+msgid "No such profile"
+msgstr "Nincs ilyen profil"
+
+#: classes/woocs.php:6134
+msgid "Profile is deleted"
+msgstr "A profil törölve"
+
+#: classes/woocs.php:6216
+msgid "New profile"
+msgstr "Új profil"
+
+#: classes/woocs.php:6228
+msgid "is updated!"
+msgstr "frissítve!"
+
+#: classes/woocs.php:6232
+msgid "is added!"
+msgstr "hozzáadva!"
+
+#: classes/woocs.php:6302
+msgid "Later"
+msgstr "Később"
+
+#: classes/woocs.php:6305
+msgid "Hi! Are you enjoying using "
+msgstr "Üdvözlet! Hogy tetszik a "
+
+#: classes/woocs.php:6307
+msgid "FOX - Currency Switcher Professional for WooCommerce?"
+msgstr "FOX - Currency Switcher Professional for WooCommerce?"
+
+#: classes/woocs.php:6310
+msgid "Yes, I love it"
+msgstr "Igen, nagyon tetszik"
+
+#: classes/woocs.php:6310
+msgid "Not really..."
+msgstr "Nem igazán..."
+
+#: classes/woocs.php:6315
+msgid "That's awesome! Could you please do us a BIG favor and give it a 5-star rating on "
+msgstr "Nagyszerű! Nagy segítség lenne nekünk egy 5 csillagos értékelés itt: "
+
+#: classes/woocs.php:6317
+msgid " to help us spread the word and boost our motivation?"
+msgstr " – ez segít, hogy többen megismerjék a bővítményt, és növeli a motivációnkat."
+
+#: classes/woocs.php:6322
+msgid "Okay, you deserve it"
+msgstr "Rendben, megérdemlitek"
+
+#: classes/woocs.php:6323
+msgid "Nope, maybe later"
+msgstr "Nem, talán később"
+
+#: classes/woocs.php:6324
+msgid "I already did"
+msgstr "Már megtettem"
+
+#: classes/woocs.php:6329
+msgid "We are sorry to hear you aren't enjoying FOX. We would love a chance to improve it. Could you take a minute and let us know what we can do better?"
+msgstr "Sajnáljuk, hogy a FOX nem vált be. Szívesen javítanánk rajta. Egy perc alatt megírható, mit csinálhatnánk jobban."
+
+#: classes/woocs.php:6331
+msgid "Give Feedback"
+msgstr "Visszajelzés küldése"
+
+#: classes/woocs.php:6332
+msgid "No thanks"
+msgstr "Köszönöm, nem"
+
+#. translators: %1$s is the formatted order total, %2$s is the number of items.
+#: classes/woocs.php:6515
+#, php-format
+msgid "%1$s for %2$s item"
+msgid_plural "%1$s for %2$s items"
+msgstr[0] "%1$s, %2$s tétel"
+msgstr[1] "%1$s, %2$s tétel"
+
+#: classes/woocs.php:6563
+msgid "Oh no! It looks like you are using two different currency switching plugins and this may lead to incorrect conversion and payment problems"
+msgstr "Jaj, ne! Úgy tűnik, két különböző pénznemváltó bővítmény van használatban, ami hibás átváltáshoz és fizetési problémákhoz vezethet"
+
+#: classes/woocs.php:6567
+msgid "Incompatible plugin:"
+msgstr "Nem kompatibilis bővítmény:"
+
+#: classes/woocs.php:6574
+msgid "We strongly recommend disabling one of these plugins for stable operation of your site."
+msgstr "A webhely stabil működéséhez erősen ajánlott az egyik bővítményt kikapcsolni."
+
+#: classes/woocs.php:6593 classes/woocs.php:6645
+msgid "Product not found"
+msgstr "A termék nem található"
+
+#: views/fixed/product_coupon_data.php:12
+msgid "Coupon amount"
+msgstr "Kupon értéke"
+
+#: views/fixed/product_coupon_data.php:18 views/fixed/product_coupon_restriction_data.php:22 views/fixed/product_price_data.php:25 views/fixed/product_price_data.php:55 views/fixed/product_user_role_data.php:41 views/plugin_options_2.php:2656 views/plugin_options_2.php:2657
+msgid "Remove"
+msgstr "Eltávolítás"
+
+#: views/fixed/product_coupon_data.php:32
+msgid "The coupon fixed amount rules"
+msgstr "A kupon fix összegének szabályai"
+
+#: views/fixed/product_coupon_data.php:43
+msgid "FOX - the coupon fixed amount"
+msgstr "FOX - a kupon fix összege"
+
+#: views/fixed/product_coupon_data.php:43
+msgid "Here you can set FIXED amount for the coupon for any currency you want. In the case of empty amount field recounting by rate will work!"
+msgstr "Itt FIX kuponösszeg adható meg bármely pénznemhez. Ha az összeg mezője üres, az árfolyam szerinti átszámítás működik!"
+
+#: views/fixed/product_coupon_data.php:54 views/fixed/product_coupon_restriction_data.php:59 views/fixed/product_price_data.php:140
+msgid "Add"
+msgstr "Hozzáadás"
+
+#: views/fixed/product_coupon_data.php:55 views/fixed/product_coupon_restriction_data.php:60 views/fixed/product_price_data.php:141
+msgid "Add all"
+msgstr "Összes hozzáadása"
+
+#: views/fixed/product_coupon_restriction_data.php:12
+msgid "Minimum spend"
+msgstr "Minimum költséghatár"
+
+#: views/fixed/product_coupon_restriction_data.php:16
+msgid "Maximum spend"
+msgstr "Maximum költés"
+
+#: views/fixed/product_coupon_restriction_data.php:36
+msgid "The coupon fixed Minimum and Maximum spend rules"
+msgstr "A kupon fix Minimum költséghatár és Maximum költés szabályai"
+
+#: views/fixed/product_coupon_restriction_data.php:48
+msgid "FOX - fixed Minimum and Maximum spend"
+msgstr "FOX - fix Minimum költséghatár és Maximum költés"
+
+#: views/fixed/product_coupon_restriction_data.php:48
+msgid "Here you can set FIXED amount for the coupon for any the currency you want. In the case of empty amount field - will work recounting by rate!"
+msgstr "Itt FIX összeg adható meg a kuponhoz bármely pénznemben. Ha az összeg mezője üres, az árfolyam szerinti átszámítás működik!"
+
+#: views/fixed/product_price_data.php:13 views/fixed/product_price_data.php:43 views/fixed/product_user_role_data.php:29
+msgid "Regular price"
+msgstr "Normál ár"
+
+#: views/fixed/product_price_data.php:19 views/fixed/product_price_data.php:49 views/fixed/product_user_role_data.php:35
+msgid "Sale price"
+msgstr "Akciós ár"
+
+#: views/fixed/product_price_data.php:70
+msgid "select some countries"
+msgstr "országok kiválasztása"
+
+#: views/fixed/product_price_data.php:78 views/plugin_options_2.php:1854
+msgid "GeoIP profiles"
+msgstr "GeoIP-profilok"
+
+#: views/fixed/product_price_data.php:93
+msgid "Load countries from profile"
+msgstr "Országok betöltése profilból"
+
+#: views/fixed/product_price_data.php:111
+msgid "The product fixed prices rules"
+msgstr "A termék fix árainak szabályai"
+
+#: views/fixed/product_price_data.php:115
+msgid "The product custom GeoIP rules"
+msgstr "A termék egyéni GeoIP-szabályai"
+
+#: views/fixed/product_price_data.php:129
+msgid "FOX - the product fixed prices"
+msgstr "FOX - a termék fix árai"
+
+#: views/fixed/product_price_data.php:129
+msgid "Here you can set FIXED price for the product for any the currency you want. In the case of empty amount field - will work recounting by rate!"
+msgstr "Itt FIX ár adható meg a termékhez bármely pénznemben. Ha az összeg mezője üres, az árfolyam szerinti átszámítás működik!"
+
+#: views/fixed/product_price_data.php:165
+msgid "FOX - the product custom GeoIP rules"
+msgstr "FOX - a termék egyéni GeoIP-szabályai"
+
+#: views/fixed/product_price_data.php:165
+msgid "Here you can set prices in the basic currency for different countries, and recount will be done relatively of this values. ATTENTION: fixed price has higher priority!"
+msgstr "Itt különböző országokhoz adhatók meg árak alappénznemben, és az átszámítás ezekből az értékekből történik. FIGYELEM: a fix ár elsőbbséget élvez!"
+
+#: views/fixed/product_price_data.php:167 views/fixed/product_user_role_data.php:72
+msgid "Add group"
+msgstr "Csoport hozzáadása"
+
+#: views/fixed/product_user_role_data.php:14
+msgid "The price based on user role"
+msgstr "Felhasználói szerepkör szerinti ár"
+
+#: views/fixed/product_user_role_data.php:54
+msgid "select user role"
+msgstr "felhasználói szerepkör kiválasztása"
+
+#: views/fixed/product_user_role_data.php:70
+msgid "FOX - the price based on user role"
+msgstr "FOX - felhasználói szerepkör szerinti ár"
+
+#: views/fixed/product_user_role_data.php:70
+msgid "Gives ability to set different prices for each user role. Native WooCommerce price filter is blind for this data!"
+msgstr "Különböző árak adhatók meg az egyes felhasználói szerepkörökhöz. A WooCommerce beépített árszűrője nem veszi figyelembe ezeket az adatokat!"
+
+#. translators: %s is a variable value.
+#: views/plugin_options_2.php:27
+#, php-format
+msgid "FOX - Currency Switcher Professional for WooCommerce %s"
+msgstr "FOX - Currency Switcher Professional for WooCommerce %s"
+
+#. translators: %s is plugin version
+#: views/plugin_options_2.php:41
+#, php-format
+msgid "Maintained for WooCommerce v.%s.x"
+msgstr "A WooCommerce v.%s.x verziójához igazítva"
+
+#. translators: %s is a variable value.
+#: views/plugin_options_2.php:214
+#, php-format
+msgid "Your version of WooCommerce plugin is too obsolete. Update minimum to %s version to avoid malfunctionality!"
+msgstr "A WooCommerce bővítmény verziója túl régi. A hibás működés elkerülése érdekében frissítsük legalább a(z) %s verzióra!"
+
+#: views/plugin_options_2.php:226
+msgid "Currencies"
+msgstr "Pénznemek"
+
+#: views/plugin_options_2.php:232
+msgid "Options"
+msgstr "Opciók"
+
+#: views/plugin_options_2.php:238
+msgid "Advanced"
+msgstr "Haladó"
+
+#: views/plugin_options_2.php:248
+msgid "Payments"
+msgstr "Fizetési módok"
+
+#: views/plugin_options_2.php:259
+msgid "GeoIP"
+msgstr "GeoIP"
+
+#: views/plugin_options_2.php:268 views/plugin_options_2.php:1268 views/plugin_options_2.php:1279 views/plugin_options_2.php:1965
+msgid "Statistic"
+msgstr "Statisztika"
+
+#: views/plugin_options_2.php:276
+msgid "Designer"
+msgstr "Tervező"
+
+#: views/plugin_options_2.php:284 views/plugin_options_2.php:1464
+msgid "Side"
+msgstr "Oldalsó váltó"
+
+#: views/plugin_options_2.php:291
+msgid "Help"
+msgstr "Súgó"
+
+#: views/plugin_options_2.php:304
+msgid "Prepend Currency"
+msgstr "Pénznem hozzáadása az elejére"
+
+#: views/plugin_options_2.php:305
+msgid "Update all rates"
+msgstr "Összes árfolyam frissítése"
+
+#: views/plugin_options_2.php:306
+msgid "Add custom currency symbols"
+msgstr "Egyéni pénznemszimbólumok hozzáadása"
+
+#: views/plugin_options_2.php:314
+msgid "Not styled drop-down"
+msgstr "Stílus nélküli legördülő lista"
+
+#: views/plugin_options_2.php:315
+msgid "Style #1"
+msgstr "Stílus #1"
+
+#: views/plugin_options_2.php:316
+msgid "Style #2"
+msgstr "Stílus #2"
+
+#: views/plugin_options_2.php:317
+msgid "Style #3"
+msgstr "Stílus #3"
+
+#: views/plugin_options_2.php:318
+msgid "Flags (as images)"
+msgstr "Zászlók (képként)"
+
+#: views/plugin_options_2.php:320
+msgid "ddslick drop-down"
+msgstr "ddslick legördülő lista"
+
+#: views/plugin_options_2.php:321
+msgid "Chosen drop-down"
+msgstr "Chosen legördülő lista"
+
+#: views/plugin_options_2.php:322
+msgid "Chosen dark drop-down"
+msgstr "Chosen sötét legördülő lista"
+
+#: views/plugin_options_2.php:323
+msgid "wSelect drop-down"
+msgstr "wSelect legördülő lista"
+
+#: views/plugin_options_2.php:329
+msgid "How to display currency switcher (by default) on the site front. (NEW) Make your attention on skins with numbers - you can use them on the same page with different designs in shortcode [woocs] described in its attribute style and style number (see Codex page in Info Help tab)!"
+msgstr "Hogyan jelenjen meg alapértelmezetten a pénznemváltó a látogatói oldalon. (ÚJ) Figyeljünk a számozott kinézetekre – ezek ugyanazon az oldalon, eltérő megjelenéssel használhatók a [woocs] rövidkódban, a style attribútumban megadott stílusszámmal (lásd a Codex oldalt a Súgó fülön)!"
+
+#: views/plugin_options_2.php:362 views/plugin_options_2.php:2442
+msgid "Basic"
+msgstr "Alap"
+
+#: views/plugin_options_2.php:363
+msgid "Move"
+msgstr "Áthelyezés"
+
+#: views/plugin_options_2.php:365 views/plugin_options_2.php:2323 views/plugin_options_2.php:2456 views/plugin_options_2.php:2465 views/shortcodes/woocs_rates.php:65 views/shortcodes/woocs_rates.php:73
+msgid "Flag"
+msgstr "Zászló"
+
+#: views/plugin_options_2.php:368 views/plugin_options_2.php:2481
+msgid "Position"
+msgstr "Pozíció"
+
+#: views/plugin_options_2.php:369 views/plugin_options_2.php:2510
+msgid "Rate+%"
+msgstr "Árfolyam+%"
+
+#: views/plugin_options_2.php:370 views/plugin_options_2.php:2536
+msgid "Rate floor/ceiling"
+msgstr "Árfolyam alsó/felső határa"
+
+#: views/plugin_options_2.php:371 views/plugin_options_2.php:2563
+msgid "Decimal"
+msgstr "Tizedesjegyek"
+
+#: views/plugin_options_2.php:373 views/plugin_options_2.php:2585 views/plugin_options_2.php:2587
+msgid "Separators"
+msgstr "Elválasztók"
+
+#: views/plugin_options_2.php:375 views/plugin_options_2.php:2617
+msgid "Visible"
+msgstr "Látható"
+
+#: views/plugin_options_2.php:376 views/plugin_options_2.php:2622
+msgid "Cents"
+msgstr "Fillérek"
+
+#: views/plugin_options_2.php:377 views/plugin_options_2.php:506 views/plugin_options_2.php:524 views/plugin_options_2.php:542 views/plugin_options_2.php:565 views/plugin_options_2.php:583 views/plugin_options_2.php:601 views/plugin_options_2.php:638 views/plugin_options_2.php:774 views/plugin_options_2.php:792 views/plugin_options_2.php:810 views/plugin_options_2.php:828 views/plugin_options_2.php:846 views/plugin_options_2.php:864 views/plugin_options_2.php:882 views/plugin_options_2.php:900 views/plugin_options_2.php:918 views/plugin_options_2.php:938 views/plugin_options_2.php:956 views/plugin_options_2.php:974 views/plugin_options_2.php:992 views/plugin_options_2.php:1010 views/plugin_options_2.php:1043 views/plugin_options_2.php:1065 views/plugin_options_2.php:1090 views/plugin_options_2.php:1127 views/plugin_options_2.php:1149 views/plugin_options_2.php:1180 views/plugin_options_2.php:1202 views/plugin_options_2.php:1257 views/plugin_options_2.php:1286 views/plugin_options_2.php:1304 views/plugin_options_2.php:1321 views/plugin_options_2.php:1338 views/plugin_options_2.php:1353 views/plugin_options_2.php:1406 views/plugin_options_2.php:1449 views/plugin_options_2.php:1482 views/plugin_options_2.php:1507 views/plugin_options_2.php:1531 views/plugin_options_2.php:1556 views/plugin_options_2.php:1581 views/plugin_options_2.php:1606 views/plugin_options_2.php:1641 views/plugin_options_2.php:1663 views/plugin_options_2.php:1685 views/plugin_options_2.php:1713 views/plugin_options_2.php:2322 views/plugin_options_2.php:2652
+msgid "Description"
+msgstr "Leírás"
+
+#: views/plugin_options_2.php:408
+msgid "Append Currency"
+msgstr "Pénznem hozzáadása a végére"
+
+#: views/plugin_options_2.php:410
+msgid "Read wiki about Currency Active codes  <-  Get right currencies codes here if you are not sure about it!"
+msgstr "Wiki az aktív pénznemkódokról  <-  Itt megtalálhatók a helyes pénznemkódok, ha nem vagyunk biztosak bennük!"
+
+#: views/plugin_options_2.php:432
+msgid "Install your own set of selected currencies in one click! Also you can install from here only one selected currency. Remember: if you not found currency you need here - you can always add it by hands using Prepend/Append Currency button! If you do not like preselected currency symbols you can always add your own in tab Options."
+msgstr "Egyetlen kattintással telepíthető a kiválasztott pénznemek saját készlete! Innen egyetlen kiválasztott pénznem is telepíthető. Ne feledjük: ha a szükséges pénznem nem található itt, a Pénznem hozzáadása az elejére/végére gombbal kézzel is felvehető! Ha az előre beállított pénznemszimbólumok nem megfelelők, saját szimbólumok adhatók meg az Opciók fülön."
+
+#: views/plugin_options_2.php:453
+msgid "Install selected currencies"
+msgstr "Kiválasztott pénznemek telepítése"
+
+#: views/plugin_options_2.php:463
+msgid "Install your own set of selected currencies in one click. Disabled in free version as has no sense because of 2 currencies limitation."
+msgstr "Egyetlen kattintással telepíthető a kiválasztott pénznemek saját készlete. Az ingyenes verzióban nem érhető el, mert a 2 pénznemes korlát miatt nincs értelme."
+
+#: views/plugin_options_2.php:498 views/plugin_options_2.php:516 views/plugin_options_2.php:534 views/plugin_options_2.php:557 views/plugin_options_2.php:575 views/plugin_options_2.php:593 views/plugin_options_2.php:611 views/plugin_options_2.php:766 views/plugin_options_2.php:784 views/plugin_options_2.php:802 views/plugin_options_2.php:820 views/plugin_options_2.php:838 views/plugin_options_2.php:856 views/plugin_options_2.php:874 views/plugin_options_2.php:892 views/plugin_options_2.php:910 views/plugin_options_2.php:930 views/plugin_options_2.php:948 views/plugin_options_2.php:966 views/plugin_options_2.php:984 views/plugin_options_2.php:1002 views/plugin_options_2.php:1020 views/plugin_options_2.php:1063 views/plugin_options_2.php:1071 views/plugin_options_2.php:1104 views/plugin_options_2.php:1141 views/plugin_options_2.php:1172 views/plugin_options_2.php:1194 views/plugin_options_2.php:1212 views/plugin_options_2.php:1232 views/plugin_options_2.php:1267 views/plugin_options_2.php:1296 views/plugin_options_2.php:1313 views/plugin_options_2.php:1330 views/plugin_options_2.php:1347 views/plugin_options_2.php:1387 views/plugin_options_2.php:1420 views/plugin_options_2.php:1463 views/plugin_options_2.php:1496 views/plugin_options_2.php:1520 views/plugin_options_2.php:1545 views/plugin_options_2.php:1570 views/plugin_options_2.php:1595 views/plugin_options_2.php:1620 views/plugin_options_2.php:1655 views/plugin_options_2.php:1677 views/plugin_options_2.php:1711
+msgid "Option"
+msgstr "Opció"
+
+#: views/plugin_options_2.php:499
+msgid "Welcome currency"
+msgstr "Kezdő pénznem"
+
+#: views/plugin_options_2.php:501 views/plugin_options_2.php:519 views/plugin_options_2.php:537 views/plugin_options_2.php:560 views/plugin_options_2.php:578 views/plugin_options_2.php:596 views/plugin_options_2.php:614 views/plugin_options_2.php:769 views/plugin_options_2.php:787 views/plugin_options_2.php:805 views/plugin_options_2.php:823 views/plugin_options_2.php:841 views/plugin_options_2.php:859 views/plugin_options_2.php:877 views/plugin_options_2.php:895 views/plugin_options_2.php:913 views/plugin_options_2.php:933 views/plugin_options_2.php:951 views/plugin_options_2.php:969 views/plugin_options_2.php:987 views/plugin_options_2.php:1005 views/plugin_options_2.php:1023 views/plugin_options_2.php:1064 views/plugin_options_2.php:1074 views/plugin_options_2.php:1107 views/plugin_options_2.php:1144 views/plugin_options_2.php:1175 views/plugin_options_2.php:1197 views/plugin_options_2.php:1215 views/plugin_options_2.php:1235 views/plugin_options_2.php:1270 views/plugin_options_2.php:1299 views/plugin_options_2.php:1316 views/plugin_options_2.php:1333 views/plugin_options_2.php:1350 views/plugin_options_2.php:1390 views/plugin_options_2.php:1423 views/plugin_options_2.php:1466 views/plugin_options_2.php:1499 views/plugin_options_2.php:1523 views/plugin_options_2.php:1548 views/plugin_options_2.php:1573 views/plugin_options_2.php:1598 views/plugin_options_2.php:1623 views/plugin_options_2.php:1658 views/plugin_options_2.php:1680 views/plugin_options_2.php:1712
+msgid "Status"
+msgstr "Állapot"
+
+#: views/plugin_options_2.php:509
+msgid "In which currency to show prices for first visit of your customer on your site. Do not do it by private currency to avoid logic mess!"
+msgstr "Milyen pénznemben jelenjenek meg az árak a vásárló első látogatásakor. Ne válasszunk rejtett pénznemet, hogy elkerüljük a logikai zavart!"
+
+#: views/plugin_options_2.php:517
+msgid "Currency aggregator"
+msgstr "Árfolyamforrás"
+
+#: views/plugin_options_2.php:527
+msgid "Currency aggregators. Note: If you know aggregator which not is represented in FOX write request on support please with suggestion to add it!"
+msgstr "Árfolyamforrások. Megjegyzés: ha olyan árfolyamforrást ismerünk, amely nem szerepel a FOX-ban, írjunk a támogatásnak a hozzáadására vonatkozó javaslattal!"
+
+#: views/plugin_options_2.php:535
+msgid "Aggregator API key"
+msgstr "Árfolyamforrás API-kulcsa"
+
+#: views/plugin_options_2.php:545
+msgid "Some aggregators are required an API key."
+msgstr "Egyes árfolyamforrásokhoz API-kulcs szükséges."
+
+#: views/plugin_options_2.php:545
+msgid "Get free API keys:"
+msgstr "Ingyenes API-kulcsok igénylése:"
+
+#: views/plugin_options_2.php:545
+msgid "The Free Currency Converter"
+msgstr "The Free Currency Converter"
+
+#: views/plugin_options_2.php:558
+msgid "Currency storage"
+msgstr "Pénznem tárolása"
+
+#: views/plugin_options_2.php:568
+msgid "In some servers there are troubles with sessions, and after currency selecting it reset to welcome currency or geo ip currency. In such cases use transient storage. If it is possible on your hosting use Memcached or Redis!"
+msgstr "Egyes szervereken problémák vannak a munkamenetekkel, és a pénznem kiválasztása után visszaáll a kezdő pénznemre vagy a GeoIP szerinti pénznemre. Ilyenkor használjunk tranziens tárolást. Ha a tárhely lehetővé teszi, használjunk Memcached-et vagy Redist!"
+
+#: views/plugin_options_2.php:576
+msgid "Storage server"
+msgstr "Tárolószerver"
+
+#: views/plugin_options_2.php:586
+msgid "Server or socket for: memcached or redis. Usually is localhost. Read your hosting documentation about what host to use for memcached or redis."
+msgstr "Szerver vagy socket a memcached vagy redis számára. Általában localhost. A tárhely dokumentációjából tudható meg, melyik hostot kell használni a memcached vagy redis számára."
+
+#: views/plugin_options_2.php:594
+msgid "Storage port"
+msgstr "Tárolószerver portja"
+
+#: views/plugin_options_2.php:604
+msgid "Port for: memcached or redis. Usually for memcached port is 11211, for redis port is 6379. Read your hosting documentation about what port to use for memcached or redis."
+msgstr "Port a memcached vagy redis számára. Általában a memcached portja 11211, a redis portja 6379. A tárhely dokumentációjából tudható meg, melyik portot kell használni a memcached vagy redis számára."
+
+#: views/plugin_options_2.php:612
+msgid "Rate auto update"
+msgstr "Automatikus árfolyam-frissítés"
+
+#: views/plugin_options_2.php:619
+msgid "no auto update"
+msgstr "nincs automatikus frissítés"
+
+#: views/plugin_options_2.php:620
+msgid "hourly"
+msgstr "óránként"
+
+#: views/plugin_options_2.php:621
+msgid "twicedaily"
+msgstr "naponta kétszer"
+
+#: views/plugin_options_2.php:622
+msgid "daily"
+msgstr "naponta"
+
+#: views/plugin_options_2.php:623
+msgid "weekly"
+msgstr "hetente"
+
+#: views/plugin_options_2.php:624
+msgid "monthly"
+msgstr "havonta"
+
+#: views/plugin_options_2.php:625
+msgid "special: every 2 hours"
+msgstr "speciális: 2 óránként"
+
+#: views/plugin_options_2.php:626
+msgid "special: each 45 minutes"
+msgstr "speciális: 45 percenként"
+
+#: views/plugin_options_2.php:627
+msgid "special: each 30 minutes"
+msgstr "speciális: 30 percenként"
+
+#: views/plugin_options_2.php:628
+msgid "special: each 15 minutes"
+msgstr "speciális: 15 percenként"
+
+#: views/plugin_options_2.php:629
+msgid "special: each 5 minutes"
+msgstr "speciális: 5 percenként"
+
+#: views/plugin_options_2.php:630
+msgid "special: each minute"
+msgstr "speciális: percenként"
+
+#: views/plugin_options_2.php:641
+msgid "Currencies rate auto update by WordPress cron."
+msgstr "A pénznemek árfolyamának automatikus frissítése WordPress cronnal."
+
+#: views/plugin_options_2.php:660
+msgid "less than a second"
+msgstr "kevesebb mint egy másodperc"
+
+#: views/plugin_options_2.php:700
+msgid "Scheduler:"
+msgstr "Ütemező:"
+
+#: views/plugin_options_2.php:702
+msgid "no schedule stored yet. Select an interval above and press Save."
+msgstr "még nincs tárolt ütemezés. Válasszunk fent egy intervallumot, és mentsük a beállításokat."
+
+#: views/plugin_options_2.php:716
+msgid "Last run:"
+msgstr "Utolsó futás:"
+
+#: views/plugin_options_2.php:721
+#, php-format
+msgid "%s ago"
+msgstr "%s ezelőtt"
+
+#: views/plugin_options_2.php:724
+msgid "never"
+msgstr "soha"
+
+#: views/plugin_options_2.php:730
+msgid "Next run:"
+msgstr "Következő futás:"
+
+#: views/plugin_options_2.php:735
+#, php-format
+msgid "overdue by %s, waiting for the next request that loads WordPress"
+msgstr "késés: %s, a következő, WordPresst betöltő kérésre vár"
+
+#: views/plugin_options_2.php:737
+#, php-format
+msgid "in %s"
+msgstr "%s múlva"
+
+#: views/plugin_options_2.php:743
+msgid "Interval:"
+msgstr "Intervallum:"
+
+#: views/plugin_options_2.php:751
+msgid "Times are shown in the timezone configured in WordPress settings."
+msgstr "Az időpontok a WordPress beállításaiban megadott időzónában jelennek meg."
+
+#: views/plugin_options_2.php:767
+msgid "Custom currency symbols"
+msgstr "Egyéni pénznemszimbólumok"
+
+#: views/plugin_options_2.php:777
+msgid "Add your custom currencies symbols in your shop. Example: $USD,AAA,AUD$,DDD,X - separated by commas"
+msgstr "Egyéni pénznemszimbólumok hozzáadása az áruházhoz. Példa: $USD,AAA,AUD$,DDD,X - vesszővel elválasztva"
+
+#: views/plugin_options_2.php:785
+msgid "Custom price format"
+msgstr "Egyéni árformátum"
+
+#: views/plugin_options_2.php:795
+msgid "Set your format how to display price on front. Use keys: __CODE__,__PRICE__. Leave it empty to use default format. Example: __PRICE__ (__CODE__)"
+msgstr "Az ár megjelenítési formátuma a látogatói oldalon. Használható kulcsok: __CODE__,__PRICE__. Üresen hagyva az alapértelmezett formátum érvényes. Példa: __PRICE__ (__CODE__)"
+
+#: views/plugin_options_2.php:803
+msgid "Prices without cents"
+msgstr "Árak fillérek nélkül"
+
+#: views/plugin_options_2.php:813
+msgid "Recounts prices without cents everywhere like in JPY and TWD which by its nature have not cents. Use comma. Example: UAH,RUB. Test it for checkout after setup!"
+msgstr "Mindenhol fillérek nélkül számolja újra az árakat, mint a JPY és a TWD esetén, amelyeknek természetüknél fogva nincs fillérük. Vesszővel elválasztva. Példa: UAH,RUB. Beállítás után teszteljük a pénztárban!"
+
+#: views/plugin_options_2.php:821
+msgid "Show flags by default"
+msgstr "Zászlók megjelenítése alapértelmezetten"
+
+#: views/plugin_options_2.php:831
+msgid "Show / Hide flags on the front drop-down"
+msgstr "Zászlók megjelenítése / elrejtése a látogatói oldal legördülő listájában"
+
+#: views/plugin_options_2.php:839
+msgid "No GET data in link"
+msgstr "Nincs GET adat a hivatkozásban"
+
+#: views/plugin_options_2.php:849
+msgid "Switches currency without GET parameters (?currency=USD) in the link"
+msgstr "Pénznemváltás GET paraméterek (?currency=USD) nélkül a hivatkozásban"
+
+#: views/plugin_options_2.php:857
+msgid "Show currency symbols"
+msgstr "Pénznemszimbólumok megjelenítése"
+
+#: views/plugin_options_2.php:867
+msgid "Show or hide money symbols on the site front drop-down"
+msgstr "Pénznemszimbólumok megjelenítése vagy elrejtése a látogatói oldal legördülő listájában"
+
+#: views/plugin_options_2.php:875
+msgid "Show price info icon"
+msgstr "Árinformációs ikon megjelenítése"
+
+#: views/plugin_options_2.php:885
+msgid "Show info icon near the price of the product which while its under hover shows prices of products in all currencies"
+msgstr "Információs ikon megjelenítése a termék ára mellett, amely fölé víve az egeret megmutatja a termék árát az összes pénznemben"
+
+#: views/plugin_options_2.php:893
+msgid "Email notice about \"Rate auto update\" results"
+msgstr "E-mail-értesítés az „Automatikus árfolyam-frissítés” eredményéről"
+
+#: views/plugin_options_2.php:903
+msgid "After cron done its job - new currency rates will be sent on the site admin email. ATTENTION: if you not got emails - it is mean that PHP function mail() doesnt work on your server or sending emails by this function is locked."
+msgstr "Miután a cron elvégezte a feladatát, a rendszer elküldi az új árfolyamokat a webhely adminisztrátori e-mail-címére. FIGYELEM: ha nem érkeznek e-mailek, akkor a PHP mail() függvénye nem működik a szerveren, vagy az e-mail-küldés ezzel a függvénnyel le van tiltva."
+
+#: views/plugin_options_2.php:911
+msgid "Hide switcher on checkout page"
+msgstr "Pénznemváltó elrejtése a pénztár oldalon"
+
+#: views/plugin_options_2.php:921
+msgid "Hide switcher on the checkout page, if it is necessary."
+msgstr "Pénznemváltó elrejtése a pénztár oldalon, ha szükséges."
+
+#: views/plugin_options_2.php:931
+msgid "Show approximate amount"
+msgstr "Hozzávetőleges összeg megjelenítése"
+
+#: views/plugin_options_2.php:941
+msgid "Show approximate amount on the checkout page and the cart page with currency of user defined by IP in the GeoIp rules tab. Works only with the currencies rates data and NOT with: fixed prices rules, geo rules."
+msgstr "Hozzávetőleges összeg megjelenítése a pénztár és a kosár oldalon, a felhasználónak a GeoIP-szabályok fülön IP alapján meghatározott pénznemében. Csak az árfolyamadatokkal működik, és NEM működik a következőkkel: fix árszabályok, GeoIP-szabályok."
+
+#: views/plugin_options_2.php:949
+msgid "Show approx. price"
+msgstr "Hozzávetőleges ár megjelenítése"
+
+#: views/plugin_options_2.php:959
+msgid "Show approximate price on the shop page and the product single page with currency of user defined by IP in the GeoIp rules tab. Works only with currencies rates data and NOT with: fixed prices rules, geo rules."
+msgstr "Hozzávetőleges ár megjelenítése az üzlet oldalon és a termékoldalon, a felhasználónak a GeoIP-szabályok fülön IP alapján meghatározott pénznemében. Csak az árfolyamadatokkal működik, és NEM működik a következőkkel: fix árszabályok, GeoIP-szabályok."
+
+#: views/plugin_options_2.php:967
+msgid "I am using cache plugin on my site"
+msgstr "Gyorsítótár-bővítményt használok a webhelyen"
+
+#: views/plugin_options_2.php:977
+msgid "Set Yes here ONLY if you are REALLY use cache plugin for your site, for example like Super cache or Hiper cache (doesn matter). + Set \"Custom price format\", for example: __PRICE__ (__CODE__). After enabling this feature - clean your cache to make it works. It will allow show prices in selected currency on all pages of site. Fee for this feature - additional AJAX queries for products prices redrawing."
+msgstr "Csak akkor állítsuk Igen értékre, ha VALÓBAN gyorsítótár-bővítményt használunk a webhelyen, például Super cache vagy Hiper cache (mindegy, melyiket). + Állítsuk be az „Egyéni árformátum” opciót, például: __PRICE__ (__CODE__). A funkció bekapcsolása után ürítsük a gyorsítótárat, hogy működjön. Így a kiválasztott pénznemben jelennek meg az árak a webhely összes oldalán. A funkció ára: további AJAX-kérések a termékárak újrarajzolásához."
+
+#: views/plugin_options_2.php:985
+msgid "Prices preloader"
+msgstr "Árak betöltésjelzője"
+
+#: views/plugin_options_2.php:995
+msgid "For ajax  redraw."
+msgstr "Az AJAX-os újrarajzoláshoz."
+
+#: views/plugin_options_2.php:1003
+msgid "Show options button on top admin bar."
+msgstr "Opciók gomb megjelenítése a felső eszköztáron."
+
+#: views/plugin_options_2.php:1013
+msgid "Show FOX options button on top admin bar for quick access. Very handy for active work. Visible for site administrators only!"
+msgstr "A FOX opciók gombjának megjelenítése a felső eszköztáron a gyors eléréshez. Nagyon hasznos aktív munkához. Csak a webhely adminisztrátorai látják!"
+
+#: views/plugin_options_2.php:1021
+msgid "Disable on pages"
+msgstr "Kikapcsolás ezeken az oldalakon"
+
+#: views/plugin_options_2.php:1027
+msgid "Direct use"
+msgstr "Közvetlen használat"
+
+#: views/plugin_options_2.php:1028
+msgid "Reverse use"
+msgstr "Fordított használat"
+
+#: views/plugin_options_2.php:1035
+msgid "Reverse this option"
+msgstr "Az opció megfordítása"
+
+#: views/plugin_options_2.php:1046
+msgid "Disabling or Enabling FOX on the described pages only. Use comma and pages slugs. Example: blog,account"
+msgstr "A FOX kikapcsolása vagy bekapcsolása csak a megadott oldalakon. Az oldalak keresőbarát neveit vesszővel elválasztva adjuk meg. Példa: blog,account"
+
+#: views/plugin_options_2.php:1072 views/plugin_options_2.php:1083
+msgid "Is multiple allowed"
+msgstr "Fizetés a kiválasztott pénznemben"
+
+#: views/plugin_options_2.php:1078 views/plugin_options_2.php:1274
+msgid "No"
+msgstr "Nem"
+
+#: views/plugin_options_2.php:1079 views/plugin_options_2.php:1275
+msgid "Yes"
+msgstr "Igen"
+
+#: views/plugin_options_2.php:1093
+msgid "Customer will pay using selected currency (Yes) or using default currency (No)."
+msgstr "A vásárló a kiválasztott pénznemben (Igen) vagy az alappénznemben (Nem) fizet."
+
+#: views/plugin_options_2.php:1105
+msgid "Individual fixed prices rules for each product"
+msgstr "Egyedi fix árszabályok minden termékhez"
+
+#: views/plugin_options_2.php:1118 views/plugin_options_2.php:1243
+msgid "Watch video instructions"
+msgstr "Videós útmutató megtekintése"
+
+#: views/plugin_options_2.php:1130
+msgid "You will be able to set FIXED prices for simple and variable products. ATTENTION: 'Is multiple allowed' should be enabled!"
+msgstr "FIX árak adhatók meg egyszerű és variálható termékekhez. FIGYELEM: a „Fizetés a kiválasztott pénznemben” opciót be kell kapcsolni!"
+
+#: views/plugin_options_2.php:1142
+msgid "Checkout by GeoIP rules"
+msgstr "Pénztár a GeoIP-szabályok szerint"
+
+#: views/plugin_options_2.php:1152
+msgid "Forces the customers to pay on checkout page by the rules defined in [GeoIP rules] tab. ATTENTION: this feature has logical sense if you enabled [Enable fixed pricing] and also set fixed prices rules to the products in different currencies!"
+msgstr "A vásárlók a pénztár oldalon a [GeoIP-szabályok] fülön megadott szabályok szerint fizetnek. FIGYELEM: ennek a funkciónak akkor van értelme, ha a [Fix árazás bekapcsolása] be van kapcsolva, és a termékekhez különböző pénznemekben fix árszabályok vannak megadva!"
+
+#. translators: %s is a variable value.
+#: views/plugin_options_2.php:1156
+#, php-format
+msgid "Your country is: %s"
+msgstr "Észlelt ország: %s"
+
+#: views/plugin_options_2.php:1158
+msgid "Your country is not defined! Troubles with internet connection or GeoIp service."
+msgstr "Az ország nem állapítható meg! Hiba az internetkapcsolattal vagy a GeoIp szolgáltatással."
+
+#: views/plugin_options_2.php:1173
+msgid "Individual fixed amount for coupon"
+msgstr "Egyedi fix kuponösszeg"
+
+#: views/plugin_options_2.php:1183
+msgid "You will be able to set FIXED amount for coupon for each currency. ATTENTION: 'Is multiple allowed' should be enabled!"
+msgstr "Minden pénznemhez FIX kuponösszeg adható meg. FIGYELEM: a „Fizetés a kiválasztott pénznemben” opciót be kell kapcsolni!"
+
+#: views/plugin_options_2.php:1195
+msgid "Individual fixed amount for shipping"
+msgstr "Egyedi fix szállítási összeg"
+
+#: views/plugin_options_2.php:1205
+msgid "You will be able to set FIXED amount for each currency for free and all another shipping ways. ATTENTION: 'Is multiple allowed' should be enabled!"
+msgstr "Minden pénznemhez FIX összeg adható meg az ingyenes és az összes többi szállítási módhoz. FIGYELEM: a „Fizetés a kiválasztott pénznemben” opciót be kell kapcsolni!"
+
+#: views/plugin_options_2.php:1213
+msgid "Individual prices based on user role"
+msgstr "Egyedi árak felhasználói szerepkör szerint"
+
+#: views/plugin_options_2.php:1223
+msgid "Gives ability to set different prices for each user role"
+msgstr "Különböző árak adhatók meg az egyes felhasználói szerepkörökhöz"
+
+#: views/plugin_options_2.php:1233
+msgid "Individual GeoIP rules for each product"
+msgstr "Egyedi GeoIP-szabályok minden termékhez"
+
+#: views/plugin_options_2.php:1249
+msgid "a hint"
+msgstr "tipp"
+
+#: views/plugin_options_2.php:1260
+msgid "You will be able to set different prices for each product (in BASIC currency) for different countries"
+msgstr "Minden termékhez különböző árak adhatók meg (ALAPPÉNZNEMBEN) a különböző országokhoz"
+
+#: views/plugin_options_2.php:1289
+msgid "Collect currencies switching statistic for business purposes. No any private data of customers collects, only currency, country and time of switching. Also statistic for order currencies is there."
+msgstr "Pénznemváltási statisztika gyűjtése üzleti célokra. A bővítmény nem gyűjt személyes adatokat a vásárlókról, csak a pénznemet, az országot és a váltás idejét. A megrendelések pénznemeiről is készül statisztika."
+
+#: views/plugin_options_2.php:1297 views/plugin_options_2.php:1705
+msgid "Payments rules"
+msgstr "Fizetési módok szabályai"
+
+#: views/plugin_options_2.php:1307
+msgid "Hide or show payments systems on checkout page depending of the current currency"
+msgstr "Fizetési módok elrejtése vagy megjelenítése a pénztár oldalon az aktuális pénznemtől függően"
+
+#: views/plugin_options_2.php:1314
+msgid "Disable [reset currency] for bots"
+msgstr "A [pénznem visszaállítása] kikapcsolása robotoknál"
+
+#: views/plugin_options_2.php:1324
+msgid "By default, the plugin switches to the base currency for bots that crawl the site. This setting can disable this behavior. If you need let bots see prices in shop basic currency do NOT activate this option. If to enable this option, will work for bots such options as welcome currency and geo ip options, but this need in specific situations"
+msgstr "Alapértelmezetten a bővítmény az alappénznemre vált a webhelyet bejáró robotok esetén. Ez a beállítás kikapcsolhatja ezt a viselkedést. Ha a robotoknak az áruház alappénznemében kell látniuk az árakat, NE kapcsoljuk be ezt az opciót. Bekapcsolása esetén a robotokra is érvényesek lesznek az olyan opciók, mint a kezdő pénznem és a GeoIP opciók, de erre csak speciális helyzetekben van szükség"
+
+#: views/plugin_options_2.php:1331
+msgid "Selected currency in Schema.org"
+msgstr "Kiválasztott pénznem a Schema.org adatokban"
+
+#: views/plugin_options_2.php:1341
+msgid "By default, product price fields in schema.org are displayed in the base currency. Activate this option so that the prices are displayed in the selected currency (for example scanning using GET params in the link)"
+msgstr "Alapértelmezetten a schema.org termékár mezői alappénznemben jelennek meg. Kapcsoljuk be ezt az opciót, hogy az árak a kiválasztott pénznemben jelenjenek meg (például a hivatkozásban lévő GET paraméterekkel történő bejáráskor)"
+
+#: views/plugin_options_2.php:1348
+msgid "Notes*"
+msgstr "Megjegyzések*"
+
+#: views/plugin_options_2.php:1356
+msgid "Native WooCommerce price filter is blind for all data generated by marked features"
+msgstr "A WooCommerce beépített árszűrője nem veszi figyelembe a megjelölt funkciók által létrehozott adatokat"
+
+#: views/plugin_options_2.php:1374
+msgid "Side switcher"
+msgstr "Oldalsó pénznemváltó"
+
+#: views/plugin_options_2.php:1388
+msgid "Enable / Disable"
+msgstr "Bekapcsolás / Kikapcsolás"
+
+#: views/plugin_options_2.php:1409
+msgid "Enable / Disable the side currency switcher on your site"
+msgstr "Az oldalsó pénznemváltó be- vagy kikapcsolása a webhelyen"
+
+#: views/plugin_options_2.php:1421
+msgid "Skin"
+msgstr "Kinézet"
+
+#: views/plugin_options_2.php:1427
+msgid "Classic blocks"
+msgstr "Klasszikus blokkok"
+
+#: views/plugin_options_2.php:1428
+msgid "Roll blocks"
+msgstr "Gördülő blokkok"
+
+#: views/plugin_options_2.php:1429
+msgid "Round select"
+msgstr "Kerek választó"
+
+#: views/plugin_options_2.php:1434
+msgid "Choice skin"
+msgstr "Kinézet kiválasztása"
+
+#: views/plugin_options_2.php:1444
+msgid "enter roll width"
+msgstr "gördülő blokk szélessége"
+
+#: views/plugin_options_2.php:1452
+msgid "Style of the switcher on the site front (px)"
+msgstr "A pénznemváltó stílusa a látogatói oldalon (px)"
+
+#: views/plugin_options_2.php:1470
+msgid "Left"
+msgstr "Bal oldal"
+
+#: views/plugin_options_2.php:1471
+msgid "Right"
+msgstr "Jobb oldal"
+
+#: views/plugin_options_2.php:1475
+msgid "Choice side"
+msgstr "Képernyőoldal kiválasztása"
+
+#: views/plugin_options_2.php:1485
+msgid "The side where the switcher is be placed"
+msgstr "A képernyőnek az az oldala, ahol a pénznemváltó megjelenik"
+
+#: views/plugin_options_2.php:1497
+msgid "Top margin"
+msgstr "Felső margó"
+
+#: views/plugin_options_2.php:1510
+msgid "Distance from the top of the screen to the switcher html block. You can set in px or in %. Example 1: 100px. Example 2: 10%."
+msgstr "Távolság a képernyő tetejétől a pénznemváltó HTML-blokkjáig. Megadható px-ben vagy százalékban. 1. példa: 100px. 2. példa: 10%."
+
+#: views/plugin_options_2.php:1521
+msgid "Basic field(s)"
+msgstr "Alapmező(k)"
+
+#: views/plugin_options_2.php:1534
+msgid "What content to show in the switcher after the site page loading. Variants:  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+msgstr "Milyen tartalom jelenjen meg a pénznemváltóban az oldal betöltése után. Lehetőségek:  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+
+#: views/plugin_options_2.php:1546
+msgid "Hover field(s)"
+msgstr "Mező(k) rámutatáskor"
+
+#: views/plugin_options_2.php:1559
+msgid "What content to show in the switcher after mouse hover on any currency there. Variants:  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+msgstr "Milyen tartalom jelenjen meg a pénznemváltóban, amikor az egér valamelyik pénznem fölé kerül. Lehetőségek:  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+
+#: views/plugin_options_2.php:1571
+msgid "Show on the pages"
+msgstr "Megjelenítés ezeken az oldalakon"
+
+#: views/plugin_options_2.php:1584
+msgid "Where on the site the switcher should be visible. If any value is presented here switcher will be hidden on all another pages which not presented in this field. You can use pages IDs using comma, example: 28,34,232. Also you can use special words as: product, shop, checkout, front_page, woocommerce"
+msgstr "A webhely mely oldalain legyen látható a pénznemváltó. Ha itt bármilyen érték meg van adva, a pénznemváltó minden olyan oldalon rejtve lesz, amely nem szerepel ebben a mezőben. Az oldalak azonosítói vesszővel elválasztva adhatók meg, például: 28,34,232. Speciális szavak is használhatók: product, shop, checkout, front_page, woocommerce"
+
+#: views/plugin_options_2.php:1596
+msgid "Hide on the pages"
+msgstr "Elrejtés ezeken az oldalakon"
+
+#: views/plugin_options_2.php:1609
+msgid "Where on the site the switcher should be hidden. If any value is presented here switcher will be hidden on that pages and visible on all another ones. You can use pages IDs using comma, example: 28,34,232. Also you can use special words as: product, shop, checkout, front_page, woocommerce"
+msgstr "A webhely mely oldalain legyen rejtve a pénznemváltó. Ha itt bármilyen érték meg van adva, a pénznemváltó ezeken az oldalakon rejtve lesz, az összes többin pedig látható. Az oldalak azonosítói vesszővel elválasztva adhatók meg, például: 28,34,232. Speciális szavak is használhatók: product, shop, checkout, front_page, woocommerce"
+
+#: views/plugin_options_2.php:1621
+msgid "Behavior for devices"
+msgstr "Viselkedés eszközönként"
+
+#: views/plugin_options_2.php:1627
+msgid "Show on all devices"
+msgstr "Megjelenítés minden eszközön"
+
+#: views/plugin_options_2.php:1628
+msgid "Show on mobile devices only"
+msgstr "Megjelenítés csak mobileszközökön"
+
+#: views/plugin_options_2.php:1629
+msgid "Hide on mobile devices"
+msgstr "Elrejtés mobileszközökön"
+
+#: views/plugin_options_2.php:1633
+msgid "Choice behaviour"
+msgstr "Viselkedés kiválasztása"
+
+#: views/plugin_options_2.php:1644
+msgid "Show / Hide on mobile device (highest priority)"
+msgstr "Megjelenítés / elrejtés mobileszközön (legmagasabb prioritás)"
+
+#: views/plugin_options_2.php:1656
+msgid "Main color"
+msgstr "Fő szín"
+
+#: views/plugin_options_2.php:1666
+msgid "Main color which coloring the switcher elements"
+msgstr "A pénznemváltó elemeit színező fő szín"
+
+#: views/plugin_options_2.php:1678
+msgid "Hover color"
+msgstr "Szín rámutatáskor"
+
+#: views/plugin_options_2.php:1688
+msgid "The switcher color when mouse hovering"
+msgstr "A pénznemváltó színe, amikor az egér fölötte van"
+
+#: views/plugin_options_2.php:1720
+msgid "Payments behavior"
+msgstr "Fizetési módok viselkedése"
+
+#: views/plugin_options_2.php:1726
+msgid "Is hidden"
+msgstr "Rejtve"
+
+#: views/plugin_options_2.php:1727
+msgid "Is shown"
+msgstr "Megjelenítve"
+
+#: views/plugin_options_2.php:1731
+msgid "Behavior"
+msgstr "Viselkedés"
+
+#: views/plugin_options_2.php:1741
+msgid "Should the payment systems be hidden for selected currencies or vice versa shown!"
+msgstr "A fizetési módok rejtve legyenek a kiválasztott pénznemeknél, vagy éppen ellenkezőleg, megjelenjenek!"
+
+#: views/plugin_options_2.php:1761
+msgid "Choice currencies"
+msgstr "Pénznemek kiválasztása"
+
+#: views/plugin_options_2.php:1777 views/plugin_options_2.php:1838
+msgid "Select all"
+msgstr "Összes kiválasztása"
+
+#: views/plugin_options_2.php:1778 views/plugin_options_2.php:1839
+msgid "Clear all"
+msgstr "Kiválasztás törlése"
+
+#: views/plugin_options_2.php:1802
+msgid "GeoIP rules"
+msgstr "GeoIP-szabályok"
+
+#: views/plugin_options_2.php:1805
+msgid "WooCommerce GeoIP functionality doesn't work on your site"
+msgstr "A WooCommerce GeoIP funkciója nem működik a webhelyen"
+
+#: views/plugin_options_2.php:1805
+msgid "read this please"
+msgstr "olvassuk el ezt"
+
+#: views/plugin_options_2.php:1862
+msgid "Here you can create set of countries profiles to apply it then in the products by your business logic."
+msgstr "Itt országprofilok hozhatók létre, amelyek aztán az üzleti logika szerint alkalmazhatók a termékeknél."
+
+#: views/plugin_options_2.php:1864
+msgid "This make work on rules settings for each product more fast"
+msgstr "Ez gyorsabbá teszi a szabályok beállítását az egyes termékeknél"
+
+#: views/plugin_options_2.php:1875
+msgid "Set title"
+msgstr "Cím megadása"
+
+#: views/plugin_options_2.php:1883
+msgid "Add new profile"
+msgstr "Új profil hozzáadása"
+
+#: views/plugin_options_2.php:1884
+msgid "Update profile"
+msgstr "Profil frissítése"
+
+#: views/plugin_options_2.php:1885
+msgid "Cancel"
+msgstr "Mégsem"
+
+#: views/plugin_options_2.php:1893
+msgid "Profiles"
+msgstr "Profilok"
+
+#: views/plugin_options_2.php:1911
+msgid "Empty profile."
+msgstr "Üres profil."
+
+#: views/plugin_options_2.php:1922
+msgid "Edit profile"
+msgstr "Profil szerkesztése"
+
+#: views/plugin_options_2.php:1923
+msgid "Delete profile"
+msgstr "Profil törlése"
+
+#: views/plugin_options_2.php:1926
+msgid "Add to:"
+msgstr "Hozzáadás ehhez:"
+
+#: views/plugin_options_2.php:1931
+msgid "Select currency..."
+msgstr "Pénznem kiválasztása..."
+
+#: views/plugin_options_2.php:1975
+msgid "Chart type: pie"
+msgstr "Diagram típusa: kör"
+
+#: views/plugin_options_2.php:1976
+msgid "Chart type: bar"
+msgstr "Diagram típusa: oszlop"
+
+#: views/plugin_options_2.php:1989
+msgid "Orders (completed)"
+msgstr "Rendelések (teljesítve)"
+
+#: views/plugin_options_2.php:2005
+msgid "from"
+msgstr "mettől"
+
+#: views/plugin_options_2.php:2007 views/shortcodes/woocs_converter.php:46
+msgid "to"
+msgstr "→"
+
+#: views/plugin_options_2.php:2015
+msgid "For currencies - aggregated data about selected currencies on the site front. For orders - count of orders made in the selected currencies."
+msgstr "Pénznemek esetén – összesített adatok a látogatói oldalon kiválasztott pénznemekről. Megrendelések esetén – a kiválasztott pénznemekben leadott megrendelések száma."
+
+#: views/plugin_options_2.php:2022
+msgid "For currencies - aggregated data about count of countries which users selected currencies on the site front. For orders - count of orders made from countries, detected by selected country in the billing address."
+msgstr "Pénznemek esetén – összesített adatok arról, hány országból választották a felhasználók az egyes pénznemeket a látogatói oldalon. Megrendelések esetén – az egyes országokból leadott megrendelések száma, az országot a számlázási cím alapján meghatározva."
+
+#: views/plugin_options_2.php:2033
+msgid "If you have ideas about scenarios of the statistic please share and discuss them on "
+msgstr "Ha vannak ötletek a statisztika lehetséges felhasználására, osszuk meg és beszéljük meg őket itt: "
+
+#: views/plugin_options_2.php:2035
+msgid "the plugin forum"
+msgstr "a bővítmény fóruma"
+
+#: views/plugin_options_2.php:2042 views/plugin_options_2.php:2381
+msgid "Note"
+msgstr "Megjegyzés"
+
+#: views/plugin_options_2.php:2043
+msgid "If in tab Options activated option I am using cache plugin on my site - to avoid double data for statistical data registration in tab Options activate option No GET data in link!"
+msgstr "Ha az Opciók fülön be van kapcsolva a Gyorsítótár-bővítményt használok a webhelyen opció, a statisztikai adatok kettős rögzítésének elkerülése érdekében kapcsoljuk be az Opciók fülön a Nincs GET adat a hivatkozásban opciót!"
+
+#: views/plugin_options_2.php:2064
+msgid "Support"
+msgstr "Támogatás"
+
+#: views/plugin_options_2.php:2065
+msgid "If you have questions about plugin functionality or found bug write us please"
+msgstr "A bővítmény működésével kapcsolatos kérdések vagy hibák esetén várjuk a megkeresést"
+
+#: views/plugin_options_2.php:2076
+msgid "FAQ"
+msgstr "GYIK"
+
+#: views/plugin_options_2.php:2077
+msgid "Check please already prepared answers"
+msgstr "Érdemes megnézni a már elkészült válaszokat"
+
+#: views/plugin_options_2.php:2088
+msgid "Codex"
+msgstr "Codex"
+
+#: views/plugin_options_2.php:2089
+msgid "FOX has power bunch of functionality"
+msgstr "A FOX funkciók széles tárházát kínálja"
+
+#: views/plugin_options_2.php:2100
+msgid "Labs"
+msgstr "Labor"
+
+#: views/plugin_options_2.php:2101
+msgid "Found incompatibility? We can help!"
+msgstr "Inkompatibilitás? Segítünk!"
+
+#: views/plugin_options_2.php:2113
+msgid "Chat GPT"
+msgstr "Chat GPT"
+
+#: views/plugin_options_2.php:2114
+msgid "You can try to ask chat GPT about how to use this plugin. Use former name of the plugin WOOCS."
+msgstr "Érdemes megkérdezni a Chat GPT-t a bővítmény használatáról. Használjuk a bővítmény korábbi nevét: WOOCS."
+
+#: views/plugin_options_2.php:2133
+msgid "Quick Introduction"
+msgstr "Gyors bevezető"
+
+#: views/plugin_options_2.php:2148
+msgid "FOX - Currency Switcher Professional Support"
+msgstr "FOX - Currency Switcher Professional támogatás"
+
+#: views/plugin_options_2.php:2161
+msgid "Translations"
+msgstr "Fordítások"
+
+#: views/plugin_options_2.php:2174
+msgid "Read wiki about Currency Active codes"
+msgstr "Wiki az aktív pénznemkódokról"
+
+#: views/plugin_options_2.php:2187
+msgid "Free flags images"
+msgstr "Ingyenes zászlóképek"
+
+#: views/plugin_options_2.php:2189
+msgid "Find and use free flags to your taste according to your business preferences"
+msgstr "Ingyenes zászlók keresése és használata ízlés és üzleti igények szerint"
+
+#: views/plugin_options_2.php:2201
+msgid "Video tutorials"
+msgstr "Videós útmutatók"
+
+#: views/plugin_options_2.php:2203
+msgid "Watch video tutorials about FOX features to use its functionality in full force"
+msgstr "Videós útmutatók a FOX funkcióiról, hogy teljes mértékben kihasználhassuk a lehetőségeit"
+
+#: views/plugin_options_2.php:2219
+msgid "Some questions"
+msgstr "Néhány kérdés"
+
+#: views/plugin_options_2.php:2222
+msgid "I cant add flags! What to do?"
+msgstr "Nem tudok zászlókat hozzáadni! Mi a teendő?"
+
+#: views/plugin_options_2.php:2223
+msgid "Using Geolocation causes problems, doesn’t seem to work for me"
+msgstr "A földrajzi helymeghatározás használata problémákat okoz, nem működik"
+
+#: views/plugin_options_2.php:2224
+msgid "How to insert currency switcher into site menu?"
+msgstr "Hogyan illeszthető be a pénznemváltó a webhely menüjébe?"
+
+#: views/plugin_options_2.php:2225
+msgid "How to Fix WooCommerce Analytics Reports for Multi-Currency Stores?"
+msgstr "Hogyan javíthatók a WooCommerce analitikai jelentései több pénznemet használó áruházakban?"
+
+#: views/plugin_options_2.php:2226
+msgid "Custom Currency Code"
+msgstr "Egyéni pénznemkód"
+
+#: views/plugin_options_2.php:2227
+msgid "How to round prices to 0 cents"
+msgstr "Hogyan kerekíthetők az árak 0 fillérre"
+
+#: views/plugin_options_2.php:2233
+msgid "More power for your shop"
+msgstr "Még több lehetőség az áruháznak"
+
+#: views/plugin_options_2.php:2257
+msgid "Smart Designer"
+msgstr "Intelligens tervező"
+
+#: views/plugin_options_2.php:2263
+msgid "In this section you can create your own view of currency drop-down switcher"
+msgstr "Ebben a részben elkészíthető a legördülő pénznemváltó saját megjelenése"
+
+#: views/plugin_options_2.php:2266
+msgid "Create"
+msgstr "Létrehozás"
+
+#: views/plugin_options_2.php:2320
+msgid "General"
+msgstr "Általános"
+
+#: views/plugin_options_2.php:2321 views/widgets/converter_form.php:6 views/widgets/rates_form.php:6 views/widgets/selector_form.php:6
+msgid "Title"
+msgstr "Cím"
+
+#: views/plugin_options_2.php:2337
+msgid "Missing options? Describe your proposal please on the support forum."
+msgstr "Hiányzik egy opció? Írjuk le a javaslatot a támogatási fórumon."
+
+#: views/plugin_options_2.php:2356
+msgid "Save changes"
+msgstr "Módosítások mentése"
+
+#: views/plugin_options_2.php:2357
+msgid "Save and exit"
+msgstr "Mentés és kilépés"
+
+#: views/plugin_options_2.php:2358
+msgid "Exit without save"
+msgstr "Kilépés mentés nélkül"
+
+#: views/plugin_options_2.php:2359
+msgid "Reset to default"
+msgstr "Alaphelyzetbe állítás"
+
+#: views/plugin_options_2.php:2380
+msgid "Hint"
+msgstr "Tipp"
+
+#: views/plugin_options_2.php:2380
+msgid "If you want let your customers pay in their selected currency in tab Advanced set the option Is multiple allowed to Yes."
+msgstr "Ha azt szeretnénk, hogy a vásárlók a kiválasztott pénznemükben fizessenek, a Haladó fülön állítsuk a Fizetés a kiválasztott pénznemben opciót Igen értékre."
+
+#: views/plugin_options_2.php:2381
+msgid "If FOX settings panel looks incorrect or you have JavaScript errors (after update) - firstly"
+msgstr "Ha a FOX beállítási panelje hibásan jelenik meg, vagy JavaScript-hibák lépnek fel (frissítés után) – először"
+
+#: views/plugin_options_2.php:2381
+msgid "reset the browser cache"
+msgstr "ürítsük a böngésző gyorsítótárát"
+
+#: views/plugin_options_2.php:2388
+msgid "In the free version of the plugin "
+msgstr "A bővítmény ingyenes verziójában "
+
+#: views/plugin_options_2.php:2390
+msgid "you can operate with 2 ANY currencies only!"
+msgstr "csak 2 TETSZŐLEGES pénznem használható!"
+
+#: views/plugin_options_2.php:2392
+msgid " If you want to use more currencies"
+msgstr " Ha több pénznemre van szükség,"
+
+#: views/plugin_options_2.php:2394
+msgid " you can make upgrade to the premium version"
+msgstr " váltsunk a prémium verzióra"
+
+#: views/plugin_options_2.php:2396
+msgid " of the plugin"
+msgstr " (a bővítmény teljes verziója)."
+
+#: views/plugin_options_2.php:2403
+msgid "UPGRADE to Full version"
+msgstr "VÁLTÁS a teljes verzióra"
+
+#: views/plugin_options_2.php:2404
+msgid "full version of the plugin"
+msgstr "a bővítmény teljes verziója"
+
+#: views/plugin_options_2.php:2408
+msgid "HUSKY - Products Filter"
+msgstr "HUSKY - Products Filter"
+
+#: views/plugin_options_2.php:2409
+msgid "WOOF - WooCommerce Products Filter"
+msgstr "WOOF - WooCommerce Products Filter"
+
+#: views/plugin_options_2.php:2413
+msgid "BEAR - Bulk Editor"
+msgstr "BEAR - Bulk Editor"
+
+#: views/plugin_options_2.php:2414
+msgid "WOOBE - WooCommerce Bulk Editor Professional"
+msgstr "WOOBE - WooCommerce Bulk Editor Professional"
+
+#: views/plugin_options_2.php:2418
+msgid "WOOT Products Tables"
+msgstr "WOOT Products Tables"
+
+#: views/plugin_options_2.php:2419
+msgid "WOOT - WooCommerce Active Products Tables"
+msgstr "WOOT - WooCommerce Active Products Tables"
+
+#: views/plugin_options_2.php:2444
+msgid "Set etalon main currency. This should be the currency in which the price of goods exhibited!"
+msgstr "Az alappénznem beállítása. Ebben a pénznemben kell megadni a termékek árait!"
+
+#: views/plugin_options_2.php:2450 views/plugin_options_2.php:2451
+msgid "Drag and Drop"
+msgstr "Fogd és vidd"
+
+#: views/plugin_options_2.php:2464
+msgid "Click to select the flag"
+msgstr "Kattintás a zászló kiválasztásához"
+
+#: views/plugin_options_2.php:2470
+msgid "Code"
+msgstr "Kód"
+
+#: views/plugin_options_2.php:2473
+msgid "Symbol"
+msgstr "Szimbólum"
+
+#: views/plugin_options_2.php:2474
+msgid "Currency symbols"
+msgstr "Pénznemszimbólumok"
+
+#: views/plugin_options_2.php:2482
+msgid "Select symbol position"
+msgstr "Szimbólum pozíciójának kiválasztása"
+
+#: views/plugin_options_2.php:2488
+msgid "P$ - right"
+msgstr "P$ - jobbra"
+
+#: views/plugin_options_2.php:2492
+msgid "P $ - right space"
+msgstr "P $ - jobbra szóközzel"
+
+#: views/plugin_options_2.php:2496
+msgid "$ P - left space"
+msgstr "$ P - balra szóközzel"
+
+#: views/plugin_options_2.php:2500
+msgid "$P - left"
+msgstr "$P - balra"
+
+#: views/plugin_options_2.php:2521
+msgid "Exchange rate"
+msgstr "Árfolyam"
+
+#: views/plugin_options_2.php:2527
+msgid "interest"
+msgstr "felár"
+
+#: views/plugin_options_2.php:2528
+msgid "+ to your interest in the rate, example values: 0.15, 20%"
+msgstr "+ felár az árfolyamhoz, példaértékek: 0.15, 20%"
+
+#: views/plugin_options_2.php:2530
+msgid "Press the button if you want to update currency rate!"
+msgstr "Kattintsunk a gombra az árfolyam frissítéséhez!"
+
+#: views/plugin_options_2.php:2552
+msgid "Floor"
+msgstr "Alsó határ"
+
+#: views/plugin_options_2.php:2553
+msgid "Minimum possible rate"
+msgstr "Legkisebb lehetséges árfolyam"
+
+#: views/plugin_options_2.php:2557
+msgid "Ceiling"
+msgstr "Felső határ"
+
+#: views/plugin_options_2.php:2558
+msgid "Maximum possible rate"
+msgstr "Legnagyobb lehetséges árfolyam"
+
+#: views/plugin_options_2.php:2565
+msgid "Decimals"
+msgstr "Tizedesjegyek száma"
+
+#: views/plugin_options_2.php:2630
+msgid "Show cents"
+msgstr "Fillérek megjelenítése"
+
+#: views/plugin_options_2.php:2631
+msgid "Hide cents"
+msgstr "Fillérek elrejtése"
+
+#: views/plugin_options_2.php:2653 views/widgets/selector_form.php:58
+msgid "description"
+msgstr "Leírás"
+
+#: views/plugin_options_data.php:54
+msgid "PHP Session"
+msgstr "PHP munkamenet"
+
+#: views/plugin_options_data.php:55
+msgid "FOX Session"
+msgstr "FOX munkamenet"
+
+#: views/plugin_options_data.php:56
+msgid "Transient"
+msgstr "Tranziens"
+
+#: views/shortcodes/styles/style-3/index.php:84
+msgid "Select Currency"
+msgstr "Pénznem kiválasztása"
+
+#: views/shortcodes/woocs.php:7 views/shortcodes/woocs_converter.php:7 views/shortcodes/woocs_rates.php:5
+msgid "Warning: Woocommerce is not activated"
+msgstr "Figyelem: a WooCommerce nincs bekapcsolva"
+
+#: views/shortcodes/woocs.php:110
+msgid "Currency switcher"
+msgstr "Pénznemváltó"
+
+#: views/shortcodes/woocs_converter.php:26
+msgid "enter amount"
+msgstr "összeg megadása"
+
+#: views/shortcodes/woocs_converter.php:65
+msgid "results"
+msgstr "eredmény"
+
+#: views/shortcodes/woocs_converter.php:67
+msgid "Convert"
+msgstr "Konvertálás"
+
+#. translators: %s is a currency code or value.
+#: views/shortcodes/woocs_rates.php:49
+#, php-format
+msgid "1 %s is"
+msgstr "1 %s ="
+
+#: views/shortcodes/woocs_rates.php:67 views/shortcodes/woocs_rates.php:75
+msgid "Rate"
+msgstr "Árfolyam"
+
+#: views/widgets/converter_form.php:12 views/widgets/rates_form.php:12
+msgid "Currencies excluding from view"
+msgstr "Megjelenítésből kizárt pénznemek"
+
+#: views/widgets/converter_form.php:14 views/widgets/rates_form.php:14
+msgid "Examples: EUR,GBP,UAH"
+msgstr "Példák: EUR,GBP,UAH"
+
+#: views/widgets/converter_form.php:19 views/widgets/rates_form.php:19
+msgid "Precision"
+msgstr "Pontosság"
+
+#: views/widgets/converter_form.php:21 views/widgets/rates_form.php:21
+msgid "Count of digits after point"
+msgstr "Tizedesjegyek száma"
+
+#: views/widgets/selector_form.php:14
+msgid "Examples: 300px,100%,auto"
+msgstr "Példák: 300px,100%,auto"
+
+#: views/widgets/selector_form.php:30
+msgid "Show flags"
+msgstr "Zászlók megjelenítése"
+
+#: views/widgets/selector_form.php:39
+msgid "right"
+msgstr "jobbra"
+
+#: views/widgets/selector_form.php:40
+msgid "left"
+msgstr "balra"
+
+#: views/widgets/selector_form.php:48
+msgid "For ddslick script only!"
+msgstr "Csak a ddslick szkripthez!"
+
+#: views/widgets/selector_form.php:54
+msgid "Drop-down options text type"
+msgstr "A legördülő lista opcióinak szövegtípusa"
+
+#: views/widgets/selector_form.php:57
+msgid "code"
+msgstr "Kód"
+
+#: views/widgets/selector_form.php:66
+msgid "Which text display in the drop-down options - currency code OR description text. Looks good for all dropdowns except ddslick."
+msgstr "Milyen szöveg jelenjen meg a legördülő lista opcióiban – pénznemkód VAGY leírás. A ddslick kivételével minden legördülő listában jól mutat."
+
+#: views/woocs_order_metabox.php:23
+msgid "Order currency"
+msgstr "Megrendelés pénzneme"
+
+#: views/woocs_order_metabox.php:31
+msgid "Currency in which the customer paid."
+msgstr "A pénznem, amelyben a vásárló fizetett."
+
+#. translators: %s is a currency code.
+#: views/woocs_order_metabox.php:34
+#, php-format
+msgid "THIS order currency is changed manually %s!"
+msgstr "Ennek a megrendelésnek a pénznemét kézzel módosították: %s!"
+
+#: views/woocs_order_metabox.php:37
+msgid "Base currency"
+msgstr "Alappénznem"
+
+#: views/woocs_order_metabox.php:38
+msgid "Order currency rate"
+msgstr "Megrendelés árfolyama"
+
+#: views/woocs_order_metabox.php:38
+msgid "Currency rate when the customer paid"
+msgstr "Az árfolyam a vásárló fizetésekor"
+
+#: views/woocs_order_metabox.php:39
+msgid "Total amount"
+msgstr "Teljes összeg"
+
+#: views/woocs_order_metabox.php:51
+msgid "Change order currency"
+msgstr "Megrendelés pénznemének módosítása"
+
+#: views/woocs_order_metabox.php:51
+msgid "Change the order currency to any other"
+msgstr "A megrendelés pénznemének módosítása bármely másikra"
+
+#. translators: %1$s is current base currency, %2$s is order base currency.
+#: views/woocs_order_metabox.php:55
+#, php-format
+msgid "Not possible to recalculate the order - because current base currency is %1$s, and order base currency is %2$s!"
+msgstr "A megrendelés nem számolható újra, mert az aktuális alappénznem %1$s, a megrendelés alappénzneme pedig %2$s!"
+
+#: views/woocs_order_metabox.php:59
+msgid "cancel"
+msgstr "mégsem"
+
+#: views/woocs_order_metabox.php:60
+msgid "Recalculate order"
+msgstr "Megrendelés újraszámítása"
+
+#: views/woocs_order_metabox.php:60
+msgid "Recalculate current order with the selected currency."
+msgstr "Az aktuális megrendelés újraszámítása a kiválasztott pénznemmel."
+
+#: views/woocs_order_metabox.php:63
+msgid "Rate update field. Be careful with this setting"
+msgstr "Árfolyam-frissítési mező. Óvatosan ezzel a beállítással"
+
+#: views/woocs_order_metabox.php:64
+msgid "Open/Close"
+msgstr "Megnyitás/bezárás"
+
+#: views/woocs_order_metabox.php:74
+msgid "Update rate"
+msgstr "Árfolyam frissítése"

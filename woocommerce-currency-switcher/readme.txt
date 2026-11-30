@@ -5,7 +5,7 @@ Tags: woocommerce, currency, multi currency, currency switcher, currency convert
 Requires at least: 4.9.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.5.7.1
+Stable tag: 1.5.8
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 WC requires at least: 6.0
@@ -199,6 +199,12 @@ R: You can report security bugs through the Patchstack Vulnerability Disclosure 
 
 
 == Changelog ==
+
+= 1.5.8 - 30 November, 2026 =
+* 3 security fixes, thanks to ytaero, AndrewN and Patchstack.com
+* Compatibility: jQuery 4 and jQuery Migrate 3.6 - deprecated calls replaced in the switcher and settings scripts
+* Compatibility: tested with WordPress 7.2 and PHP 8.6
+* Translations: 20 new languages added (German, French, Italian, Portuguese (Brazil and Portugal), Dutch, Polish, Ukrainian, Turkish, Romanian, Danish, Swedish, Norwegian, Finnish, Czech, Hungarian, Greek, Japanese, Arabic, Indonesian), POT file regenerated
 
 = 1.5.7 - 05 November, 2026 =
 * Security fix, thanks to nizar yart (D3dC0d) from patchstack.com

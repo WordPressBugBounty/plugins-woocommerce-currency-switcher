@@ -40,33 +40,34 @@
                     });
 
                     if (!_self.multiple) { _self.onClick(e); }
-                    _self.$el.focus();
+                    _self.$el.trigger('focus');
                 };
 
                 if (this.multiple) {
                     this.$select.addClass('wSelect-multiple');
-                    this.$optionsHolder.click(click);
+                    this.$optionsHolder.on('click', click);
                 }
                 else {
                     this.$selected = $('<div class="wSelect-selected"></div>');
                     this.$select.append(this.$selected);
-                    this.$select.click(click);
-                    this.$optionsHolder.click(function(e) {
+                    this.$select.on('click', click);
+                    this.$optionsHolder.on('click', function(e) {
                         e.stopPropagation();
-                        _self.$el.focus();
+                        _self.$el.trigger('focus');
                     });
                 }
 
-                this.$select.hover(
-                    function(){ _self.onFocus('hover'); },
+                this.$select.on('mouseenter',
+                    function(){ _self.onFocus('hover'); }
+                ).on('mouseleave',
                     function(){ _self.onBlur('hover'); }
                 );
 
                 this.$el.addClass('wSelect-el')
-                .change(function() { _self.change(); })
-                .focus(function() { _self.onFocus(); })
-                .keydown(function(e) { _self.keydown(e); })
-                .keyup(function(e) { _self.keyup(e); });
+                .on('change', function() { _self.change(); })
+                .on('focus', function() { _self.onFocus(); })
+                .on('keydown', function(e) { _self.keydown(e); })
+                .on('keyup', function(e) { _self.keyup(e); });
                 
                 $(document).on('click',function() {
                     if (!_self.multiple) { _self.$optionsHolder.hide(); }
@@ -227,7 +228,7 @@
             }
             else {
                 this.$option.removeClass('wSelect-option-disabled');
-                this.$option.off('click').click(function(e){ _self.onClick(e); });
+                this.$option.off('click').on('click', function(e){ _self.onClick(e); });
             }
             
             this.$value.html(this.$el.html()); // in case html has changed we always set it here
@@ -310,7 +311,7 @@
                 this.wSelect.activeOpt = this;
             }
 
-            this.wSelect.$el.val(selVal).change();
+            this.wSelect.$el.val(selVal).trigger('change');
         },
 
         // help us set the proper widths based on given values (this way so we can add options on the fly one at a time)

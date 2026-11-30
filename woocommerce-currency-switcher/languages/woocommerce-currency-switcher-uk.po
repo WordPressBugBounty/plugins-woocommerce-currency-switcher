@@ -1,0 +1,2118 @@
+# Ukrainian translation of FOX - Currency Switcher Professional for WooCommerce.
+# This file is distributed under the same license as the plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: FOX - Currency Switcher Professional for WooCommerce 2.5.8\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/woocommerce-currency-switcher\n"
+"POT-Creation-Date: 2026-11-30T12:03:05+00:00\n"
+"PO-Revision-Date: 2026-11-30 12:41+0000\n"
+"Last-Translator: FOX team\n"
+"Language-Team: Ukrainian\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: FOX i18n build\n"
+"X-Domain: woocommerce-currency-switcher\n"
+
+#. Plugin Name of the plugin
+#: index.php
+msgid "FOX - Currency Switcher Professional for WooCommerce"
+msgstr "FOX - Currency Switcher Professional for WooCommerce"
+
+#. Plugin URI of the plugin
+#: index.php
+msgid "https://currency-switcher.com/"
+msgstr "https://currency-switcher.com/"
+
+#. Description of the plugin
+#: index.php
+msgid "Currency Switcher for WooCommerce that allows to the visitors and customers on your woocommerce store site switch currencies and optionally apply selected currency on checkout"
+msgstr "Перемикач валют для WooCommerce, який дозволяє відвідувачам і покупцям вашого магазину WooCommerce перемикати валюти та за потреби застосовувати вибрану валюту під час оформлення замовлення"
+
+#. Author of the plugin
+#: index.php
+msgid "realmag777"
+msgstr "realmag777"
+
+#. Author URI of the plugin
+#: index.php
+msgid "https://pluginus.net/"
+msgstr "https://pluginus.net/"
+
+#. translators: %1$s refers to the price. This string is meant to prefix another string below, e.g."$5 now, and $5 on March 15th each year"
+#: classes/compatibility/woocommerce_subscriptions.php:228
+#, php-format
+msgid "%1$s now, and "
+msgstr "%1$s зараз, а потім "
+
+#. translators: 1$: recurring amount string, 2$: day of the week (e.g."$10 every Wednesday").
+#: classes/compatibility/woocommerce_subscriptions.php:239
+#, php-format
+msgid "%1$s every %2$s"
+msgstr "%1$s щотижня (%2$s)"
+
+#. translators: 1$: recurring amount string, 2$: period, 3$: day of the week (e.g."$10 every 2nd week on Wednesday").
+#: classes/compatibility/woocommerce_subscriptions.php:244
+#, php-format
+msgid "%1$s every %2$s on %3$s"
+msgstr "%1$s кожні %2$s (%3$s)"
+
+#. translators: placeholder is recurring amount.
+#: classes/compatibility/woocommerce_subscriptions.php:257
+#, php-format
+msgid "%s on the last day of each month"
+msgstr "%s в останній день кожного місяця"
+
+#. translators: 1$: recurring amount, 2$: day of the month (e.g."23rd") (e.g."$5 every 23rd of each month").
+#: classes/compatibility/woocommerce_subscriptions.php:262
+#, php-format
+msgid "%1$s on the %2$s of each month"
+msgstr "%1$s %2$s числа кожного місяця"
+
+#. translators: 1$: recurring amount, 2$: interval (e.g."3rd") (e.g."$10 on the last day of every 3rd month").
+#: classes/compatibility/woocommerce_subscriptions.php:272
+#, php-format
+msgid "%1$s on the last day of every %2$s month"
+msgstr "%1$s в останній день кожного %2$s місяця"
+
+#. translators: 1$: <price> on the, 2$: <date> day of every, 3$: <interval> month (e.g."$10 on the 23rd day of every 2nd month").
+#: classes/compatibility/woocommerce_subscriptions.php:281
+#, php-format
+msgid "%1$s on the %2$s day of every %3$s month"
+msgstr "%1$s %2$s числа кожного %3$s місяця"
+
+#. translators: 1$: <price> on, 2$: <date>, 3$: <month> each year (e.g."$15 on March 15th each year").
+#: classes/compatibility/woocommerce_subscriptions.php:295
+#, php-format
+msgid "%1$s on %2$s %3$s each year"
+msgstr "%1$s %2$s %3$s щороку"
+
+#. translators: 1$: recurring amount, 2$: month (e.g."March"), 3$: day of the month (e.g."23rd").
+#: classes/compatibility/woocommerce_subscriptions.php:305
+#, php-format
+msgid "%1$s on %2$s %3$s every %4$s year"
+msgstr "%1$s %2$s %3$s кожен %4$s рік"
+
+#. translators: 1$: recurring amount, 2$: subscription period (e.g."month" or"3 months") (e.g."$15 / month" or"$15 every 2nd month").
+#: classes/compatibility/woocommerce_subscriptions.php:320
+#, php-format
+msgid "%1$s / %2$s"
+msgid_plural "%1$s every %2$s"
+msgstr[0] "%1$s / %2$s"
+msgstr[1] "%1$s кожні %2$s"
+msgstr[2] "%1$s кожні %2$s"
+
+#. translators: billing period (e.g."every week").
+#: classes/compatibility/woocommerce_subscriptions.php:332
+#, php-format
+msgid "every %s"
+msgstr "кожні %s"
+
+#. translators: 1$: subscription string (e.g."$10 up front then $5 on March 23rd every 3rd year"), 2$: length (e.g."4 years").
+#: classes/compatibility/woocommerce_subscriptions.php:344
+#, php-format
+msgid "%1$s for %2$s"
+msgstr "%1$s протягом %2$s"
+
+#. translators: 1$: subscription string (e.g."$15 on March 15th every 3 years for 6 years"), 2$: trial length (e.g.:"with 4 months free trial").
+#: classes/compatibility/woocommerce_subscriptions.php:351
+#, php-format
+msgid "%1$s with %2$s free trial"
+msgstr "%1$s з безкоштовним пробним періодом %2$s"
+
+#. translators: 1$: subscription string (e.g."$15 on March 15th every 3 years for 6 years with 2 months free trial"), 2$: signup fee price (e.g."and a $30 sign-up fee").
+#: classes/compatibility/woocommerce_subscriptions.php:358
+#, php-format
+msgid "%1$s and a %2$s sign-up fee"
+msgstr "%1$s і плата за реєстрацію %2$s"
+
+#. translators: %s is a currency or value.
+#: classes/fixed/fixed_shipping.php:30
+#, php-format
+msgid "Fixed cost %s"
+msgstr "Фіксована вартість %s"
+
+#: classes/fixed/fixed_shipping.php:32 classes/fixed/fixed_shipping_free.php:31 views/fixed/product_coupon_data.php:13 views/fixed/product_coupon_restriction_data.php:13 views/fixed/product_coupon_restriction_data.php:17 views/fixed/product_price_data.php:14 views/fixed/product_price_data.php:20 views/fixed/product_price_data.php:44 views/fixed/product_price_data.php:50 views/fixed/product_user_role_data.php:30 views/fixed/product_user_role_data.php:36
+msgid "auto"
+msgstr "автоматично"
+
+#. translators: %s is a currency or value.
+#: classes/fixed/fixed_shipping_free.php:29
+#, php-format
+msgid "Minimum order amount in %s"
+msgstr "Мінімальна сума замовлення в %s"
+
+#: classes/Rates/Aggregators/Bank_polskiRateProvider.php:15
+msgid "Bank Polski"
+msgstr "Bank Polski"
+
+#. translators: %s is an error message or value.
+#. translators: %s is a currency code or value.
+#: classes/Rates/Aggregators/Bank_polskiRateProvider.php:39 classes/Rates/Aggregators/Bank_polskiRateProvider.php:51 classes/Rates/Aggregators/BnmRateProvider.php:56 classes/Rates/Aggregators/CryptocompareRateProvider.php:36 classes/Rates/Aggregators/CurrencylayerRateProvider.php:44 classes/Rates/Aggregators/EcbRateProvider.php:34 classes/Rates/Aggregators/EcbRateProvider.php:50 classes/Rates/Aggregators/EcbRateProvider.php:64 classes/Rates/Aggregators/FixerRateProvider.php:46 classes/Rates/Aggregators/MnbRateProvider.php:51 classes/Rates/Aggregators/NatbankRateProvider.php:38 classes/Rates/Aggregators/NatbankRateProvider.php:62 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:46 classes/Rates/Aggregators/PrivatbankRateProvider.php:64 classes/Rates/Aggregators/PrivatbankRateProvider.php:78 classes/Rates/Aggregators/PrivatbankRateProvider.php:83 classes/Rates/Aggregators/PulseverityRateProvider.php:119 classes/Rates/Aggregators/RfRateProvider.php:59 classes/Rates/Aggregators/RfRateProvider.php:73 classes/Rates/Aggregators/RonRateProvider.php:40 classes/Rates/Aggregators/RonRateProvider.php:55 classes/Rates/Aggregators/RonRateProvider.php:71
+#, php-format
+msgid "no data for %s"
+msgstr "даних для %s немає"
+
+#: classes/Rates/Aggregators/Bank_polskiRateProvider.php:54 classes/Rates/Aggregators/BnmRateProvider.php:27 classes/Rates/Aggregators/BnmRateProvider.php:60 classes/Rates/Aggregators/CryptocompareRateProvider.php:39 classes/Rates/Aggregators/CurrencyapiRateProvider.php:46 classes/Rates/Aggregators/CurrencylayerRateProvider.php:48 classes/Rates/Aggregators/EcbRateProvider.php:23 classes/Rates/Aggregators/EcbRateProvider.php:67 classes/Rates/Aggregators/FixerRateProvider.php:50 classes/Rates/Aggregators/MnbRateProvider.php:54 classes/Rates/Aggregators/NatbankRateProvider.php:65 classes/Rates/Aggregators/NatbankRateProvider.php:68 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:50 classes/Rates/Aggregators/PrivatbankRateProvider.php:86 classes/Rates/Aggregators/RateProvider.php:52 classes/Rates/Aggregators/RfRateProvider.php:24 classes/Rates/Aggregators/RfRateProvider.php:76 classes/Rates/Aggregators/RonRateProvider.php:24 classes/Rates/Aggregators/RonRateProvider.php:74 classes/Rates/Aggregators/YahooRateProvider.php:62
+msgid "It looks like the aggregator server sent an incorrect response."
+msgstr "Схоже, сервер агрегатора надіслав некоректну відповідь."
+
+#: classes/Rates/Aggregators/BnmRateProvider.php:15
+msgid "Bnm"
+msgstr "Bnm"
+
+#: classes/Rates/Aggregators/CryptocompareRateProvider.php:15
+msgid "Crypto Compare"
+msgstr "Crypto Compare"
+
+#. translators: %s is an error message or value.
+#. translators: %s is a currency code or value.
+#: classes/Rates/Aggregators/CryptocompareRateProvider.php:29 classes/Rates/Aggregators/CurrencylayerRateProvider.php:41 classes/Rates/Aggregators/FixerRateProvider.php:38 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:39 classes/Rates/Aggregators/PulseverityRateProvider.php:102
+#, php-format
+msgid "Aggregator Error:%s"
+msgstr "Помилка агрегатора:%s"
+
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:15 classes/Rates/Aggregators/FixerRateProvider.php:16
+msgid "Currency API"
+msgstr "Currency API"
+
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:21 classes/Rates/Aggregators/CurrencylayerRateProvider.php:21 classes/Rates/Aggregators/FixerRateProvider.php:22 classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:21 classes/Rates/Aggregators/PulseverityRateProvider.php:35
+msgid "This aggregator requires a license code"
+msgstr "Цей агрегатор потребує ліцензійного коду"
+
+#. translators: %s is an error message or value.
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:40
+#, php-format
+msgid "Aggregator Error: %s"
+msgstr "Помилка агрегатора: %s"
+
+#: classes/Rates/Aggregators/CurrencyapiRateProvider.php:42
+msgid "Invalid API key or no data for these currencies:"
+msgstr "Недійсний ключ API або немає даних для цих валют:"
+
+#: classes/Rates/Aggregators/CurrencylayerRateProvider.php:15
+msgid "Currency layer"
+msgstr "Currency layer"
+
+#: classes/Rates/Aggregators/EcbRateProvider.php:10
+msgid "ECB"
+msgstr "ECB"
+
+#: classes/Rates/Aggregators/MnbRateProvider.php:14
+msgid "MNB"
+msgstr "MNB"
+
+#: classes/Rates/Aggregators/NatbankRateProvider.php:16
+msgid "National Bank"
+msgstr "National Bank"
+
+#: classes/Rates/Aggregators/OpenexchangeratesRateProvider.php:15
+msgid "Open Exchange Rates"
+msgstr "Open Exchange Rates"
+
+#: classes/Rates/Aggregators/PrivatbankRateProvider.php:16
+msgid "Private Bank"
+msgstr "Private Bank"
+
+#: classes/Rates/Aggregators/PulseverityRateProvider.php:22
+msgid "Pulse Verity"
+msgstr "Pulse Verity"
+
+#: classes/Rates/Aggregators/PulseverityRateProvider.php:30
+msgid "Pulse Verity works only with USD as the base currency"
+msgstr "Pulse Verity працює лише з USD як базовою валютою"
+
+#. translators: %s is a currency code.
+#: classes/Rates/Aggregators/PulseverityRateProvider.php:48
+#, php-format
+msgid "Pulse Verity provides crypto currencies only, %s is not a crypto currency"
+msgstr "Pulse Verity надає курси лише для криптовалют, %s не є криптовалютою"
+
+#: classes/Rates/Aggregators/RfRateProvider.php:15
+msgid "RF"
+msgstr "RF"
+
+#: classes/Rates/Aggregators/RonRateProvider.php:15
+msgid "Ron"
+msgstr "Ron"
+
+#: classes/Rates/Aggregators/YahooRateProvider.php:16
+msgid "Yahoo"
+msgstr "Yahoo"
+
+#: classes/Rates/Aggregators/YahooRateProvider.php:31 classes/Rates/Aggregators/YahooRateProvider.php:45 classes/Rates/Aggregators/YahooRateProvider.php:59
+msgid "There is no data for these currencies:"
+msgstr "Немає даних для цих валют:"
+
+#: classes/smart-designer.php:75
+msgid "Loading ..."
+msgstr "Завантаження ..."
+
+#: classes/smart-designer.php:76
+msgid "Loaded!"
+msgstr "Завантажено!"
+
+#: classes/smart-designer.php:77
+msgid "Something wrong!"
+msgstr "Щось не так!"
+
+#: classes/smart-designer.php:78
+msgid "saving ..."
+msgstr "Збереження ..."
+
+#: classes/smart-designer.php:79
+msgid "Saved!"
+msgstr "Збережено!"
+
+#: classes/smart-designer.php:80 classes/woocs.php:1353
+msgid "Are you sure?"
+msgstr "Ви впевнені?"
+
+#: classes/smart-designer.php:81
+msgid "Created!"
+msgstr "Створено!"
+
+#: classes/smart-designer.php:82
+msgid "Creating ..."
+msgstr "Створення ..."
+
+#: classes/smart-designer.php:83
+msgid "Select currency"
+msgstr "Виберіть валюту"
+
+#: classes/smart-designer.php:84 views/widgets/selector_form.php:12
+msgid "Width"
+msgstr "Ширина"
+
+#: classes/smart-designer.php:85
+msgid "Width 100%"
+msgstr "Ширина 100%"
+
+#: classes/smart-designer.php:86
+msgid "Scale"
+msgstr "Масштаб"
+
+#: classes/smart-designer.php:87
+msgid "Description font size"
+msgstr "Розмір шрифту опису"
+
+#: classes/smart-designer.php:88
+msgid "Show title"
+msgstr "Показувати назву"
+
+#: classes/smart-designer.php:89
+msgid "Title value"
+msgstr "Текст назви"
+
+#: classes/smart-designer.php:90
+msgid "Title font size"
+msgstr "Розмір шрифту назви"
+
+#: classes/smart-designer.php:91
+msgid "Title color"
+msgstr "Колір назви"
+
+#: classes/smart-designer.php:92
+msgid "Title font"
+msgstr "Шрифт назви"
+
+#: classes/smart-designer.php:93
+msgid "Border radius"
+msgstr "Радіус рамки"
+
+#: classes/smart-designer.php:94
+msgid "Border color"
+msgstr "Колір рамки"
+
+#: classes/smart-designer.php:95
+msgid "Show flag"
+msgstr "Показувати прапор"
+
+#: classes/smart-designer.php:96 views/widgets/selector_form.php:36
+msgid "Flag position"
+msgstr "Позиція прапора"
+
+#: classes/smart-designer.php:97
+msgid "Flag height"
+msgstr "Висота прапора"
+
+#: classes/smart-designer.php:98
+msgid "Flag vertical position"
+msgstr "Вертикальне положення прапора"
+
+#: classes/smart-designer.php:99
+msgid "Show description"
+msgstr "Показувати опис"
+
+#: classes/smart-designer.php:100
+msgid "Description color"
+msgstr "Колір опису"
+
+#: classes/smart-designer.php:101
+msgid "Description font"
+msgstr "Шрифт опису"
+
+#: classes/smart-designer.php:102
+msgid "Background color"
+msgstr "Колір фону"
+
+#: classes/smart-designer.php:103
+msgid "Pointer color"
+msgstr "Колір вказівника"
+
+#: classes/smart-designer.php:104
+msgid "Options divider color"
+msgstr "Колір роздільника пунктів"
+
+#: classes/smart-designer.php:105
+msgid "Options divider size"
+msgstr "Товщина роздільника пунктів"
+
+#: classes/smart-designer.php:106
+msgid "Border width"
+msgstr "Товщина рамки"
+
+#: classes/smart-designer.php:107
+msgid "Max open height"
+msgstr "Максимальна висота розкритого списку"
+
+#: classes/smart-designer.php:108
+msgid "Title Bold"
+msgstr "Жирна назва"
+
+#: classes/smart-designer.php:109
+msgid "Deleting ..."
+msgstr "Видалення ..."
+
+#: classes/smart-designer.php:110
+msgid "Deleted!"
+msgstr "Видалено!"
+
+#: classes/smart-designer.php:111 views/plugin_options_2.php:2296
+msgid "delete"
+msgstr "видалити"
+
+#: classes/smart-designer.php:112 views/plugin_options_2.php:2292
+msgid "edit"
+msgstr "редагувати"
+
+#: classes/smart-designer.php:113
+msgid "Use special keywords and their combination: __CODE__, __SIGN__, __DESCR__. Also you can use usual static text. Example: __CODE__ - __SIGN__"
+msgstr "Використовуйте спеціальні ключові слова та їх комбінації: __CODE__, __SIGN__, __DESCR__. Також ви можете використовувати звичайний статичний текст. Приклад: __CODE__ - __SIGN__"
+
+#: classes/smart-designer.php:114
+msgid "Currencies do not exist or are not visible. Please make them visible under Currencies → Visible and then click the Save button."
+msgstr "Валюти відсутні або приховані. Зробіть їх видимими в розділі «Валюти» → «Видима» та натисніть кнопку «Зберегти зміни»."
+
+#: classes/statistic.php:302
+msgid "Currencies popularity"
+msgstr "Популярність валют"
+
+#: classes/statistic.php:305
+msgid "Countries popularity"
+msgstr "Популярність країн"
+
+#: classes/widgets/widget-currency-converter.php:11 classes/widgets/widget-currency-converter.php:38
+msgid "WooCommerce Currency Converter"
+msgstr "Конвертер валют WooCommerce"
+
+#: classes/widgets/widget-currency-converter.php:14
+msgid "WooCommerce Currency Converter by realmag777"
+msgstr "Конвертер валют WooCommerce від realmag777"
+
+#: classes/widgets/widget-currency-rates.php:11 classes/widgets/widget-currency-rates.php:38
+msgid "WooCommerce Currency Rates"
+msgstr "Курси валют WooCommerce"
+
+#: classes/widgets/widget-currency-rates.php:14
+msgid "WooCommerce Currency Rates by realmag777"
+msgstr "Курси валют WooCommerce від realmag777"
+
+#: classes/widgets/widget-woocs-selector.php:9 classes/widgets/widget-woocs-selector.php:39
+msgid "FOX Currency Switcher"
+msgstr "Перемикач валют FOX"
+
+#: classes/widgets/widget-woocs-selector.php:12
+msgid "Currency Switcher for WooCommerce by realmag777"
+msgstr "Перемикач валют для WooCommerce від realmag777"
+
+#: classes/woocs.php:196
+msgid "EU countries"
+msgstr "країни ЄС"
+
+#: classes/woocs.php:918
+msgid "FOX Currency Options"
+msgstr "Параметри валют FOX"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:945
+#, php-format
+msgid "The following options affect how prices are displayed on the frontend. FOX - Currency Switcher Professional is activated. Set default currency %s please."
+msgstr "Наведені нижче параметри впливають на відображення цін на сайті. Плагін FOX - Currency Switcher Professional активовано. Будь ласка, задайте базову валюту %s."
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:945
+msgid "here"
+msgstr "тут"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:1094
+#, php-format
+msgid "Base currency of the site is: %s"
+msgstr "Базова валюта сайту: %s"
+
+#: classes/woocs.php:1193
+msgid "Settings"
+msgstr "Налаштування"
+
+#: classes/woocs.php:1194
+msgid "Documentation"
+msgstr "Документація"
+
+#: classes/woocs.php:1199
+msgid "Go Pro!"
+msgstr "Перейти на Pro!"
+
+#: classes/woocs.php:1268 classes/woocs.php:1270
+msgid "FOX Order Info"
+msgstr "Інформація FOX про замовлення"
+
+#: classes/woocs.php:1517
+msgid "loading"
+msgstr "завантаження"
+
+#: classes/woocs.php:1556 classes/woocs.php:1787 views/plugin_options_2.php:366 views/plugin_options_2.php:1988 views/plugin_options_2.php:2469 views/shortcodes/woocs_rates.php:66 views/shortcodes/woocs_rates.php:74
+msgid "Currency"
+msgstr "Валюта"
+
+#: classes/woocs.php:1565
+msgid "You do not have permission."
+msgstr "Ви не маєте дозволу."
+
+#: classes/woocs.php:1781
+msgid "Native WooCommerce price filter does not see data generated by this feature."
+msgstr "Стандартний фільтр цін WooCommerce не бачить даних, створених цією функцією."
+
+#: classes/woocs.php:1782
+msgid "Loading"
+msgstr "Завантаження"
+
+#: classes/woocs.php:1783
+msgid "Save changes please!"
+msgstr "Збережіть зміни, будь ласка!"
+
+#: classes/woocs.php:1784
+msgid "Set title!"
+msgstr "Вкажіть назву!"
+
+#: classes/woocs.php:1785
+msgid "Select flag for"
+msgstr "Виберіть прапор для"
+
+#: classes/woocs.php:1786
+msgid "Enter by hands or use this helper"
+msgstr "Введіть вручну або скористайтеся цим помічником"
+
+#: classes/woocs.php:1788 views/plugin_options_2.php:308
+msgid "Currency Wizard"
+msgstr "Майстер валют"
+
+#: classes/woocs.php:1789
+msgid "Installing"
+msgstr "Встановлення"
+
+#: classes/woocs.php:2678
+msgid "Current currency is:"
+msgstr "Поточна валюта:"
+
+#: classes/woocs.php:2738
+msgid "Wrong currency code"
+msgstr "Неправильний код валюти"
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:2762
+#, php-format
+msgid "Your country is: %s. (defined by woocommerce GeoIP functionality)"
+msgstr "Ваша країна: %s. (визначається функцією woocommerce GeoIP)"
+
+#: classes/woocs.php:2764
+msgid "Your country is not defined! Troubles with GeoIp service."
+msgstr "Ваша країна не визначена! Проблеми із сервісом GeoIp."
+
+#: classes/woocs.php:3277
+msgid "Total in basic currency: "
+msgstr "Разом у базовій валюті: "
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:3820
+#, php-format
+msgid "The maximum spend for this coupon is %s."
+msgstr "Максимальна сума оплати цим купоном становить %s."
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:3826
+#, php-format
+msgid "The minimum spend for this coupon is %s."
+msgstr "Мінімальна сума оплати цим купоном становить %s."
+
+#: classes/woocs.php:4495
+msgid "Not possible to change the order currency - the exchange rate of this order was not saved, so its amounts can not be recalculated. If you know the rate, set it in the rate update field below."
+msgstr "Неможливо змінити валюту замовлення: курс цього замовлення не було збережено, тому його суми не можна перерахувати. Якщо ви знаєте курс, вкажіть його в полі оновлення курсу нижче."
+
+#. translators: %s is a variable value.
+#: classes/woocs.php:5362
+#, php-format
+msgid "(Approx. %s)"
+msgstr "(Прибл. %s)"
+
+#: classes/woocs.php:5754
+msgid "change the rate and this description to the right values"
+msgstr "змініть курс і цей опис на правильні значення"
+
+#: classes/woocs.php:5995
+msgid "Recalculate all orders"
+msgstr "Перерахувати всі замовлення"
+
+#: classes/woocs.php:5995
+msgid "Recalculate all orders with basic currency. Recommended test this option on the clone of your site! Read the documentation of the plugin about it!"
+msgstr "Перерахувати всі замовлення в базову валюту. Рекомендуємо спершу перевірити цю функцію на копії вашого сайту! Прочитайте про це документацію плагіна!"
+
+#: classes/woocs.php:6123 classes/woocs.php:6205
+msgid "Security problem"
+msgstr "Проблема безпеки"
+
+#: classes/woocs.php:6131
+msgid "No such profile"
+msgstr "Немає такого профілю"
+
+#: classes/woocs.php:6134
+msgid "Profile is deleted"
+msgstr "Профіль видалено"
+
+#: classes/woocs.php:6216
+msgid "New profile"
+msgstr "Новий профіль"
+
+#: classes/woocs.php:6228
+msgid "is updated!"
+msgstr "оновлено!"
+
+#: classes/woocs.php:6232
+msgid "is added!"
+msgstr "додано!"
+
+#: classes/woocs.php:6302
+msgid "Later"
+msgstr "Пізніше"
+
+#: classes/woocs.php:6305
+msgid "Hi! Are you enjoying using "
+msgstr "Привіт! Вам подобається користуватися "
+
+#: classes/woocs.php:6307
+msgid "FOX - Currency Switcher Professional for WooCommerce?"
+msgstr "FOX - Currency Switcher Professional for WooCommerce?"
+
+#: classes/woocs.php:6310
+msgid "Yes, I love it"
+msgstr "Так, дуже подобається"
+
+#: classes/woocs.php:6310
+msgid "Not really..."
+msgstr "Не зовсім..."
+
+#: classes/woocs.php:6315
+msgid "That's awesome! Could you please do us a BIG favor and give it a 5-star rating on "
+msgstr "Чудово! Чи не могли б ви зробити нам ВЕЛИКУ ласку й поставити оцінку 5 зірок на "
+
+#: classes/woocs.php:6317
+msgid " to help us spread the word and boost our motivation?"
+msgstr " — так ви допоможете іншим дізнатися про плагін і додасте нам мотивації?"
+
+#: classes/woocs.php:6322
+msgid "Okay, you deserve it"
+msgstr "Гаразд, ви на це заслуговуєте"
+
+#: classes/woocs.php:6323
+msgid "Nope, maybe later"
+msgstr "Ні, можливо, пізніше"
+
+#: classes/woocs.php:6324
+msgid "I already did"
+msgstr "Уже зроблено"
+
+#: classes/woocs.php:6329
+msgid "We are sorry to hear you aren't enjoying FOX. We would love a chance to improve it. Could you take a minute and let us know what we can do better?"
+msgstr "Шкода, що FOX вам не подобається. Ми хотіли б його покращити. Чи могли б ви приділити хвилинку й розповісти, що ми можемо зробити краще?"
+
+#: classes/woocs.php:6331
+msgid "Give Feedback"
+msgstr "Залишити відгук"
+
+#: classes/woocs.php:6332
+msgid "No thanks"
+msgstr "Ні, дякую"
+
+#. translators: %1$s is the formatted order total, %2$s is the number of items.
+#: classes/woocs.php:6515
+#, php-format
+msgid "%1$s for %2$s item"
+msgid_plural "%1$s for %2$s items"
+msgstr[0] "%1$s за %2$s позицію"
+msgstr[1] "%1$s за %2$s позиції"
+msgstr[2] "%1$s за %2$s позицій"
+
+#: classes/woocs.php:6563
+msgid "Oh no! It looks like you are using two different currency switching plugins and this may lead to incorrect conversion and payment problems"
+msgstr "Отакої! Схоже, ви використовуєте два різні плагіни перемикання валют, що може призвести до неправильної конвертації та проблем з оплатою"
+
+#: classes/woocs.php:6567
+msgid "Incompatible plugin:"
+msgstr "Несумісний плагін:"
+
+#: classes/woocs.php:6574
+msgid "We strongly recommend disabling one of these plugins for stable operation of your site."
+msgstr "Для стабільної роботи сайту наполегливо рекомендуємо вимкнути один із цих плагінів."
+
+#: classes/woocs.php:6593 classes/woocs.php:6645
+msgid "Product not found"
+msgstr "Товар не знайдено"
+
+#: views/fixed/product_coupon_data.php:12
+msgid "Coupon amount"
+msgstr "Сума купону"
+
+#: views/fixed/product_coupon_data.php:18 views/fixed/product_coupon_restriction_data.php:22 views/fixed/product_price_data.php:25 views/fixed/product_price_data.php:55 views/fixed/product_user_role_data.php:41 views/plugin_options_2.php:2656 views/plugin_options_2.php:2657
+msgid "Remove"
+msgstr "Видалити"
+
+#: views/fixed/product_coupon_data.php:32
+msgid "The coupon fixed amount rules"
+msgstr "Правила фіксованої суми купона"
+
+#: views/fixed/product_coupon_data.php:43
+msgid "FOX - the coupon fixed amount"
+msgstr "FOX - фіксована сума купона"
+
+#: views/fixed/product_coupon_data.php:43
+msgid "Here you can set FIXED amount for the coupon for any currency you want. In the case of empty amount field recounting by rate will work!"
+msgstr "Тут ви можете встановити ФІКСОВАНУ суму купона для будь-якої потрібної валюти. Якщо поле суми порожнє, працюватиме перерахунок за курсом!"
+
+#: views/fixed/product_coupon_data.php:54 views/fixed/product_coupon_restriction_data.php:59 views/fixed/product_price_data.php:140
+msgid "Add"
+msgstr "Додати"
+
+#: views/fixed/product_coupon_data.php:55 views/fixed/product_coupon_restriction_data.php:60 views/fixed/product_price_data.php:141
+msgid "Add all"
+msgstr "Додати все"
+
+#: views/fixed/product_coupon_restriction_data.php:12
+msgid "Minimum spend"
+msgstr "Мінімальна витрата"
+
+#: views/fixed/product_coupon_restriction_data.php:16
+msgid "Maximum spend"
+msgstr "Максимальна витрата"
+
+#: views/fixed/product_coupon_restriction_data.php:36
+msgid "The coupon fixed Minimum and Maximum spend rules"
+msgstr "Правила фіксованої мінімальної та максимальної витрати для купона"
+
+#: views/fixed/product_coupon_restriction_data.php:48
+msgid "FOX - fixed Minimum and Maximum spend"
+msgstr "FOX - фіксована мінімальна та максимальна витрата"
+
+#: views/fixed/product_coupon_restriction_data.php:48
+msgid "Here you can set FIXED amount for the coupon for any the currency you want. In the case of empty amount field - will work recounting by rate!"
+msgstr "Тут ви можете встановити ФІКСОВАНУ суму купона для будь-якої потрібної валюти. Якщо поле суми порожнє, працюватиме перерахунок за курсом!"
+
+#: views/fixed/product_price_data.php:13 views/fixed/product_price_data.php:43 views/fixed/product_user_role_data.php:29
+msgid "Regular price"
+msgstr "Звичайна ціна"
+
+#: views/fixed/product_price_data.php:19 views/fixed/product_price_data.php:49 views/fixed/product_user_role_data.php:35
+msgid "Sale price"
+msgstr "Ціна зі знижкою"
+
+#: views/fixed/product_price_data.php:70
+msgid "select some countries"
+msgstr "виберіть країни"
+
+#: views/fixed/product_price_data.php:78 views/plugin_options_2.php:1854
+msgid "GeoIP profiles"
+msgstr "Профілі GeoIP"
+
+#: views/fixed/product_price_data.php:93
+msgid "Load countries from profile"
+msgstr "Завантажити країни з профілю"
+
+#: views/fixed/product_price_data.php:111
+msgid "The product fixed prices rules"
+msgstr "Правила фіксованих цін на товар"
+
+#: views/fixed/product_price_data.php:115
+msgid "The product custom GeoIP rules"
+msgstr "Власні правила GeoIP для товару"
+
+#: views/fixed/product_price_data.php:129
+msgid "FOX - the product fixed prices"
+msgstr "FOX - фіксовані ціни товару"
+
+#: views/fixed/product_price_data.php:129
+msgid "Here you can set FIXED price for the product for any the currency you want. In the case of empty amount field - will work recounting by rate!"
+msgstr "Тут ви можете встановити ФІКСОВАНУ ціну товару для будь-якої потрібної валюти. Якщо поле суми порожнє, працюватиме перерахунок за курсом!"
+
+#: views/fixed/product_price_data.php:165
+msgid "FOX - the product custom GeoIP rules"
+msgstr "FOX - власні правила GeoIP для товару"
+
+#: views/fixed/product_price_data.php:165
+msgid "Here you can set prices in the basic currency for different countries, and recount will be done relatively of this values. ATTENTION: fixed price has higher priority!"
+msgstr "Тут ви можете встановити ціни в базовій валюті для різних країн, і перерахунок виконуватиметься відносно цих значень. УВАГА: фіксована ціна має вищий пріоритет!"
+
+#: views/fixed/product_price_data.php:167 views/fixed/product_user_role_data.php:72
+msgid "Add group"
+msgstr "Додати групу"
+
+#: views/fixed/product_user_role_data.php:14
+msgid "The price based on user role"
+msgstr "Ціна залежно від ролі користувача"
+
+#: views/fixed/product_user_role_data.php:54
+msgid "select user role"
+msgstr "виберіть роль користувача"
+
+#: views/fixed/product_user_role_data.php:70
+msgid "FOX - the price based on user role"
+msgstr "FOX - ціна залежно від ролі користувача"
+
+#: views/fixed/product_user_role_data.php:70
+msgid "Gives ability to set different prices for each user role. Native WooCommerce price filter is blind for this data!"
+msgstr "Дає можливість встановлювати різні ціни для кожної ролі користувача. Стандартний фільтр цін WooCommerce не враховує ці дані!"
+
+#. translators: %s is a variable value.
+#: views/plugin_options_2.php:27
+#, php-format
+msgid "FOX - Currency Switcher Professional for WooCommerce %s"
+msgstr "FOX - Currency Switcher Professional for WooCommerce %s"
+
+#. translators: %s is plugin version
+#: views/plugin_options_2.php:41
+#, php-format
+msgid "Maintained for WooCommerce v.%s.x"
+msgstr "Підтримка WooCommerce v.%s.x"
+
+#. translators: %s is a variable value.
+#: views/plugin_options_2.php:214
+#, php-format
+msgid "Your version of WooCommerce plugin is too obsolete. Update minimum to %s version to avoid malfunctionality!"
+msgstr "Ваша версія плагіна WooCommerce застаріла. Оновіть її щонайменше до версії %s, щоб уникнути збоїв!"
+
+#: views/plugin_options_2.php:226
+msgid "Currencies"
+msgstr "Валюти"
+
+#: views/plugin_options_2.php:232
+msgid "Options"
+msgstr "Параметри"
+
+#: views/plugin_options_2.php:238
+msgid "Advanced"
+msgstr "Додатково"
+
+#: views/plugin_options_2.php:248
+msgid "Payments"
+msgstr "Платежі"
+
+#: views/plugin_options_2.php:259
+msgid "GeoIP"
+msgstr "GeoIP"
+
+#: views/plugin_options_2.php:268 views/plugin_options_2.php:1268 views/plugin_options_2.php:1279 views/plugin_options_2.php:1965
+msgid "Statistic"
+msgstr "Статистика"
+
+#: views/plugin_options_2.php:276
+msgid "Designer"
+msgstr "Конструктор"
+
+#: views/plugin_options_2.php:284 views/plugin_options_2.php:1464
+msgid "Side"
+msgstr "Бічний перемикач"
+
+#: views/plugin_options_2.php:291
+msgid "Help"
+msgstr "Довідка"
+
+#: views/plugin_options_2.php:304
+msgid "Prepend Currency"
+msgstr "Додати валюту на початок"
+
+#: views/plugin_options_2.php:305
+msgid "Update all rates"
+msgstr "Оновити всі курси"
+
+#: views/plugin_options_2.php:306
+msgid "Add custom currency symbols"
+msgstr "Додати власні символи валют"
+
+#: views/plugin_options_2.php:314
+msgid "Not styled drop-down"
+msgstr "Звичайний випадаючий список"
+
+#: views/plugin_options_2.php:315
+msgid "Style #1"
+msgstr "Стиль №1"
+
+#: views/plugin_options_2.php:316
+msgid "Style #2"
+msgstr "Стиль №2"
+
+#: views/plugin_options_2.php:317
+msgid "Style #3"
+msgstr "Стиль №3"
+
+#: views/plugin_options_2.php:318
+msgid "Flags (as images)"
+msgstr "Прапори (як зображення)"
+
+#: views/plugin_options_2.php:320
+msgid "ddslick drop-down"
+msgstr "Випадаючий список ddslick"
+
+#: views/plugin_options_2.php:321
+msgid "Chosen drop-down"
+msgstr "Випадаючий список Chosen"
+
+#: views/plugin_options_2.php:322
+msgid "Chosen dark drop-down"
+msgstr "Темний випадаючий список Chosen"
+
+#: views/plugin_options_2.php:323
+msgid "wSelect drop-down"
+msgstr "Випадаючий список wSelect"
+
+#: views/plugin_options_2.php:329
+msgid "How to display currency switcher (by default) on the site front. (NEW) Make your attention on skins with numbers - you can use them on the same page with different designs in shortcode [woocs] described in its attribute style and style number (see Codex page in Info Help tab)!"
+msgstr "Як відображати перемикач валют (за замовчуванням) на сайті. (НОВЕ) Зверніть увагу на скіни з номерами: їх можна використовувати на одній сторінці з різним оформленням у шорткоді [woocs] через атрибут style і номер стилю (див. сторінку Codex на вкладці «Довідка»)!"
+
+#: views/plugin_options_2.php:362 views/plugin_options_2.php:2442
+msgid "Basic"
+msgstr "Базова"
+
+#: views/plugin_options_2.php:363
+msgid "Move"
+msgstr "Перемістити"
+
+#: views/plugin_options_2.php:365 views/plugin_options_2.php:2323 views/plugin_options_2.php:2456 views/plugin_options_2.php:2465 views/shortcodes/woocs_rates.php:65 views/shortcodes/woocs_rates.php:73
+msgid "Flag"
+msgstr "Прапор"
+
+#: views/plugin_options_2.php:368 views/plugin_options_2.php:2481
+msgid "Position"
+msgstr "Позиція"
+
+#: views/plugin_options_2.php:369 views/plugin_options_2.php:2510
+msgid "Rate+%"
+msgstr "Курс+%"
+
+#: views/plugin_options_2.php:370 views/plugin_options_2.php:2536
+msgid "Rate floor/ceiling"
+msgstr "Нижня/верхня межа курсу"
+
+#: views/plugin_options_2.php:371 views/plugin_options_2.php:2563
+msgid "Decimal"
+msgstr "Знаки після коми"
+
+#: views/plugin_options_2.php:373 views/plugin_options_2.php:2585 views/plugin_options_2.php:2587
+msgid "Separators"
+msgstr "Роздільники"
+
+#: views/plugin_options_2.php:375 views/plugin_options_2.php:2617
+msgid "Visible"
+msgstr "Видима"
+
+#: views/plugin_options_2.php:376 views/plugin_options_2.php:2622
+msgid "Cents"
+msgstr "Копійки"
+
+#: views/plugin_options_2.php:377 views/plugin_options_2.php:506 views/plugin_options_2.php:524 views/plugin_options_2.php:542 views/plugin_options_2.php:565 views/plugin_options_2.php:583 views/plugin_options_2.php:601 views/plugin_options_2.php:638 views/plugin_options_2.php:774 views/plugin_options_2.php:792 views/plugin_options_2.php:810 views/plugin_options_2.php:828 views/plugin_options_2.php:846 views/plugin_options_2.php:864 views/plugin_options_2.php:882 views/plugin_options_2.php:900 views/plugin_options_2.php:918 views/plugin_options_2.php:938 views/plugin_options_2.php:956 views/plugin_options_2.php:974 views/plugin_options_2.php:992 views/plugin_options_2.php:1010 views/plugin_options_2.php:1043 views/plugin_options_2.php:1065 views/plugin_options_2.php:1090 views/plugin_options_2.php:1127 views/plugin_options_2.php:1149 views/plugin_options_2.php:1180 views/plugin_options_2.php:1202 views/plugin_options_2.php:1257 views/plugin_options_2.php:1286 views/plugin_options_2.php:1304 views/plugin_options_2.php:1321 views/plugin_options_2.php:1338 views/plugin_options_2.php:1353 views/plugin_options_2.php:1406 views/plugin_options_2.php:1449 views/plugin_options_2.php:1482 views/plugin_options_2.php:1507 views/plugin_options_2.php:1531 views/plugin_options_2.php:1556 views/plugin_options_2.php:1581 views/plugin_options_2.php:1606 views/plugin_options_2.php:1641 views/plugin_options_2.php:1663 views/plugin_options_2.php:1685 views/plugin_options_2.php:1713 views/plugin_options_2.php:2322 views/plugin_options_2.php:2652
+msgid "Description"
+msgstr "Опис"
+
+#: views/plugin_options_2.php:408
+msgid "Append Currency"
+msgstr "Додати валюту в кінець"
+
+#: views/plugin_options_2.php:410
+msgid "Read wiki about Currency Active codes  <-  Get right currencies codes here if you are not sure about it!"
+msgstr "Прочитайте у вікі про чинні коди валют  <-  Тут можна знайти правильні коди валют, якщо ви не впевнені!"
+
+#: views/plugin_options_2.php:432
+msgid "Install your own set of selected currencies in one click! Also you can install from here only one selected currency. Remember: if you not found currency you need here - you can always add it by hands using Prepend/Append Currency button! If you do not like preselected currency symbols you can always add your own in tab Options."
+msgstr "Встановіть свій власний набір вибраних валют в один клік! Також звідси можна встановити лише одну вибрану валюту. Пам'ятайте: якщо ви не знайшли тут потрібну валюту, ви завжди можете додати її вручну кнопкою «Додати валюту на початок» або «Додати валюту в кінець»! Якщо вам не подобаються попередньо вибрані символи валют, ви завжди можете додати свої власні на вкладці «Параметри»."
+
+#: views/plugin_options_2.php:453
+msgid "Install selected currencies"
+msgstr "Встановити вибрані валюти"
+
+#: views/plugin_options_2.php:463
+msgid "Install your own set of selected currencies in one click. Disabled in free version as has no sense because of 2 currencies limitation."
+msgstr "Встановіть власний набір вибраних валют в один клік. Вимкнено у безкоштовній версії, оскільки не має сенсу через обмеження на 2 валюти."
+
+#: views/plugin_options_2.php:498 views/plugin_options_2.php:516 views/plugin_options_2.php:534 views/plugin_options_2.php:557 views/plugin_options_2.php:575 views/plugin_options_2.php:593 views/plugin_options_2.php:611 views/plugin_options_2.php:766 views/plugin_options_2.php:784 views/plugin_options_2.php:802 views/plugin_options_2.php:820 views/plugin_options_2.php:838 views/plugin_options_2.php:856 views/plugin_options_2.php:874 views/plugin_options_2.php:892 views/plugin_options_2.php:910 views/plugin_options_2.php:930 views/plugin_options_2.php:948 views/plugin_options_2.php:966 views/plugin_options_2.php:984 views/plugin_options_2.php:1002 views/plugin_options_2.php:1020 views/plugin_options_2.php:1063 views/plugin_options_2.php:1071 views/plugin_options_2.php:1104 views/plugin_options_2.php:1141 views/plugin_options_2.php:1172 views/plugin_options_2.php:1194 views/plugin_options_2.php:1212 views/plugin_options_2.php:1232 views/plugin_options_2.php:1267 views/plugin_options_2.php:1296 views/plugin_options_2.php:1313 views/plugin_options_2.php:1330 views/plugin_options_2.php:1347 views/plugin_options_2.php:1387 views/plugin_options_2.php:1420 views/plugin_options_2.php:1463 views/plugin_options_2.php:1496 views/plugin_options_2.php:1520 views/plugin_options_2.php:1545 views/plugin_options_2.php:1570 views/plugin_options_2.php:1595 views/plugin_options_2.php:1620 views/plugin_options_2.php:1655 views/plugin_options_2.php:1677 views/plugin_options_2.php:1711
+msgid "Option"
+msgstr "Параметр"
+
+#: views/plugin_options_2.php:499
+msgid "Welcome currency"
+msgstr "Початкова валюта"
+
+#: views/plugin_options_2.php:501 views/plugin_options_2.php:519 views/plugin_options_2.php:537 views/plugin_options_2.php:560 views/plugin_options_2.php:578 views/plugin_options_2.php:596 views/plugin_options_2.php:614 views/plugin_options_2.php:769 views/plugin_options_2.php:787 views/plugin_options_2.php:805 views/plugin_options_2.php:823 views/plugin_options_2.php:841 views/plugin_options_2.php:859 views/plugin_options_2.php:877 views/plugin_options_2.php:895 views/plugin_options_2.php:913 views/plugin_options_2.php:933 views/plugin_options_2.php:951 views/plugin_options_2.php:969 views/plugin_options_2.php:987 views/plugin_options_2.php:1005 views/plugin_options_2.php:1023 views/plugin_options_2.php:1064 views/plugin_options_2.php:1074 views/plugin_options_2.php:1107 views/plugin_options_2.php:1144 views/plugin_options_2.php:1175 views/plugin_options_2.php:1197 views/plugin_options_2.php:1215 views/plugin_options_2.php:1235 views/plugin_options_2.php:1270 views/plugin_options_2.php:1299 views/plugin_options_2.php:1316 views/plugin_options_2.php:1333 views/plugin_options_2.php:1350 views/plugin_options_2.php:1390 views/plugin_options_2.php:1423 views/plugin_options_2.php:1466 views/plugin_options_2.php:1499 views/plugin_options_2.php:1523 views/plugin_options_2.php:1548 views/plugin_options_2.php:1573 views/plugin_options_2.php:1598 views/plugin_options_2.php:1623 views/plugin_options_2.php:1658 views/plugin_options_2.php:1680 views/plugin_options_2.php:1712
+msgid "Status"
+msgstr "Статус"
+
+#: views/plugin_options_2.php:509
+msgid "In which currency to show prices for first visit of your customer on your site. Do not do it by private currency to avoid logic mess!"
+msgstr "У якій валюті показувати ціни під час першого візиту покупця на ваш сайт. Не вибирайте приховану валюту, щоб уникнути логічної плутанини!"
+
+#: views/plugin_options_2.php:517
+msgid "Currency aggregator"
+msgstr "Агрегатор курсів валют"
+
+#: views/plugin_options_2.php:527
+msgid "Currency aggregators. Note: If you know aggregator which not is represented in FOX write request on support please with suggestion to add it!"
+msgstr "Агрегатори курсів валют. Примітка: якщо ви знаєте агрегатор, якого немає у FOX, напишіть, будь ласка, запит у підтримку з пропозицією його додати!"
+
+#: views/plugin_options_2.php:535
+msgid "Aggregator API key"
+msgstr "Ключ API агрегатора"
+
+#: views/plugin_options_2.php:545
+msgid "Some aggregators are required an API key."
+msgstr "Деякі агрегатори потребують ключа API."
+
+#: views/plugin_options_2.php:545
+msgid "Get free API keys:"
+msgstr "Отримайте безкоштовні ключі API:"
+
+#: views/plugin_options_2.php:545
+msgid "The Free Currency Converter"
+msgstr "The Free Currency Converter"
+
+#: views/plugin_options_2.php:558
+msgid "Currency storage"
+msgstr "Сховище вибраної валюти"
+
+#: views/plugin_options_2.php:568
+msgid "In some servers there are troubles with sessions, and after currency selecting it reset to welcome currency or geo ip currency. In such cases use transient storage. If it is possible on your hosting use Memcached or Redis!"
+msgstr "На деяких серверах виникають проблеми із сесіями, і після вибору валюти вона скидається до початкової валюти або валюти за GeoIP. У таких випадках використовуйте сховище тимчасових даних (transient). Якщо ваш хостинг це дозволяє, використовуйте Memcached або Redis!"
+
+#: views/plugin_options_2.php:576
+msgid "Storage server"
+msgstr "Сервер сховища"
+
+#: views/plugin_options_2.php:586
+msgid "Server or socket for: memcached or redis. Usually is localhost. Read your hosting documentation about what host to use for memcached or redis."
+msgstr "Сервер або сокет для: memcached або redis. Зазвичай це localhost. Який хост використовувати для memcached або redis, дізнайтеся з документації вашого хостингу."
+
+#: views/plugin_options_2.php:594
+msgid "Storage port"
+msgstr "Порт сховища"
+
+#: views/plugin_options_2.php:604
+msgid "Port for: memcached or redis. Usually for memcached port is 11211, for redis port is 6379. Read your hosting documentation about what port to use for memcached or redis."
+msgstr "Порт для: memcached або redis. Зазвичай для memcached це порт 11211, для redis — порт 6379. Який порт використовувати для memcached або redis, дізнайтеся з документації вашого хостингу."
+
+#: views/plugin_options_2.php:612
+msgid "Rate auto update"
+msgstr "Автооновлення курсів"
+
+#: views/plugin_options_2.php:619
+msgid "no auto update"
+msgstr "без автооновлення"
+
+#: views/plugin_options_2.php:620
+msgid "hourly"
+msgstr "щогодини"
+
+#: views/plugin_options_2.php:621
+msgid "twicedaily"
+msgstr "двічі на день"
+
+#: views/plugin_options_2.php:622
+msgid "daily"
+msgstr "щодня"
+
+#: views/plugin_options_2.php:623
+msgid "weekly"
+msgstr "щотижня"
+
+#: views/plugin_options_2.php:624
+msgid "monthly"
+msgstr "щомісячно"
+
+#: views/plugin_options_2.php:625
+msgid "special: every 2 hours"
+msgstr "спеціальний: кожні 2 години"
+
+#: views/plugin_options_2.php:626
+msgid "special: each 45 minutes"
+msgstr "спеціальний: кожні 45 хвилин"
+
+#: views/plugin_options_2.php:627
+msgid "special: each 30 minutes"
+msgstr "спеціальний: кожні 30 хвилин"
+
+#: views/plugin_options_2.php:628
+msgid "special: each 15 minutes"
+msgstr "спеціальний: кожні 15 хвилин"
+
+#: views/plugin_options_2.php:629
+msgid "special: each 5 minutes"
+msgstr "спеціальний: кожні 5 хвилин"
+
+#: views/plugin_options_2.php:630
+msgid "special: each minute"
+msgstr "спеціальний: щохвилини"
+
+#: views/plugin_options_2.php:641
+msgid "Currencies rate auto update by WordPress cron."
+msgstr "Автоматичне оновлення курсів валют за допомогою WordPress cron."
+
+#: views/plugin_options_2.php:660
+msgid "less than a second"
+msgstr "менше секунди"
+
+#: views/plugin_options_2.php:700
+msgid "Scheduler:"
+msgstr "Планувальник:"
+
+#: views/plugin_options_2.php:702
+msgid "no schedule stored yet. Select an interval above and press Save."
+msgstr "розклад ще не збережено. Виберіть інтервал вище й натисніть «Зберегти зміни»."
+
+#: views/plugin_options_2.php:716
+msgid "Last run:"
+msgstr "Останній запуск:"
+
+#: views/plugin_options_2.php:721
+#, php-format
+msgid "%s ago"
+msgstr "%s тому"
+
+#: views/plugin_options_2.php:724
+msgid "never"
+msgstr "ніколи"
+
+#: views/plugin_options_2.php:730
+msgid "Next run:"
+msgstr "Наступний запуск:"
+
+#: views/plugin_options_2.php:735
+#, php-format
+msgid "overdue by %s, waiting for the next request that loads WordPress"
+msgstr "прострочено на %s, очікується наступний запит, який завантажить WordPress"
+
+#: views/plugin_options_2.php:737
+#, php-format
+msgid "in %s"
+msgstr "через %s"
+
+#: views/plugin_options_2.php:743
+msgid "Interval:"
+msgstr "Інтервал:"
+
+#: views/plugin_options_2.php:751
+msgid "Times are shown in the timezone configured in WordPress settings."
+msgstr "Час показано в часовому поясі, заданому в налаштуваннях WordPress."
+
+#: views/plugin_options_2.php:767
+msgid "Custom currency symbols"
+msgstr "Власні символи валют"
+
+#: views/plugin_options_2.php:777
+msgid "Add your custom currencies symbols in your shop. Example: $USD,AAA,AUD$,DDD,X - separated by commas"
+msgstr "Додайте власні символи валют у свій магазин. Приклад: $USD,AAA,AUD$,DDD,X - через кому"
+
+#: views/plugin_options_2.php:785
+msgid "Custom price format"
+msgstr "Власний формат ціни"
+
+#: views/plugin_options_2.php:795
+msgid "Set your format how to display price on front. Use keys: __CODE__,__PRICE__. Leave it empty to use default format. Example: __PRICE__ (__CODE__)"
+msgstr "Задайте формат відображення ціни на сайті. Використовуйте ключі: __CODE__,__PRICE__. Залиште поле порожнім, щоб використовувати формат за замовчуванням. Приклад: __PRICE__ (__CODE__)"
+
+#: views/plugin_options_2.php:803
+msgid "Prices without cents"
+msgstr "Ціни без копійок"
+
+#: views/plugin_options_2.php:813
+msgid "Recounts prices without cents everywhere like in JPY and TWD which by its nature have not cents. Use comma. Example: UAH,RUB. Test it for checkout after setup!"
+msgstr "Перераховує ціни без копійок усюди, як для JPY і TWD, які за своєю природою не мають копійок. Перелічіть через кому. Приклад: UAH,RUB. Після налаштування перевірте це на сторінці оформлення замовлення!"
+
+#: views/plugin_options_2.php:821
+msgid "Show flags by default"
+msgstr "Показувати прапори за замовчуванням"
+
+#: views/plugin_options_2.php:831
+msgid "Show / Hide flags on the front drop-down"
+msgstr "Показувати / приховувати прапори у випадаючому списку на сайті"
+
+#: views/plugin_options_2.php:839
+msgid "No GET data in link"
+msgstr "Без даних GET у посиланні"
+
+#: views/plugin_options_2.php:849
+msgid "Switches currency without GET parameters (?currency=USD) in the link"
+msgstr "Перемикає валюту без параметрів GET (?currency=USD) у посиланні"
+
+#: views/plugin_options_2.php:857
+msgid "Show currency symbols"
+msgstr "Показувати символи валют"
+
+#: views/plugin_options_2.php:867
+msgid "Show or hide money symbols on the site front drop-down"
+msgstr "Показувати або приховувати символи валют у випадаючому списку на сайті"
+
+#: views/plugin_options_2.php:875
+msgid "Show price info icon"
+msgstr "Показувати іконку інформації про ціну"
+
+#: views/plugin_options_2.php:885
+msgid "Show info icon near the price of the product which while its under hover shows prices of products in all currencies"
+msgstr "Показувати поруч із ціною товару іконку, при наведенні на яку відображається ціна товару в усіх валютах"
+
+#: views/plugin_options_2.php:893
+msgid "Email notice about \"Rate auto update\" results"
+msgstr "Сповіщення електронною поштою про результати «Автооновлення курсів»"
+
+#: views/plugin_options_2.php:903
+msgid "After cron done its job - new currency rates will be sent on the site admin email. ATTENTION: if you not got emails - it is mean that PHP function mail() doesnt work on your server or sending emails by this function is locked."
+msgstr "Після того як cron виконає свою роботу, нові курси валют буде надіслано на електронну пошту адміністратора сайту. УВАГА: якщо ви не отримуєте листів, це означає, що функція PHP mail() не працює на вашому сервері або надсилання листів через неї заблоковано."
+
+#: views/plugin_options_2.php:911
+msgid "Hide switcher on checkout page"
+msgstr "Приховувати перемикач на сторінці оформлення замовлення"
+
+#: views/plugin_options_2.php:921
+msgid "Hide switcher on the checkout page, if it is necessary."
+msgstr "Приховує перемикач на сторінці оформлення замовлення, якщо це потрібно."
+
+#: views/plugin_options_2.php:931
+msgid "Show approximate amount"
+msgstr "Показувати приблизну суму"
+
+#: views/plugin_options_2.php:941
+msgid "Show approximate amount on the checkout page and the cart page with currency of user defined by IP in the GeoIp rules tab. Works only with the currencies rates data and NOT with: fixed prices rules, geo rules."
+msgstr "Показувати приблизну суму на сторінках оформлення замовлення та кошика у валюті користувача, визначеній за IP на вкладці правил GeoIp. Працює лише з даними курсів валют і НЕ працює з правилами фіксованих цін і правилами GeoIP."
+
+#: views/plugin_options_2.php:949
+msgid "Show approx. price"
+msgstr "Показувати приблизну ціну"
+
+#: views/plugin_options_2.php:959
+msgid "Show approximate price on the shop page and the product single page with currency of user defined by IP in the GeoIp rules tab. Works only with currencies rates data and NOT with: fixed prices rules, geo rules."
+msgstr "Показувати приблизну ціну на сторінці магазину та на сторінці товару у валюті користувача, визначеній за IP на вкладці правил GeoIp. Працює лише з даними курсів валют і НЕ працює з правилами фіксованих цін і правилами GeoIP."
+
+#: views/plugin_options_2.php:967
+msgid "I am using cache plugin on my site"
+msgstr "Я використовую плагін кешування на своєму сайті"
+
+#: views/plugin_options_2.php:977
+msgid "Set Yes here ONLY if you are REALLY use cache plugin for your site, for example like Super cache or Hiper cache (doesn matter). + Set \"Custom price format\", for example: __PRICE__ (__CODE__). After enabling this feature - clean your cache to make it works. It will allow show prices in selected currency on all pages of site. Fee for this feature - additional AJAX queries for products prices redrawing."
+msgstr "Вибирайте тут «Так», ЛИШЕ якщо ви ДІЙСНО використовуєте плагін кешування на своєму сайті, наприклад Super cache або Hiper cache (неважливо який). + Задайте «Власний формат ціни», наприклад: __PRICE__ (__CODE__). Після ввімкнення цієї функції очистіть кеш, щоб вона запрацювала. Це дозволить показувати ціни у вибраній валюті на всіх сторінках сайту. Плата за цю функцію — додаткові AJAX-запити для перемальовування цін товарів."
+
+#: views/plugin_options_2.php:985
+msgid "Prices preloader"
+msgstr "Індикатор завантаження цін"
+
+#: views/plugin_options_2.php:995
+msgid "For ajax  redraw."
+msgstr "Для перемальовування через AJAX."
+
+#: views/plugin_options_2.php:1003
+msgid "Show options button on top admin bar."
+msgstr "Показувати кнопку параметрів на верхній панелі адміністратора."
+
+#: views/plugin_options_2.php:1013
+msgid "Show FOX options button on top admin bar for quick access. Very handy for active work. Visible for site administrators only!"
+msgstr "Показувати кнопку параметрів FOX на верхній панелі адміністратора для швидкого доступу. Дуже зручно для активної роботи. Видно лише адміністраторам сайту!"
+
+#: views/plugin_options_2.php:1021
+msgid "Disable on pages"
+msgstr "Вимкнути на сторінках"
+
+#: views/plugin_options_2.php:1027
+msgid "Direct use"
+msgstr "Пряме застосування"
+
+#: views/plugin_options_2.php:1028
+msgid "Reverse use"
+msgstr "Зворотне застосування"
+
+#: views/plugin_options_2.php:1035
+msgid "Reverse this option"
+msgstr "Інвертувати цей параметр"
+
+#: views/plugin_options_2.php:1046
+msgid "Disabling or Enabling FOX on the described pages only. Use comma and pages slugs. Example: blog,account"
+msgstr "Вимкнення або ввімкнення FOX лише на вказаних сторінках. Перелічіть слаги сторінок через кому. Приклад: blog,account"
+
+#: views/plugin_options_2.php:1072 views/plugin_options_2.php:1083
+msgid "Is multiple allowed"
+msgstr "Оплата у вибраній валюті"
+
+#: views/plugin_options_2.php:1078 views/plugin_options_2.php:1274
+msgid "No"
+msgstr "Ні"
+
+#: views/plugin_options_2.php:1079 views/plugin_options_2.php:1275
+msgid "Yes"
+msgstr "Так"
+
+#: views/plugin_options_2.php:1093
+msgid "Customer will pay using selected currency (Yes) or using default currency (No)."
+msgstr "Покупець платить у вибраній валюті (Так) або в базовій валюті (Ні)."
+
+#: views/plugin_options_2.php:1105
+msgid "Individual fixed prices rules for each product"
+msgstr "Індивідуальні правила фіксованих цін на кожен товар"
+
+#: views/plugin_options_2.php:1118 views/plugin_options_2.php:1243
+msgid "Watch video instructions"
+msgstr "Перегляньте відеоінструкції"
+
+#: views/plugin_options_2.php:1130
+msgid "You will be able to set FIXED prices for simple and variable products. ATTENTION: 'Is multiple allowed' should be enabled!"
+msgstr "Ви зможете встановити ФІКСОВАНІ ціни для простих і варіативних товарів. УВАГА: має бути ввімкнено «Оплата у вибраній валюті»!"
+
+#: views/plugin_options_2.php:1142
+msgid "Checkout by GeoIP rules"
+msgstr "Оформлення замовлення за правилами GeoIP"
+
+#: views/plugin_options_2.php:1152
+msgid "Forces the customers to pay on checkout page by the rules defined in [GeoIP rules] tab. ATTENTION: this feature has logical sense if you enabled [Enable fixed pricing] and also set fixed prices rules to the products in different currencies!"
+msgstr "Змушує покупців оплачувати на сторінці оформлення замовлення за правилами, визначеними на вкладці [Правила GeoIP]. УВАГА: ця функція має сенс, якщо ви ввімкнули [Увімкнути фіксовані ціни] і також задали правила фіксованих цін для товарів у різних валютах!"
+
+#. translators: %s is a variable value.
+#: views/plugin_options_2.php:1156
+#, php-format
+msgid "Your country is: %s"
+msgstr "Ваша країна: %s"
+
+#: views/plugin_options_2.php:1158
+msgid "Your country is not defined! Troubles with internet connection or GeoIp service."
+msgstr "Ваша країна не визначена! Проблеми з підключенням до інтернету або із сервісом GeoIp."
+
+#: views/plugin_options_2.php:1173
+msgid "Individual fixed amount for coupon"
+msgstr "Індивідуальна фіксована сума купона"
+
+#: views/plugin_options_2.php:1183
+msgid "You will be able to set FIXED amount for coupon for each currency. ATTENTION: 'Is multiple allowed' should be enabled!"
+msgstr "Ви зможете встановити ФІКСОВАНУ суму купона для кожної валюти. УВАГА: має бути ввімкнено «Оплата у вибраній валюті»!"
+
+#: views/plugin_options_2.php:1195
+msgid "Individual fixed amount for shipping"
+msgstr "Індивідуальна фіксована сума для доставки"
+
+#: views/plugin_options_2.php:1205
+msgid "You will be able to set FIXED amount for each currency for free and all another shipping ways. ATTENTION: 'Is multiple allowed' should be enabled!"
+msgstr "Ви зможете встановити ФІКСОВАНУ суму для кожної валюти для безкоштовної доставки та всіх інших способів доставки. УВАГА: має бути ввімкнено «Оплата у вибраній валюті»!"
+
+#: views/plugin_options_2.php:1213
+msgid "Individual prices based on user role"
+msgstr "Індивідуальні ціни залежно від ролі користувача"
+
+#: views/plugin_options_2.php:1223
+msgid "Gives ability to set different prices for each user role"
+msgstr "Дає можливість встановлювати різні ціни для кожної ролі користувача"
+
+#: views/plugin_options_2.php:1233
+msgid "Individual GeoIP rules for each product"
+msgstr "Індивідуальні правила GeoIP для кожного товару"
+
+#: views/plugin_options_2.php:1249
+msgid "a hint"
+msgstr "підказка"
+
+#: views/plugin_options_2.php:1260
+msgid "You will be able to set different prices for each product (in BASIC currency) for different countries"
+msgstr "Ви зможете встановити різні ціни на кожен товар (у базовій валюті) для різних країн"
+
+#: views/plugin_options_2.php:1289
+msgid "Collect currencies switching statistic for business purposes. No any private data of customers collects, only currency, country and time of switching. Also statistic for order currencies is there."
+msgstr "Збирайте статистику перемикання валют для комерційних цілей. Жодні приватні дані покупців не збираються, лише валюта, країна та час перемикання. Також є статистика за валютами замовлень."
+
+#: views/plugin_options_2.php:1297 views/plugin_options_2.php:1705
+msgid "Payments rules"
+msgstr "Правила платежів"
+
+#: views/plugin_options_2.php:1307
+msgid "Hide or show payments systems on checkout page depending of the current currency"
+msgstr "Приховувати або показувати способи оплати на сторінці оформлення замовлення залежно від поточної валюти"
+
+#: views/plugin_options_2.php:1314
+msgid "Disable [reset currency] for bots"
+msgstr "Вимкнути [скидання валюти] для ботів"
+
+#: views/plugin_options_2.php:1324
+msgid "By default, the plugin switches to the base currency for bots that crawl the site. This setting can disable this behavior. If you need let bots see prices in shop basic currency do NOT activate this option. If to enable this option, will work for bots such options as welcome currency and geo ip options, but this need in specific situations"
+msgstr "За замовчуванням плагін перемикає ботів, які сканують сайт, на базову валюту. Цей параметр дозволяє вимкнути таку поведінку. Якщо потрібно, щоб боти бачили ціни в базовій валюті магазину, НЕ вмикайте цей параметр. Якщо його ввімкнути, для ботів працюватимуть такі параметри, як початкова валюта та GeoIP, але це потрібно лише в окремих ситуаціях"
+
+#: views/plugin_options_2.php:1331
+msgid "Selected currency in Schema.org"
+msgstr "Вибрана валюта в Schema.org"
+
+#: views/plugin_options_2.php:1341
+msgid "By default, product price fields in schema.org are displayed in the base currency. Activate this option so that the prices are displayed in the selected currency (for example scanning using GET params in the link)"
+msgstr "За замовчуванням поля ціни товару в schema.org відображаються в базовій валюті. Увімкніть цей параметр, щоб ціни відображалися у вибраній валюті (наприклад, під час сканування з параметрами GET у посиланні)"
+
+#: views/plugin_options_2.php:1348
+msgid "Notes*"
+msgstr "Примітки*"
+
+#: views/plugin_options_2.php:1356
+msgid "Native WooCommerce price filter is blind for all data generated by marked features"
+msgstr "Стандартний фільтр цін WooCommerce не враховує жодних даних, створених позначеними функціями"
+
+#: views/plugin_options_2.php:1374
+msgid "Side switcher"
+msgstr "Бічний перемикач"
+
+#: views/plugin_options_2.php:1388
+msgid "Enable / Disable"
+msgstr "Увімкнути / Вимкнути"
+
+#: views/plugin_options_2.php:1409
+msgid "Enable / Disable the side currency switcher on your site"
+msgstr "Увімкніть / вимкніть бічний перемикач валют на вашому сайті"
+
+#: views/plugin_options_2.php:1421
+msgid "Skin"
+msgstr "Скін"
+
+#: views/plugin_options_2.php:1427
+msgid "Classic blocks"
+msgstr "Класичні блоки"
+
+#: views/plugin_options_2.php:1428
+msgid "Roll blocks"
+msgstr "Блоки, що розгортаються"
+
+#: views/plugin_options_2.php:1429
+msgid "Round select"
+msgstr "Круглий список"
+
+#: views/plugin_options_2.php:1434
+msgid "Choice skin"
+msgstr "Виберіть скін"
+
+#: views/plugin_options_2.php:1444
+msgid "enter roll width"
+msgstr "введіть ширину розгортання"
+
+#: views/plugin_options_2.php:1452
+msgid "Style of the switcher on the site front (px)"
+msgstr "Стиль перемикача на сайті (px)"
+
+#: views/plugin_options_2.php:1470
+msgid "Left"
+msgstr "Ліворуч"
+
+#: views/plugin_options_2.php:1471
+msgid "Right"
+msgstr "Праворуч"
+
+#: views/plugin_options_2.php:1475
+msgid "Choice side"
+msgstr "Виберіть сторону"
+
+#: views/plugin_options_2.php:1485
+msgid "The side where the switcher is be placed"
+msgstr "Сторона, де розміщується перемикач"
+
+#: views/plugin_options_2.php:1497
+msgid "Top margin"
+msgstr "Відступ зверху"
+
+#: views/plugin_options_2.php:1510
+msgid "Distance from the top of the screen to the switcher html block. You can set in px or in %. Example 1: 100px. Example 2: 10%."
+msgstr "Відстань від верху екрана до HTML-блоку перемикача. Можна задати в px або в %. Приклад 1: 100px. Приклад 2: 10%."
+
+#: views/plugin_options_2.php:1521
+msgid "Basic field(s)"
+msgstr "Основні поля"
+
+#: views/plugin_options_2.php:1534
+msgid "What content to show in the switcher after the site page loading. Variants:  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+msgstr "Який вміст показувати в перемикачі після завантаження сторінки сайту. Варіанти:  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+
+#: views/plugin_options_2.php:1546
+msgid "Hover field(s)"
+msgstr "Поля при наведенні"
+
+#: views/plugin_options_2.php:1559
+msgid "What content to show in the switcher after mouse hover on any currency there. Variants:  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+msgstr "Який вміст показувати в перемикачі після наведення курсору миші на будь-яку валюту в ньому. Варіанти:  __CODE__ __FLAG___ __SIGN__ __DESCR__"
+
+#: views/plugin_options_2.php:1571
+msgid "Show on the pages"
+msgstr "Показувати на сторінках"
+
+#: views/plugin_options_2.php:1584
+msgid "Where on the site the switcher should be visible. If any value is presented here switcher will be hidden on all another pages which not presented in this field. You can use pages IDs using comma, example: 28,34,232. Also you can use special words as: product, shop, checkout, front_page, woocommerce"
+msgstr "Де на сайті має бути видно перемикач. Якщо тут вказано будь-яке значення, перемикач буде приховано на всіх інших сторінках, не вказаних у цьому полі. Можна використовувати ID сторінок через кому, наприклад: 28,34,232. Також можна використовувати спеціальні слова: product, shop, checkout, front_page, woocommerce"
+
+#: views/plugin_options_2.php:1596
+msgid "Hide on the pages"
+msgstr "Приховувати на сторінках"
+
+#: views/plugin_options_2.php:1609
+msgid "Where on the site the switcher should be hidden. If any value is presented here switcher will be hidden on that pages and visible on all another ones. You can use pages IDs using comma, example: 28,34,232. Also you can use special words as: product, shop, checkout, front_page, woocommerce"
+msgstr "Де на сайті перемикач має бути приховано. Якщо тут вказано будь-яке значення, перемикач буде приховано на цих сторінках і видно на всіх інших. Можна використовувати ID сторінок через кому, наприклад: 28,34,232. Також можна використовувати спеціальні слова: product, shop, checkout, front_page, woocommerce"
+
+#: views/plugin_options_2.php:1621
+msgid "Behavior for devices"
+msgstr "Поведінка на пристроях"
+
+#: views/plugin_options_2.php:1627
+msgid "Show on all devices"
+msgstr "Показувати на всіх пристроях"
+
+#: views/plugin_options_2.php:1628
+msgid "Show on mobile devices only"
+msgstr "Показувати лише на мобільних пристроях"
+
+#: views/plugin_options_2.php:1629
+msgid "Hide on mobile devices"
+msgstr "Приховувати на мобільних пристроях"
+
+#: views/plugin_options_2.php:1633
+msgid "Choice behaviour"
+msgstr "Виберіть поведінку"
+
+#: views/plugin_options_2.php:1644
+msgid "Show / Hide on mobile device (highest priority)"
+msgstr "Показувати / приховувати на мобільних пристроях (найвищий пріоритет)"
+
+#: views/plugin_options_2.php:1656
+msgid "Main color"
+msgstr "Основний колір"
+
+#: views/plugin_options_2.php:1666
+msgid "Main color which coloring the switcher elements"
+msgstr "Основний колір елементів перемикача"
+
+#: views/plugin_options_2.php:1678
+msgid "Hover color"
+msgstr "Колір при наведенні"
+
+#: views/plugin_options_2.php:1688
+msgid "The switcher color when mouse hovering"
+msgstr "Колір перемикача під час наведення миші"
+
+#: views/plugin_options_2.php:1720
+msgid "Payments behavior"
+msgstr "Поведінка способів оплати"
+
+#: views/plugin_options_2.php:1726
+msgid "Is hidden"
+msgstr "Приховано"
+
+#: views/plugin_options_2.php:1727
+msgid "Is shown"
+msgstr "Показано"
+
+#: views/plugin_options_2.php:1731
+msgid "Behavior"
+msgstr "Поведінка"
+
+#: views/plugin_options_2.php:1741
+msgid "Should the payment systems be hidden for selected currencies or vice versa shown!"
+msgstr "Чи мають способи оплати бути приховані для вибраних валют, чи навпаки — показані!"
+
+#: views/plugin_options_2.php:1761
+msgid "Choice currencies"
+msgstr "Виберіть валюти"
+
+#: views/plugin_options_2.php:1777 views/plugin_options_2.php:1838
+msgid "Select all"
+msgstr "Вибрати всі"
+
+#: views/plugin_options_2.php:1778 views/plugin_options_2.php:1839
+msgid "Clear all"
+msgstr "Очистити все"
+
+#: views/plugin_options_2.php:1802
+msgid "GeoIP rules"
+msgstr "Правила GeoIP"
+
+#: views/plugin_options_2.php:1805
+msgid "WooCommerce GeoIP functionality doesn't work on your site"
+msgstr "Функція GeoIP у WooCommerce не працює на вашому сайті"
+
+#: views/plugin_options_2.php:1805
+msgid "read this please"
+msgstr "прочитайте це, будь ласка"
+
+#: views/plugin_options_2.php:1862
+msgid "Here you can create set of countries profiles to apply it then in the products by your business logic."
+msgstr "Тут ви можете створити набір профілів країн, щоб потім застосувати їх у товарах відповідно до вашої бізнес-логіки."
+
+#: views/plugin_options_2.php:1864
+msgid "This make work on rules settings for each product more fast"
+msgstr "Це пришвидшує роботу з налаштуванням правил для кожного товару"
+
+#: views/plugin_options_2.php:1875
+msgid "Set title"
+msgstr "Вкажіть назву"
+
+#: views/plugin_options_2.php:1883
+msgid "Add new profile"
+msgstr "Додати новий профіль"
+
+#: views/plugin_options_2.php:1884
+msgid "Update profile"
+msgstr "Оновити профіль"
+
+#: views/plugin_options_2.php:1885
+msgid "Cancel"
+msgstr "Скасувати"
+
+#: views/plugin_options_2.php:1893
+msgid "Profiles"
+msgstr "Профілі"
+
+#: views/plugin_options_2.php:1911
+msgid "Empty profile."
+msgstr "Порожній профіль."
+
+#: views/plugin_options_2.php:1922
+msgid "Edit profile"
+msgstr "Редагувати профіль"
+
+#: views/plugin_options_2.php:1923
+msgid "Delete profile"
+msgstr "Видалити профіль"
+
+#: views/plugin_options_2.php:1926
+msgid "Add to:"
+msgstr "Додати до:"
+
+#: views/plugin_options_2.php:1931
+msgid "Select currency..."
+msgstr "Виберіть валюту..."
+
+#: views/plugin_options_2.php:1975
+msgid "Chart type: pie"
+msgstr "Тип діаграми: кругова"
+
+#: views/plugin_options_2.php:1976
+msgid "Chart type: bar"
+msgstr "Тип діаграми: стовпчаста"
+
+#: views/plugin_options_2.php:1989
+msgid "Orders (completed)"
+msgstr "Замовлення (виконані)"
+
+#: views/plugin_options_2.php:2005
+msgid "from"
+msgstr "від"
+
+#: views/plugin_options_2.php:2007 views/shortcodes/woocs_converter.php:46
+msgid "to"
+msgstr "до"
+
+#: views/plugin_options_2.php:2015
+msgid "For currencies - aggregated data about selected currencies on the site front. For orders - count of orders made in the selected currencies."
+msgstr "Для валют — зведені дані про вибрані валюти на сайті. Для замовлень — кількість замовлень, зроблених у вибраних валютах."
+
+#: views/plugin_options_2.php:2022
+msgid "For currencies - aggregated data about count of countries which users selected currencies on the site front. For orders - count of orders made from countries, detected by selected country in the billing address."
+msgstr "Для валют — зведені дані про кількість країн, користувачі з яких вибирали валюти на сайті. Для замовлень — кількість замовлень із країн, визначених за країною в платіжній адресі."
+
+#: views/plugin_options_2.php:2033
+msgid "If you have ideas about scenarios of the statistic please share and discuss them on "
+msgstr "Якщо у вас є ідеї щодо сценаріїв розвитку статистики, поділіться ними та обговоріть їх на "
+
+#: views/plugin_options_2.php:2035
+msgid "the plugin forum"
+msgstr "форумі плагіна"
+
+#: views/plugin_options_2.php:2042 views/plugin_options_2.php:2381
+msgid "Note"
+msgstr "Примітка"
+
+#: views/plugin_options_2.php:2043
+msgid "If in tab Options activated option I am using cache plugin on my site - to avoid double data for statistical data registration in tab Options activate option No GET data in link!"
+msgstr "Якщо на вкладці «Параметри» ввімкнено параметр «Я використовую плагін кешування на своєму сайті», то, щоб уникнути подвійної реєстрації статистичних даних, увімкніть на вкладці «Параметри» параметр «Без даних GET у посиланні»!"
+
+#: views/plugin_options_2.php:2064
+msgid "Support"
+msgstr "Підтримка"
+
+#: views/plugin_options_2.php:2065
+msgid "If you have questions about plugin functionality or found bug write us please"
+msgstr "Якщо у вас є запитання щодо роботи плагіна або ви знайшли помилку, напишіть нам, будь ласка"
+
+#: views/plugin_options_2.php:2076
+msgid "FAQ"
+msgstr "FAQ"
+
+#: views/plugin_options_2.php:2077
+msgid "Check please already prepared answers"
+msgstr "Перевірте, будь ласка, вже підготовлені відповіді"
+
+#: views/plugin_options_2.php:2088
+msgid "Codex"
+msgstr "Codex"
+
+#: views/plugin_options_2.php:2089
+msgid "FOX has power bunch of functionality"
+msgstr "FOX має потужну функціональність"
+
+#: views/plugin_options_2.php:2100
+msgid "Labs"
+msgstr "Лабораторії"
+
+#: views/plugin_options_2.php:2101
+msgid "Found incompatibility? We can help!"
+msgstr "Знайдено несумісність? Ми можемо допомогти!"
+
+#: views/plugin_options_2.php:2113
+msgid "Chat GPT"
+msgstr "Chat GPT"
+
+#: views/plugin_options_2.php:2114
+msgid "You can try to ask chat GPT about how to use this plugin. Use former name of the plugin WOOCS."
+msgstr "Ви можете спробувати запитати в Chat GPT, як користуватися цим плагіном. Використовуйте попередню назву плагіна — WOOCS."
+
+#: views/plugin_options_2.php:2133
+msgid "Quick Introduction"
+msgstr "Короткий вступ"
+
+#: views/plugin_options_2.php:2148
+msgid "FOX - Currency Switcher Professional Support"
+msgstr "Підтримка FOX - Currency Switcher Professional"
+
+#: views/plugin_options_2.php:2161
+msgid "Translations"
+msgstr "Переклади"
+
+#: views/plugin_options_2.php:2174
+msgid "Read wiki about Currency Active codes"
+msgstr "Прочитайте у вікі про чинні коди валют"
+
+#: views/plugin_options_2.php:2187
+msgid "Free flags images"
+msgstr "Безкоштовні зображення прапорів"
+
+#: views/plugin_options_2.php:2189
+msgid "Find and use free flags to your taste according to your business preferences"
+msgstr "Знайдіть і використовуйте безкоштовні прапори на свій смак відповідно до своїх бізнес-уподобань"
+
+#: views/plugin_options_2.php:2201
+msgid "Video tutorials"
+msgstr "Відеоуроки"
+
+#: views/plugin_options_2.php:2203
+msgid "Watch video tutorials about FOX features to use its functionality in full force"
+msgstr "Перегляньте відеоуроки про функції FOX, щоб повною мірою використовувати його можливості"
+
+#: views/plugin_options_2.php:2219
+msgid "Some questions"
+msgstr "Кілька запитань"
+
+#: views/plugin_options_2.php:2222
+msgid "I cant add flags! What to do?"
+msgstr "Я не можу додати прапори! Що робити?"
+
+#: views/plugin_options_2.php:2223
+msgid "Using Geolocation causes problems, doesn’t seem to work for me"
+msgstr "Використання геолокації спричиняє проблеми, у мене вона не працює"
+
+#: views/plugin_options_2.php:2224
+msgid "How to insert currency switcher into site menu?"
+msgstr "Як вставити перемикач валют у меню сайту?"
+
+#: views/plugin_options_2.php:2225
+msgid "How to Fix WooCommerce Analytics Reports for Multi-Currency Stores?"
+msgstr "Як виправити звіти WooCommerce Analytics для мультивалютних магазинів?"
+
+#: views/plugin_options_2.php:2226
+msgid "Custom Currency Code"
+msgstr "Власний код валюти"
+
+#: views/plugin_options_2.php:2227
+msgid "How to round prices to 0 cents"
+msgstr "Як округлювати ціни до 0 копійок"
+
+#: views/plugin_options_2.php:2233
+msgid "More power for your shop"
+msgstr "Більше можливостей для вашого магазину"
+
+#: views/plugin_options_2.php:2257
+msgid "Smart Designer"
+msgstr "Smart Designer"
+
+#: views/plugin_options_2.php:2263
+msgid "In this section you can create your own view of currency drop-down switcher"
+msgstr "У цьому розділі ви можете створити власний вигляд випадаючого перемикача валют"
+
+#: views/plugin_options_2.php:2266
+msgid "Create"
+msgstr "Створити"
+
+#: views/plugin_options_2.php:2320
+msgid "General"
+msgstr "Загальне"
+
+#: views/plugin_options_2.php:2321 views/widgets/converter_form.php:6 views/widgets/rates_form.php:6 views/widgets/selector_form.php:6
+msgid "Title"
+msgstr "Назва"
+
+#: views/plugin_options_2.php:2337
+msgid "Missing options? Describe your proposal please on the support forum."
+msgstr "Бракує параметрів? Опишіть, будь ласка, свою пропозицію на форумі підтримки."
+
+#: views/plugin_options_2.php:2356
+msgid "Save changes"
+msgstr "Зберегти зміни"
+
+#: views/plugin_options_2.php:2357
+msgid "Save and exit"
+msgstr "Зберегти та вийти"
+
+#: views/plugin_options_2.php:2358
+msgid "Exit without save"
+msgstr "Вийти без збереження"
+
+#: views/plugin_options_2.php:2359
+msgid "Reset to default"
+msgstr "Скинути налаштування"
+
+#: views/plugin_options_2.php:2380
+msgid "Hint"
+msgstr "Підказка"
+
+#: views/plugin_options_2.php:2380
+msgid "If you want let your customers pay in their selected currency in tab Advanced set the option Is multiple allowed to Yes."
+msgstr "Якщо ви хочете, щоб покупці платили у вибраній ними валюті, на вкладці «Додатково» встановіть для параметра «Оплата у вибраній валюті» значення «Так»."
+
+#: views/plugin_options_2.php:2381
+msgid "If FOX settings panel looks incorrect or you have JavaScript errors (after update) - firstly"
+msgstr "Якщо панель налаштувань FOX виглядає неправильно або виникають помилки JavaScript (після оновлення), спершу"
+
+#: views/plugin_options_2.php:2381
+msgid "reset the browser cache"
+msgstr "очистіть кеш браузера"
+
+#: views/plugin_options_2.php:2388
+msgid "In the free version of the plugin "
+msgstr "У безкоштовній версії плагіна "
+
+#: views/plugin_options_2.php:2390
+msgid "you can operate with 2 ANY currencies only!"
+msgstr "можна працювати лише з 2 БУДЬ-ЯКИМИ валютами!"
+
+#: views/plugin_options_2.php:2392
+msgid " If you want to use more currencies"
+msgstr " Якщо ви хочете використовувати більше валют"
+
+#: views/plugin_options_2.php:2394
+msgid " you can make upgrade to the premium version"
+msgstr " ви можете перейти на преміум-версію"
+
+#: views/plugin_options_2.php:2396
+msgid " of the plugin"
+msgstr " плагіна"
+
+#: views/plugin_options_2.php:2403
+msgid "UPGRADE to Full version"
+msgstr "ПЕРЕЙТИ на повну версію"
+
+#: views/plugin_options_2.php:2404
+msgid "full version of the plugin"
+msgstr "повна версія плагіна"
+
+#: views/plugin_options_2.php:2408
+msgid "HUSKY - Products Filter"
+msgstr "HUSKY - Products Filter"
+
+#: views/plugin_options_2.php:2409
+msgid "WOOF - WooCommerce Products Filter"
+msgstr "WOOF - WooCommerce Products Filter"
+
+#: views/plugin_options_2.php:2413
+msgid "BEAR - Bulk Editor"
+msgstr "BEAR - Bulk Editor"
+
+#: views/plugin_options_2.php:2414
+msgid "WOOBE - WooCommerce Bulk Editor Professional"
+msgstr "WOOBE - WooCommerce Bulk Editor Professional"
+
+#: views/plugin_options_2.php:2418
+msgid "WOOT Products Tables"
+msgstr "WOOT Products Tables"
+
+#: views/plugin_options_2.php:2419
+msgid "WOOT - WooCommerce Active Products Tables"
+msgstr "WOOT - WooCommerce Active Products Tables"
+
+#: views/plugin_options_2.php:2444
+msgid "Set etalon main currency. This should be the currency in which the price of goods exhibited!"
+msgstr "Встановіть базову валюту. Це має бути валюта, у якій вказано ціни товарів!"
+
+#: views/plugin_options_2.php:2450 views/plugin_options_2.php:2451
+msgid "Drag and Drop"
+msgstr "Перетягування"
+
+#: views/plugin_options_2.php:2464
+msgid "Click to select the flag"
+msgstr "Натисніть, щоб вибрати прапор"
+
+#: views/plugin_options_2.php:2470
+msgid "Code"
+msgstr "Код"
+
+#: views/plugin_options_2.php:2473
+msgid "Symbol"
+msgstr "Символ"
+
+#: views/plugin_options_2.php:2474
+msgid "Currency symbols"
+msgstr "Символи валюти"
+
+#: views/plugin_options_2.php:2482
+msgid "Select symbol position"
+msgstr "Виберіть позицію символу"
+
+#: views/plugin_options_2.php:2488
+msgid "P$ - right"
+msgstr "P$ - праворуч"
+
+#: views/plugin_options_2.php:2492
+msgid "P $ - right space"
+msgstr "P $ - праворуч із пробілом"
+
+#: views/plugin_options_2.php:2496
+msgid "$ P - left space"
+msgstr "$ P - ліворуч із пробілом"
+
+#: views/plugin_options_2.php:2500
+msgid "$P - left"
+msgstr "$P - ліворуч"
+
+#: views/plugin_options_2.php:2521
+msgid "Exchange rate"
+msgstr "Обмінний курс"
+
+#: views/plugin_options_2.php:2527
+msgid "interest"
+msgstr "націнка"
+
+#: views/plugin_options_2.php:2528
+msgid "+ to your interest in the rate, example values: 0.15, 20%"
+msgstr "+ ваша націнка на курс, приклади значень: 0.15, 20%"
+
+#: views/plugin_options_2.php:2530
+msgid "Press the button if you want to update currency rate!"
+msgstr "Натисніть кнопку, якщо ви хочете оновити курс валюти!"
+
+#: views/plugin_options_2.php:2552
+msgid "Floor"
+msgstr "Нижня межа"
+
+#: views/plugin_options_2.php:2553
+msgid "Minimum possible rate"
+msgstr "Мінімально допустимий курс"
+
+#: views/plugin_options_2.php:2557
+msgid "Ceiling"
+msgstr "Верхня межа"
+
+#: views/plugin_options_2.php:2558
+msgid "Maximum possible rate"
+msgstr "Максимально допустимий курс"
+
+#: views/plugin_options_2.php:2565
+msgid "Decimals"
+msgstr "Кількість знаків після коми"
+
+#: views/plugin_options_2.php:2630
+msgid "Show cents"
+msgstr "Показувати копійки"
+
+#: views/plugin_options_2.php:2631
+msgid "Hide cents"
+msgstr "Приховувати копійки"
+
+#: views/plugin_options_2.php:2653 views/widgets/selector_form.php:58
+msgid "description"
+msgstr "опис"
+
+#: views/plugin_options_data.php:54
+msgid "PHP Session"
+msgstr "Сесія PHP"
+
+#: views/plugin_options_data.php:55
+msgid "FOX Session"
+msgstr "FOX Session"
+
+#: views/plugin_options_data.php:56
+msgid "Transient"
+msgstr "Тимчасові дані (transient)"
+
+#: views/shortcodes/styles/style-3/index.php:84
+msgid "Select Currency"
+msgstr "Виберіть валюту"
+
+#: views/shortcodes/woocs.php:7 views/shortcodes/woocs_converter.php:7 views/shortcodes/woocs_rates.php:5
+msgid "Warning: Woocommerce is not activated"
+msgstr "Попередження: Woocommerce не активовано"
+
+#: views/shortcodes/woocs.php:110
+msgid "Currency switcher"
+msgstr "Перемикач валют"
+
+#: views/shortcodes/woocs_converter.php:26
+msgid "enter amount"
+msgstr "введіть суму"
+
+#: views/shortcodes/woocs_converter.php:65
+msgid "results"
+msgstr "результати"
+
+#: views/shortcodes/woocs_converter.php:67
+msgid "Convert"
+msgstr "Конвертувати"
+
+#. translators: %s is a currency code or value.
+#: views/shortcodes/woocs_rates.php:49
+#, php-format
+msgid "1 %s is"
+msgstr "1 %s дорівнює"
+
+#: views/shortcodes/woocs_rates.php:67 views/shortcodes/woocs_rates.php:75
+msgid "Rate"
+msgstr "Курс"
+
+#: views/widgets/converter_form.php:12 views/widgets/rates_form.php:12
+msgid "Currencies excluding from view"
+msgstr "Валюти, виключені з показу"
+
+#: views/widgets/converter_form.php:14 views/widgets/rates_form.php:14
+msgid "Examples: EUR,GBP,UAH"
+msgstr "Приклади: EUR,GBP,UAH"
+
+#: views/widgets/converter_form.php:19 views/widgets/rates_form.php:19
+msgid "Precision"
+msgstr "Точність"
+
+#: views/widgets/converter_form.php:21 views/widgets/rates_form.php:21
+msgid "Count of digits after point"
+msgstr "Кількість знаків після коми"
+
+#: views/widgets/selector_form.php:14
+msgid "Examples: 300px,100%,auto"
+msgstr "Приклади: 300px,100%,auto"
+
+#: views/widgets/selector_form.php:30
+msgid "Show flags"
+msgstr "Показувати прапори"
+
+#: views/widgets/selector_form.php:39
+msgid "right"
+msgstr "праворуч"
+
+#: views/widgets/selector_form.php:40
+msgid "left"
+msgstr "ліворуч"
+
+#: views/widgets/selector_form.php:48
+msgid "For ddslick script only!"
+msgstr "Лише для скрипта ddslick!"
+
+#: views/widgets/selector_form.php:54
+msgid "Drop-down options text type"
+msgstr "Тип тексту пунктів випадаючого списку"
+
+#: views/widgets/selector_form.php:57
+msgid "code"
+msgstr "код"
+
+#: views/widgets/selector_form.php:66
+msgid "Which text display in the drop-down options - currency code OR description text. Looks good for all dropdowns except ddslick."
+msgstr "Який текст показувати в пунктах випадаючого списку — код валюти АБО опис. Добре виглядає в усіх випадаючих списках, крім ddslick."
+
+#: views/woocs_order_metabox.php:23
+msgid "Order currency"
+msgstr "Валюта замовлення"
+
+#: views/woocs_order_metabox.php:31
+msgid "Currency in which the customer paid."
+msgstr "Валюта, в якій заплатив покупець."
+
+#. translators: %s is a currency code.
+#: views/woocs_order_metabox.php:34
+#, php-format
+msgid "THIS order currency is changed manually %s!"
+msgstr "Валюту ЦЬОГО замовлення змінено вручну %s!"
+
+#: views/woocs_order_metabox.php:37
+msgid "Base currency"
+msgstr "Базова валюта"
+
+#: views/woocs_order_metabox.php:38
+msgid "Order currency rate"
+msgstr "Курс валюти замовлення"
+
+#: views/woocs_order_metabox.php:38
+msgid "Currency rate when the customer paid"
+msgstr "Курс валюти на момент оплати покупцем"
+
+#: views/woocs_order_metabox.php:39
+msgid "Total amount"
+msgstr "Загальна сума"
+
+#: views/woocs_order_metabox.php:51
+msgid "Change order currency"
+msgstr "Змінити валюту замовлення"
+
+#: views/woocs_order_metabox.php:51
+msgid "Change the order currency to any other"
+msgstr "Змініть валюту замовлення на будь-яку іншу"
+
+#. translators: %1$s is current base currency, %2$s is order base currency.
+#: views/woocs_order_metabox.php:55
+#, php-format
+msgid "Not possible to recalculate the order - because current base currency is %1$s, and order base currency is %2$s!"
+msgstr "Неможливо перерахувати замовлення: поточна базова валюта — %1$s, а базова валюта замовлення — %2$s!"
+
+#: views/woocs_order_metabox.php:59
+msgid "cancel"
+msgstr "скасувати"
+
+#: views/woocs_order_metabox.php:60
+msgid "Recalculate order"
+msgstr "Перерахувати замовлення"
+
+#: views/woocs_order_metabox.php:60
+msgid "Recalculate current order with the selected currency."
+msgstr "Перерахувати поточне замовлення у вибраній валюті."
+
+#: views/woocs_order_metabox.php:63
+msgid "Rate update field. Be careful with this setting"
+msgstr "Поле оновлення курсу. Будьте обережні з цим параметром"
+
+#: views/woocs_order_metabox.php:64
+msgid "Open/Close"
+msgstr "Відкрити/Закрити"
+
+#: views/woocs_order_metabox.php:74
+msgid "Update rate"
+msgstr "Оновити курс"
